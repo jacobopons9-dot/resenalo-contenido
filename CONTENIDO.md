@@ -35,7 +35,7 @@ El servicio que toca se calcula con `schedule.json` → el número de publicacio
 
 ## Tono
 Primera persona (Jacobo), tuteando, cercano y directo. Frases cortas. Útil antes que comercial: primero se da valor, después la llamada a la acción.
-Texto de la publicación: gancho en la primera línea, 2–4 párrafos cortos, llamada a la acción ("Escríbeme por DM" o "por WhatsApp, enlace en el perfil") y 4–6 hashtags (#Tenerife siempre).
+Texto de la publicación: gancho en la primera línea, 2–4 párrafos cortos, llamada a la acción ("Escríbeme por DM" o "por WhatsApp desde el botón «Contactar» del perfil"; nunca "enlace en el perfil") y 4–6 hashtags (#Tenerife siempre).
 
 ## Formato del carrusel
 - 4–7 diapositivas. La 1 es la portada (`kind: cover`) con un gancho fuerte y una palabra entre [corchetes]. La última, en `theme: blue`, con botón.
