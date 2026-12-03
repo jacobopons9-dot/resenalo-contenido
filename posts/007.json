@@ -1,0 +1,32 @@
+{
+ "service": "mix",
+ "caption": "Mi método para que un negocio local crezca en internet, en 3 pasos. 🧭\n\n1️⃣ Que te encuentren: web y Google\n2️⃣ Que te elijan: redes y una imagen profesional\n3️⃣ Que te recomienden: reseñas en Google\n\nNo hace falta hacerlo todo a la vez. Empieza por donde más clientes estás perdiendo.\n\n👉 Escríbeme por DM o por WhatsApp (enlace en el perfil) y te preparo una propuesta en 48 h.\n\n#Tenerife #NegociosLocales #PaginasWeb #MarketingDigital #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "El método en [3 pasos] para llenar tu negocio",
+   "kicker": "Nuestro método"
+  },
+  {
+   "big": "01",
+   "title": "Que te *encuentren*",
+   "text": "Una web rápida y bien posicionada, y una ficha de Google completa. Si no apareces, no existes."
+  },
+  {
+   "big": "02",
+   "title": "Que te *elijan*",
+   "text": "Redes cuidadas y una imagen profesional que transmita confianza a primera vista."
+  },
+  {
+   "big": "03",
+   "title": "Que te *recomienden*",
+   "text": "Reseñas en Google que hablan por ti. Las placas NFC lo ponen fácil."
+  },
+  {
+   "theme": "blue",
+   "title": "¿En qué paso estás tú?",
+   "text": "Te digo por dónde empezar, sin compromiso.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}

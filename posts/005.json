@@ -1,0 +1,33 @@
+{
+ "service": "redes",
+ "caption": "Publicar todos los días no sirve de nada si nadie acaba escribiéndote. 📱\n\nEstos son los errores que más veo en las redes de los negocios locales. ¿Te suena alguno?\n\nSi prefieres dedicarte a tu negocio y que yo me encargue de tus redes, tengo planes desde 80 €/mes, sin permanencia.\n\n👉 Escríbeme por DM.\n\n#Tenerife #RedesSociales #MarketingLocal #Instagram #NegociosLocales",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Publicar no es lo mismo que [vender]",
+   "kicker": "Redes sociales"
+  },
+  {
+   "title": "Error 1: *publicar sin plan*",
+   "text": "Una foto cuando te acuerdas no construye nada. Hace falta constancia y una idea detrás."
+  },
+  {
+   "title": "Error 2: *hablar solo de ti*",
+   "text": "A tu cliente le interesa qué gana él. Enséñale el resultado, no solo el producto."
+  },
+  {
+   "title": "Error 3: *no decir qué hacer*",
+   "text": "Cada publicación tiene que invitar a algo: reservar, escribir, llamar o pasarse por el local."
+  },
+  {
+   "title": "Error 4: *no responder*",
+   "text": "Un mensaje sin contestar es un cliente que se va a otro sitio."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Te las llevo yo?",
+   "text": "Planes desde 80 €/mes. Sin permanencia.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "service": "nfc",
+ "caption": "Tus clientes salen contentos… y se olvidan de decírselo a Google. 🙃\n\nLas reseñas pesan a la hora de elegir dónde comer, a qué peluquería ir o a quién llamar. La clave es quitarle al cliente todo el esfuerzo.\n\nCon una placa NFC acercan el móvil y se abre tu ficha de Google para dejar la reseña. Personalizada con tu marca.\n\n👉 Escríbeme por DM y te cuento cómo funciona en tu negocio.\n\n#Tenerife #ReseñasGoogle #PlacasNFC #RestaurantesTenerife #NegociosLocales",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Tu competencia no es mejor que tú.\nSolo tiene [más reseñas].",
+   "kicker": "Google"
+  },
+  {
+   "title": "Tus clientes están contentos.\n*Pero no se acuerdan.*",
+   "text": "Casi nadie deja una reseña por iniciativa propia. No es falta de ganas: es pereza y olvido."
+  },
+  {
+   "kind": "plate",
+   "title": "La solución: *un gesto*",
+   "text": "Una placa con tu marca en la mesa, la barra o el mostrador."
+  },
+  {
+   "title": "Así de *fácil*",
+   "list": [
+    "El cliente acerca el móvil a la placa",
+    "Se abre tu ficha de Google",
+    "Deja su reseña en segundos"
+   ]
+  },
+  {
+   "theme": "blue",
+   "title": "¿La quieres con tu logo?",
+   "text": "Personalizada con tu marca y enlazada a tu ficha de Google.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}

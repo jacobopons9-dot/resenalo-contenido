@@ -1,0 +1,48 @@
+{
+ "service": "nfc",
+ "caption": "Tu ficha de Google es tu escaparate en internet. Muchas veces la ven antes que tu web. 🗺️\n\nFotos viejas, horarios mal puestos y reseñas sin contestar le dicen al cliente que no te importa.\n\nMe encargo de tu Google Business desde 50 €/mes: publicaciones, fotos y respuesta a reseñas. Y con las placas NFC consigues que tus clientes dejen reseña en segundos.\n\n👉 Escríbeme por DM.\n\n#Tenerife #GoogleBusiness #ReseñasGoogle #PlacasNFC #NegociosLocales",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Tu ficha de Google es tu [escaparate]",
+   "kicker": "Google Business"
+  },
+  {
+   "title": "Lo que ve tu cliente *antes que tu web*",
+   "list_style": "x",
+   "list": [
+    "Fotos de hace años",
+    "Horario que no coincide",
+    "Reseñas sin respuesta",
+    "Pocas reseñas recientes"
+   ]
+  },
+  {
+   "title": "Me encargo *yo*",
+   "prices": [
+    {
+     "name": "Básico",
+     "price": "50 €/mes",
+     "desc": "Tu ficha cuidada y al día."
+    },
+    {
+     "name": "Completo",
+     "price": "100 €/mes",
+     "desc": "Publicaciones, fotos y respuesta a reseñas.",
+     "hl": true
+    }
+   ],
+   "note": "Precios desde. Exentos de IGIC."
+  },
+  {
+   "kind": "plate",
+   "title": "Y para las reseñas: *placas NFC*",
+   "text": "Personalizadas con tu marca y enlazadas a tu ficha."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Le damos una vuelta a tu ficha?",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}

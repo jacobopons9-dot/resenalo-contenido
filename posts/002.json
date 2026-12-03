@@ -1,0 +1,56 @@
+{
+ "service": "web",
+ "caption": "La pregunta que todo el mundo hace y casi nadie responde claro: ¿cuánto cuesta una web? 💶\n\nAquí tienes mis precios de partida. Antes de empezar te doy un presupuesto cerrado, sin sorpresas, y se puede fraccionar el pago.\n\nTodo exento de IGIC.\n\n👉 Escríbeme por DM o por WhatsApp (enlace en el perfil) y te preparo una propuesta en 48 h.\n\n#Tenerife #NegociosLocales #PaginasWeb #MarketingDigital #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "¿Cuánto cuesta una web para tu negocio?",
+   "text": "Precios reales. Sin letra pequeña.",
+   "kicker": "Precios claros"
+  },
+  {
+   "title": "Elige según lo que *necesitas*",
+   "prices": [
+    {
+     "name": "Landing",
+     "price": "500 €",
+     "desc": "Una página para un servicio o una campaña."
+    },
+    {
+     "name": "Varias páginas",
+     "price": "750 €",
+     "desc": "Inicio, servicios, sobre nosotros y contacto."
+    },
+    {
+     "name": "Web completa",
+     "price": "950 €",
+     "desc": "A medida, con reservas o citas, blog y SEO local.",
+     "hl": true
+    },
+    {
+     "name": "Tienda online",
+     "price": "1.300 €",
+     "desc": "Pagos, envíos y gestión de pedidos."
+    }
+   ],
+   "note": "Precios desde. Exentos de IGIC."
+  },
+  {
+   "title": "Y además, *siempre*:",
+   "list_style": "ok",
+   "list": [
+    "Presupuesto cerrado antes de empezar",
+    "Pago fraccionado si lo necesitas",
+    "Dominio, hosting y SSL a tu nombre",
+    "El código es 100 % tuyo"
+   ]
+  },
+  {
+   "theme": "blue",
+   "title": "¿Cuál encaja con tu negocio?",
+   "text": "Cuéntame qué necesitas y te digo qué opción te sale más a cuenta.",
+   "button": "Hablar por WhatsApp",
+   "wa": true
+  }
+ ]
+}

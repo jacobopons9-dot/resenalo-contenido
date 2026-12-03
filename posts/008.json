@@ -1,0 +1,54 @@
+{
+ "service": "redes",
+ "caption": "Qué incluye que yo me encargue de tus redes. 📲\n\nTres planes según hasta dónde quieras llegar. Todos sin permanencia y con trato directo conmigo.\n\nPrecios desde, exentos de IGIC.\n\n👉 Escríbeme por DM y vemos cuál te encaja.\n\n#Tenerife #GestionRedesSociales #CommunityManager #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Tus redes, [en buenas manos]",
+   "text": "Tú te ocupas de tu negocio. Yo, de que se vea.",
+   "kicker": "Redes sociales"
+  },
+  {
+   "title": "Planes de *gestión de redes*",
+   "prices": [
+    {
+     "name": "Básico",
+     "price": "80 €/mes",
+     "desc": "Presencia constante y cuidada."
+    },
+    {
+     "name": "Medio",
+     "price": "150 €/mes",
+     "desc": "Más contenido, reels y crecimiento.",
+     "hl": true
+    },
+    {
+     "name": "Completo",
+     "price": "300 €/mes",
+     "desc": "Gestión integral de tus redes."
+    },
+    {
+     "name": "Permanencia",
+     "price": "0",
+     "desc": "Te quedas porque funciona."
+    }
+   ],
+   "note": "Precios desde. Exentos de IGIC."
+  },
+  {
+   "title": "Lo que *ganas*",
+   "list_style": "ok",
+   "list": [
+    "Tiempo para tu negocio",
+    "Una imagen coherente y profesional",
+    "Un perfil que invita a escribirte"
+   ]
+  },
+  {
+   "theme": "blue",
+   "title": "¿Hablamos?",
+   "text": "Te enseño qué haría con tu perfil.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}

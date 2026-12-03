@@ -1,0 +1,42 @@
+{
+ "service": "web",
+ "caption": "Una cosa que debería ser lo normal y no lo es: que tu web sea TUYA. 🔑\n\nHe visto muchos negocios atados a una agencia o a una plataforma, sin poder llevarse su propia web. Conmigo no funciona así:\n\n✅ El código es 100 % tuyo\n✅ Dominio, hosting y SSL a tu nombre\n✅ Sin permanencia (solo aviso con un mes de antelación)\n✅ Trato directo conmigo, por videollamada y WhatsApp\n\n👉 Escríbeme por DM o por WhatsApp (enlace en el perfil) y te preparo una propuesta en 48 h.\n\n#Tenerife #NegociosLocales #PaginasWeb #MarketingDigital #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "¿Tu web es *tuya*… o de tu agencia?",
+   "kicker": "Transparencia"
+  },
+  {
+   "title": "Lo que *no* debería pasarte",
+   "list_style": "x",
+   "list": [
+    "No poder llevarte tu web a otro sitio",
+    "El dominio a nombre de otra empresa",
+    "Permanencias de 12 o 24 meses",
+    "No saber ni con quién hablar"
+   ]
+  },
+  {
+   "title": "Cómo trabajo *yo*",
+   "list_style": "ok",
+   "list": [
+    "Código 100 % tuyo",
+    "Dominio, hosting y SSL a tu nombre",
+    "0 permanencia",
+    "Trato 1 a 1 por videollamada y WhatsApp"
+   ]
+  },
+  {
+   "big": "0",
+   "title": "meses de permanencia",
+   "text": "Te quedas porque funciona, no porque firmaste."
+  },
+  {
+   "theme": "blue",
+   "title": "Hablemos de tu negocio",
+   "text": "Primera propuesta en 48 h.",
+   "button": "Pide tu web ↗"
+  }
+ ]
+}

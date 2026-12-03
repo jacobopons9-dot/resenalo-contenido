@@ -1,0 +1,49 @@
+{
+ "service": "web",
+ "caption": "Cómo es trabajar conmigo, paso a paso. 🛠️\n\nSin reuniones eternas ni procesos que no entiendes. Hablamos, te mando una propuesta en 48 h con presupuesto cerrado, y en días tienes tu web funcionando.\n\nLos plazos cuentan desde que me pasas los textos y las fotos.\n\n👉 Escríbeme por DM o por WhatsApp (enlace en el perfil) y te preparo una propuesta en 48 h.\n\n#Tenerife #NegociosLocales #PaginasWeb #MarketingDigital #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "De la primera llamada a tu web [online]",
+   "kicker": "Proceso"
+  },
+  {
+   "big": "48h",
+   "title": "para tu primera propuesta",
+   "text": "Con presupuesto cerrado. Sabes lo que vas a pagar antes de empezar."
+  },
+  {
+   "title": "Plazos *reales*",
+   "prices": [
+    {
+     "name": "Landing",
+     "price": "7–10 días",
+     "desc": "Una página lista para captar clientes."
+    },
+    {
+     "name": "Web completa",
+     "price": "2–4 semanas",
+     "desc": "A medida, con reservas, blog y SEO local.",
+     "hl": true
+    }
+   ],
+   "note": "Desde que recibo tus textos y fotos."
+  },
+  {
+   "title": "Y cuando está *online*",
+   "list_style": "ok",
+   "list": [
+    "Dominio, hosting y SSL configurados",
+    "Todo a tu nombre",
+    "Mantenimiento opcional con copias y soporte por WhatsApp"
+   ]
+  },
+  {
+   "theme": "blue",
+   "title": "¿Empezamos?",
+   "text": "Cuéntame tu negocio y te mando la propuesta.",
+   "button": "Hablar por WhatsApp",
+   "wa": true
+  }
+ ]
+}

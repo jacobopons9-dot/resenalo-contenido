@@ -1,0 +1,42 @@
+{
+ "service": "web",
+ "caption": "Restaurantes y cafeterías: esto es lo mínimo que tu web debería tener. 🍽️\n\nTu cliente quiere tres cosas: ver la carta, saber dónde estás y reservar. Si para eso tiene que buscar, se va al de al lado.\n\nGuarda este post si tienes un restaurante (o mándaselo a alguien que lo tenga).\n\n👉 Escríbeme por DM o por WhatsApp (enlace en el perfil) y te preparo una propuesta en 48 h.\n\n#Tenerife #RestaurantesTenerife #Hosteleria #PaginasWeb #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Lo que la web de tu restaurante [necesita sí o sí]",
+   "kicker": "Hostelería"
+  },
+  {
+   "kind": "browser",
+   "title": "Que se entienda *en 3 segundos*",
+   "browser": {
+    "url": "turestaurante.com",
+    "h": "Cocina de aquí,\ncon vistas al mar",
+    "sub": "Abierto hoy · 13:00 – 23:00",
+    "cta": "Reservar mesa"
+   }
+  },
+  {
+   "title": "El *checklist*",
+   "list_style": "ok",
+   "list": [
+    "Carta actualizable sin pagar a nadie",
+    "Botón de reserva siempre visible",
+    "WhatsApp y llamada a un toque",
+    "Mapa y horario claros",
+    "Perfecta en el móvil"
+   ]
+  },
+  {
+   "title": "Y que Google *te encuentre*",
+   "text": "Con SEO local, quien busca «restaurante en tu zona» puede llegar a ti en vez de a tu competencia."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Revisamos la tuya?",
+   "text": "Te digo qué le falta, sin compromiso.",
+   "button": "Pide tu web ↗"
+  }
+ ]
+}
