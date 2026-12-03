@@ -1,0 +1,85 @@
+{
+ "next_post_number": 11,
+ "scheduled": [
+  {
+   "post": "001",
+   "service": "web",
+   "topic": "5 señales de que tu web te cuesta clientes",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "buffer_id": "6b11dc60002cc6624da4b31f"
+  },
+  {
+   "post": "003",
+   "service": "nfc",
+   "topic": "Tu competencia solo tiene más reseñas (placa NFC)",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "buffer_id": "6b11dc9530f847d3b8aefee8"
+  },
+  {
+   "post": "002",
+   "service": "web",
+   "topic": "Precios de las webs",
+   "date": "2026-12-06",
+   "time": "19:30",
+   "buffer_id": "6b11dc9530f847d3b8aeff76"
+  },
+  {
+   "post": "005",
+   "service": "redes",
+   "topic": "Publicar no es lo mismo que vender: 4 errores en redes",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "buffer_id": "6b11dc96e68d7d88b9f352c1"
+  },
+  {
+   "post": "004",
+   "service": "web",
+   "topic": "Tu web es tuya: código, dominio y sin permanencia",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "buffer_id": "6b11dc96b1cc518ea1813ff8"
+  },
+  {
+   "post": "007",
+   "service": "mix",
+   "topic": "Método en 3 pasos",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "buffer_id": "6b11dc9730f847d3b8af0028"
+  },
+  {
+   "post": "009",
+   "service": "web",
+   "topic": "Lo que necesita la web de un restaurante",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "buffer_id": "6b11dc98e68d7d88b9f3533c"
+  },
+  {
+   "post": "008",
+   "service": "redes",
+   "topic": "Planes de gestión de redes",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "buffer_id": "6b11dc9830f847d3b8af0084"
+  },
+  {
+   "post": "006",
+   "service": "web",
+   "topic": "Proceso y plazos: de la llamada a la web online",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "buffer_id": "6b11dc99002cc6624da4d305"
+  },
+  {
+   "post": "010",
+   "service": "nfc",
+   "topic": "Tu ficha de Google es tu escaparate (Google Business + NFC)",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "buffer_id": "6b11dc99e68d7d88b9f353a8"
+  }
+ ]
+}

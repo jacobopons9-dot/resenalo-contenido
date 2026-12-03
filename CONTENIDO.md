@@ -1,0 +1,49 @@
+# Guía de contenido de Instagram · Reseñalo Agency (@resenalo.eu)
+
+La tarea diaria automática sigue esta guía. Cualquier cambio de precios, servicios o tono se hace aquí.
+
+## Objetivo
+Conseguir mensajes por DM y por WhatsApp de negocios locales (sobre todo de Tenerife) que quieran contratar.
+Cada publicación tiene que acabar invitando a escribir.
+
+## Prioridad de servicios (rotación de 10 días)
+web · nfc · web · redes · web · mix · web · redes · web · nfc
+- **web**: diseño web (landing, web corporativa, web completa, tienda online), rediseños, SEO local, mantenimiento.
+- **redes**: gestión de redes sociales.
+- **nfc**: placas NFC de reseñas y gestión de Google Business.
+- **mix**: método en 3 pasos, cómo trabajamos, preguntas frecuentes, sectores (restaurantes, estética, reformas, hoteles…).
+El servicio que toca se calcula con `schedule.json` → el número de publicaciones ya programadas, módulo 10.
+
+## Datos permitidos (sacados de reseñalo.eu; no inventar ningún otro dato)
+- Webs (pago único, desde): landing 500 €, varias páginas 750 €, web completa 950 € (reservas o citas, blog, SEO local), tienda online 1.300 € (pagos, envíos, pedidos).
+- Redes (desde): 80 €/mes, 150 €/mes (más contenido, reels, crecimiento), 300 €/mes (gestión integral).
+- Google Business (desde): 50 €/mes, 100 €/mes (publicaciones, fotos, respuesta a reseñas).
+- Mantenimiento (desde): 40, 80 (cambios de contenido) y 150 €/mes (mejoras y soporte prioritario).
+- Placas NFC: personalizadas con la marca, enlazan a la ficha de Google. Sin precio público: no poner precio.
+- Precios orientativos y exentos de IGIC. Presupuesto cerrado y primera propuesta en 48 h. Pago fraccionado disponible.
+- Plazos: landing 7–10 días; web completa 2–4 semanas desde que se reciben textos y fotos.
+- Dominio, hosting y SSL a nombre del cliente. Código 100 % del cliente. Sin permanencia (baja con un mes de aviso).
+- Trato directo con Jacobo por videollamada y WhatsApp. Trabaja con toda España; base en Tenerife.
+
+## Prohibido
+- Inventar estadísticas, porcentajes, resultados o testimonios.
+- Nombrar clientes reales sin autorización expresa de Jacobo (aún no hay ninguna).
+- Prometer posiciones en Google o un número de reseñas concreto.
+- Sugerir que se ofrezca algo a cambio de las reseñas o que solo se pidan las positivas (va contra las normas de Google).
+- Fotos o imágenes generadas con IA. Solo la plantilla gráfica.
+- Repetir un tema ya publicado (ver `schedule.json`). Se puede volver a un servicio, pero con otro enfoque.
+
+## Tono
+Primera persona (Jacobo), tuteando, cercano y directo. Frases cortas. Útil antes que comercial: primero se da valor, después la llamada a la acción.
+Texto de la publicación: gancho en la primera línea, 2–4 párrafos cortos, llamada a la acción ("Escríbeme por DM" o "por WhatsApp, enlace en el perfil") y 4–6 hashtags (#Tenerife siempre).
+
+## Formato del carrusel
+- 4–7 diapositivas. La 1 es la portada (`kind: cover`) con un gancho fuerte y una palabra entre [corchetes]. La última, en `theme: blue`, con botón.
+- Herramientas de la plantilla (`tools/render.py`): `title`, `text`, `kicker`, `list` (+ `list_style` x/ok), `prices`, `big`, `note`, `kind: browser|plate`, `button`, `wa`.
+- `[texto]` = caja azul · `*texto*` = cursiva azul cielo · `**texto**` = negrita en el párrafo.
+- Si el renderizado avisa de desbordamiento, hay que acortar el texto.
+
+## Publicación
+- Buffer, canal Instagram `6b11abf38541f09ecb3368bf`, carrusel (`type: post`, `shouldShareToFeed: true`), `customScheduled` a las 19:30 hora de Canarias.
+- Imágenes: `https://raw.githubusercontent.com/jacobopons9-dot/resenalo-contenido/main/img/NNN/XX.jpg`
+- El plan gratuito de Buffer admite 10 publicaciones programadas a la vez: hay que mantener la cola en 10, sin pasarse.
