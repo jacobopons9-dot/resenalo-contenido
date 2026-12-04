@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-04",
+ "stories": [
+  {
+   "kicker": "Prueba de 30 segundos",
+   "title": "Abre tu web *en el móvil* y cuenta los toques",
+   "text": "¿Cuántos necesitas para **llamarte o escribirte**? Si son más de dos, ahí se te escapan clientes.",
+   "button": "Hoy 19:30 · 5 señales más"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Tu web te trae [clientes]?",
+   "text": "Contesta y te digo qué cambiaría yo.",
+   "sticker": "Encuesta: «Sí, bastantes» / «Pocos o ninguno» / «No tengo web»"
+  }
+ ]
+}

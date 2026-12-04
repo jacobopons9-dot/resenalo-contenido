@@ -47,3 +47,11 @@ Texto de la publicación: gancho en la primera línea, 2–4 párrafos cortos, l
 - Buffer, canal Instagram `6b11abf38541f09ecb3368bf`, carrusel (`type: post`, `shouldShareToFeed: true`), `customScheduled` a las 19:30 hora de Canarias.
 - Imágenes: `https://raw.githubusercontent.com/jacobopons9-dot/resenalo-contenido/main/img/NNN/XX.jpg`
 - El plan gratuito de Buffer admite 10 publicaciones programadas a la vez: hay que mantener la cola en 10, sin pasarse.
+
+## Stories (2 al día, las sube Jacobo a mano desde el móvil)
+- Cada día: `stories/AAAA-MM-DD.json` → `img/stories/AAAA-MM-DD/01.jpg` y `02.jpg`, con `tools/render_story.py` (1080×1920, misma plantilla).
+- Mismas reglas de datos, prohibiciones y tono que los carruseles. No repetir el gancho de días anteriores.
+- Story 1: valor (un consejo, una prueba rápida, un error típico, un antes/después descrito) o el tema del carrusel que sale ese día.
+- Story 2: interacción, con `theme: blue` y `sticker` (encuesta, caja de preguntas, sticker de enlace a WhatsApp, «responde con un emoji»). El campo `sticker` deja el hueco y dice qué sticker añadir; no se pinta.
+- Nada importante en los 250 px de arriba ni en los 330 px de abajo. Si avisa de desbordamiento, acortar.
+- Entrega: se envían a Jacobo por notificación con los enlaces raw de GitHub y el sticker que tiene que añadir.
