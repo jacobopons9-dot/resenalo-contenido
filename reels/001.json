@@ -1,0 +1,12 @@
+{
+ "service": "mix",
+ "topic": "El camino del cliente: de Google a tu WhatsApp",
+ "caption": "Así llega un cliente nuevo a tu negocio. Y en cada paso se te puede escapar. 👀\n\nTe busca en Google, mira tu ficha y tus reseñas, entra en tu web desde el móvil… y si escribirte cuesta, se va al de al lado.\n\nYo me encargo de que ese camino no tenga baches: ficha de Google cuidada, web pensada para el móvil y WhatsApp a un toque.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y revisamos el tuyo.\n\n#Tenerife #NegociosLocales #PaginasWeb #GoogleBusiness #ReseñaloAgency",
+ "scenes": [
+  {"kind": "hook", "dur": 3.0, "kicker": "Negocio local", "title": "Así llega un cliente [nuevo] a tu negocio", "text": "Y dónde se te escapa."},
+  {"kind": "flow", "dur": 6.0, "title": "El *camino*", "steps": ["Te busca en Google", "Mira tu ficha y tus reseñas", "Entra en tu web desde el móvil", "Te escribe por WhatsApp"]},
+  {"kind": "versus", "dur": 5.5, "title": "Dónde se *escapa*", "left": {"label": "Se va", "items": ["Ficha sin fotos", "Reseñas sin responder", "Web que no carga", "Sin botón de contacto"]}, "right": {"label": "Te escribe", "items": ["Ficha cuidada", "Reseñas contestadas", "Web pensada para móvil", "WhatsApp a un toque"]}},
+  {"kind": "phone", "dur": 5.0, "title": "Que escribirte sea *un toque*"},
+  {"kind": "cta", "dur": 3.5, "theme": "blue", "title": "¿Revisamos tu [camino]?", "text": "Ficha de Google, web y redes. Te digo qué cambiaría yo.", "button": "Escríbeme por DM"}
+ ]
+}

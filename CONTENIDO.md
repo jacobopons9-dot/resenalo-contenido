@@ -55,3 +55,10 @@ Texto de la publicación: gancho en la primera línea, 2–4 párrafos cortos, l
 - Story 2: interacción, con `theme: blue` y `sticker` (encuesta, caja de preguntas, sticker de enlace a WhatsApp, «responde con un emoji»). El campo `sticker` deja el hueco y dice qué sticker añadir; no se pinta.
 - Nada importante en los 250 px de arriba ni en los 330 px de abajo. Si avisa de desbordamiento, acortar.
 - Entrega: se envían a Jacobo por notificación con los enlaces raw de GitHub y el sticker que tiene que añadir.
+
+## Reels (vídeo animado con la plantilla)
+- `reels/NNN.json` → `video/NNN/reel.mp4` (+ `cover.jpg`) con `tools/render_reel.py` (1080×1920, 30 fps, 18–25 s). Sin fotos ni imágenes IA: solo diagramas y gráficos animados de la plantilla.
+- Escenas: `hook`, `flow` (diagrama paso a paso), `list`, `versus` (mal / bien), `big` (cifra), `phone` (móvil con toque a WhatsApp), `plate` (placa NFC → ficha de Google), `cta` (azul, al final).
+- Primero `--frames` para revisar fotogramas de control; luego el render completo.
+- Mismas reglas de datos, prohibiciones y tono. Contenido entre y=250 e y=1480 (abajo van los textos de Instagram).
+- El vídeo va sin música: si se sube a mano, añadir un audio de Instagram.
