@@ -1,0 +1,54 @@
+{
+ "service": "web",
+ "caption": "¿Landing o web completa? Es lo primero que me preguntan, y la respuesta depende de lo que necesita tu negocio, no del presupuesto. 🤔\n\nSi vendes un servicio concreto y solo quieres que te escriban, una landing te sobra. Si trabajas con reservas o citas, o quieres que te encuentren en Google en tu zona, necesitas algo más.\n\nGuarda este post para cuando te toque decidir.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo cuál te encaja. Propuesta en 48 h.\n\n#Tenerife #PaginasWeb #DiseñoWeb #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "¿Landing o [web completa]?",
+   "text": "Cómo saber cuál necesita tu negocio.",
+   "kicker": "Antes de pedir presupuesto"
+  },
+  {
+   "title": "Te basta una *landing* si…",
+   "list_style": "ok",
+   "list": [
+    "Vendes un servicio concreto o tienes una campaña",
+    "Solo quieres que te llamen o te escriban",
+    "Necesitas estar online pronto"
+   ],
+   "note": "Desde 500 €. Lista en 7–10 días."
+  },
+  {
+   "title": "Necesitas una *web completa* si…",
+   "list_style": "ok",
+   "list": [
+    "Trabajas con reservas o citas",
+    "Quieres que te encuentren en Google en tu zona",
+    "Vas a publicar novedades en un blog"
+   ],
+   "note": "Desde 950 €. 2–4 semanas desde que tengo textos y fotos."
+  },
+  {
+   "kind": "browser",
+   "title": "Sea cual sea, que *escribirte* sea fácil",
+   "text": "Botón de WhatsApp y de reserva siempre a mano, sobre todo en el móvil."
+  },
+  {
+   "title": "Y en las dos, *siempre*:",
+   "list_style": "ok",
+   "list": [
+    "Presupuesto cerrado y pago fraccionado",
+    "Dominio, hosting y SSL a tu nombre",
+    "El código es 100 % tuyo"
+   ],
+   "note": "Precios desde. Exentos de IGIC."
+  },
+  {
+   "theme": "blue",
+   "title": "¿No lo tienes claro?",
+   "text": "Cuéntame tu negocio y te digo cuál te sale más a cuenta.",
+   "button": "Hablar por WhatsApp",
+   "wa": true
+  }
+ ]
+}
