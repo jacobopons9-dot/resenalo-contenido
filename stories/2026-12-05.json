@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-05",
+ "stories": [
+  {
+   "kicker": "Haz esto ahora",
+   "title": "Busca tu negocio en Google y mira tu *última reseña*",
+   "text": "Si es de hace meses, quien te descubre hoy no sabe si sigues igual de bien. **Ponérselo fácil al cliente** lo cambia.",
+   "button": "Hoy 19:30 · Cómo conseguir más"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Pides [reseñas] a tus clientes?",
+   "text": "Contesta y te cuento cómo ponérselo fácil.",
+   "sticker": "Encuesta: «Sí, siempre» / «A veces» / «Nunca»"
+  }
+ ]
+}
