@@ -1,5 +1,5 @@
 {
- "next_post_number": 12,
+ "next_post_number": 13,
  "scheduled": [
   {
    "post": "001",
@@ -88,6 +88,14 @@
    "date": "2026-12-14",
    "time": "19:30",
    "buffer_id": "6b13df2479316601d74bba70"
+  },
+  {
+   "post": "012",
+   "service": "nfc",
+   "topic": "Dónde poner tu placa NFC para que funcione",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "buffer_id": "6b1530a26f7991d6c531f92c"
   }
  ]
 }
