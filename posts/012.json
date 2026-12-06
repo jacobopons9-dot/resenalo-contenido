@@ -1,0 +1,46 @@
+{
+ "service": "nfc",
+ "caption": "Una placa NFC escondida en un rincón no sirve de mucho. Dónde la pones importa tanto como tenerla. 📍\n\nEl mejor momento para pedir una reseña es cuando el cliente termina y todavía tiene el móvil en la mano: al pagar, al pedir la cuenta, al salir. Ahí dejarla le cuesta segundos.\n\nY un truco que funciona: dilo en voz alta. «¿Nos dejas tu opinión en Google? Acerca el móvil aquí». Pídela a todos tus clientes, sin excepción.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo dónde la pondría yo en tu negocio. Placas personalizadas con tu marca.\n\n#Tenerife #PlacasNFC #ReseñasGoogle #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Dónde poner tu placa NFC para que [funcione]",
+   "text": "El sitio importa tanto como la placa.",
+   "kicker": "Reseñas en Google"
+  },
+  {
+   "title": "El mejor momento: *al terminar*",
+   "text": "Cuando el cliente acaba y todavía tiene el móvil en la mano. Ahí dejar una reseña le cuesta **segundos**."
+  },
+  {
+   "title": "Dónde *sí*",
+   "list_style": "ok",
+   "list": [
+    "Restaurantes: en la mesa o junto a la cuenta",
+    "Tiendas: en el mostrador, al pagar",
+    "Estética y peluquería: en recepción, al salir",
+    "Hoteles: en recepción, al hacer el check-out"
+   ]
+  },
+  {
+   "title": "Dónde *no*",
+   "list_style": "x",
+   "list": [
+    "Escondida detrás de otras cosas",
+    "En la entrada, antes de atenderle",
+    "Donde el cliente nunca se para"
+   ]
+  },
+  {
+   "kind": "plate",
+   "title": "Y un detalle: *dilo en voz alta*",
+   "text": "«¿Nos dejas tu opinión en Google? Acerca el móvil aquí». Pídela a todos tus clientes."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Dónde la pondrías tú?",
+   "text": "Cuéntame tu negocio y te digo el mejor sitio. Placa personalizada con tu marca.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
