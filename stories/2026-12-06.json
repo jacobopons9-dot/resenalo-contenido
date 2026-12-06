@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-06",
+ "stories": [
+  {
+   "kicker": "Antes de pedir presupuesto",
+   "title": "Pregunta *qué incluye* el precio, no solo cuánto cuesta",
+   "text": "Dominio, hosting, SSL y código: ¿a nombre de quién quedan? **Que sean tuyos** te ahorra sustos.",
+   "button": "Hoy 19:30 · Precios de las webs"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Cuánto crees que cuesta una [web]?",
+   "text": "Vota y esta tarde te enseño los precios reales.",
+   "sticker": "Encuesta: «Menos de 500 €» / «Entre 500 y 1.000 €» / «Más de 1.000 €»"
+  }
+ ]
+}
