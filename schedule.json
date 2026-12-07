@@ -1,5 +1,5 @@
 {
- "next_post_number": 13,
+ "next_post_number": 14,
  "scheduled": [
   {
    "post": "001",
@@ -96,6 +96,14 @@
    "date": "2026-12-15",
    "time": "19:30",
    "buffer_id": "6b1530a26f7991d6c531f92c"
+  },
+  {
+   "post": "013",
+   "service": "web",
+   "topic": "Mantenimiento web: tu web no se acaba el día que sale online",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "buffer_id": "6b16821526ab8c0d8d007e42"
   }
  ]
 }
