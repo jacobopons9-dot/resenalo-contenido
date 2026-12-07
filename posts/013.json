@@ -1,0 +1,59 @@
+{
+ "service": "web",
+ "caption": "Tu web no se termina el día que sale online. Ahí es justo cuando empieza a trabajar para ti. 🔧\n\nCambias la carta, los horarios o los precios… y la web sigue diciendo lo de hace un año. El cliente llega con una información que ya no vale, y eso da mala imagen.\n\nRevísala cada pocos meses: que todo esté al día, que los botones de WhatsApp y de reserva funcionen y que en el móvil se vea bien.\n\nY si prefieres no preocuparte, me encargo yo: mantenimiento desde 40 €/mes, sin permanencia.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y le echo un vistazo a la tuya.\n\n#Tenerife #PaginasWeb #MantenimientoWeb #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Tu web no se acaba el día que sale [online]",
+   "text": "Lo que pasa después también cuenta.",
+   "kicker": "Mantenimiento web"
+  },
+  {
+   "title": "El problema: *se queda vieja*",
+   "text": "Cambias horarios, precios o la carta… y la web sigue diciendo lo de antes. El cliente llega con **información que ya no vale**."
+  },
+  {
+   "title": "Revisa cada pocos meses:",
+   "list_style": "ok",
+   "list": [
+    "Horarios, precios y servicios al día",
+    "Que el botón de WhatsApp funciona",
+    "Que se ve bien en el móvil",
+    "Que el formulario o las reservas llegan"
+   ]
+  },
+  {
+   "title": "O me encargo *yo*",
+   "prices": [
+    {
+     "name": "Básico",
+     "price": "40 €/mes",
+     "desc": "Lo esencial para tu web."
+    },
+    {
+     "name": "Medio",
+     "price": "80 €/mes",
+     "desc": "Incluye cambios de contenido.",
+     "hl": true
+    },
+    {
+     "name": "Completo",
+     "price": "150 €/mes",
+     "desc": "Mejoras y soporte prioritario."
+    },
+    {
+     "name": "Permanencia",
+     "price": "0",
+     "desc": "Baja con un mes de aviso."
+    }
+   ],
+   "note": "Precios desde. Exentos de IGIC."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Le echo un vistazo a la tuya?",
+   "text": "Mándame tu web y te digo qué cambiaría.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
