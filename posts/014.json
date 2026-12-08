@@ -1,0 +1,39 @@
+{
+ "service": "redes",
+ "caption": "Antes de leer una sola publicación tuya, el cliente mira tu perfil. Y decide en segundos si se queda o se va. 👀\n\nFoto que no se reconoce, una bio que no dice qué haces ni dónde, ninguna forma clara de escribirte… y ese cliente se va a otro perfil.\n\nRevisa estas 4 cosas hoy mismo: te lleva diez minutos y se nota.\n\nY si prefieres que me encargue yo de tus redes, tengo planes desde 80 €/mes, sin permanencia.\n\n👉 Escríbeme por DM y le echo un vistazo a tu perfil.\n\n#Tenerife #RedesSociales #Instagram #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Tu perfil decide antes que tus [publicaciones]",
+   "text": "4 cosas que revisar hoy.",
+   "kicker": "Redes sociales"
+  },
+  {
+   "title": "1. Una foto que *se reconozca*",
+   "text": "Tu logo o tu local, bien recortado. Que en pequeño se vea **quién eres** sin hacer zoom."
+  },
+  {
+   "title": "2. Una bio que *diga qué haces*",
+   "list_style": "ok",
+   "list": [
+    "Qué ofreces, en una frase",
+    "Dónde estás: tu zona",
+    "Qué hacer: reservar, escribir, llamar"
+   ]
+  },
+  {
+   "title": "3. Destacadas *útiles*",
+   "text": "Carta, precios, cómo llegar, opiniones. Lo que te preguntan siempre, **a un toque**."
+  },
+  {
+   "title": "4. Que escribirte sea *fácil*",
+   "text": "Activa el botón «Contactar» con tu WhatsApp. Cada paso de más es un cliente que **se queda sin escribir**."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Reviso tu perfil?",
+   "text": "Gestión de redes desde 80 €/mes. Sin permanencia.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}

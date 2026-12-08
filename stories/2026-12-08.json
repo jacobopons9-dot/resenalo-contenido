@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-08",
+ "stories": [
+  {
+   "kicker": "Una pregunta incómoda",
+   "title": "Si mañana cambias de proveedor, ¿te *llevas tu web*?",
+   "text": "Si la respuesta es «no» o «depende», no es del todo tuya. **Código y dominio a tu nombre**, siempre.",
+   "button": "Hoy 19:30 · Tu web es tuya"
+  },
+  {
+   "theme": "blue",
+   "title": "¿A nombre de quién está tu [dominio]?",
+   "text": "Vota y te explico cómo comprobarlo.",
+   "sticker": "Encuesta: «A mi nombre» / «Del que me hizo la web» / «Ni idea»"
+  }
+ ]
+}
