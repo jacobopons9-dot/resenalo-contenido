@@ -1,5 +1,5 @@
 {
- "next_post_number": 14,
+ "next_post_number": 15,
  "scheduled": [
   {
    "post": "001",
@@ -104,6 +104,14 @@
    "date": "2026-12-16",
    "time": "19:30",
    "buffer_id": "6b16821526ab8c0d8d007e42"
+  },
+  {
+   "post": "014",
+   "service": "redes",
+   "topic": "Tu perfil de Instagram decide antes que tus publicaciones (4 cosas que revisar)",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "buffer_id": "6b17d371f2d1e54d1c7a0515"
   }
  ]
 }
