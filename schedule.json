@@ -1,5 +1,5 @@
 {
- "next_post_number": 15,
+ "next_post_number": 16,
  "scheduled": [
   {
    "post": "001",
@@ -112,6 +112,14 @@
    "date": "2026-12-17",
    "time": "19:30",
    "buffer_id": "6b17d371f2d1e54d1c7a0515"
+  },
+  {
+   "post": "015",
+   "service": "web",
+   "topic": "SEO local: que te encuentren en tu zona (4 cosas que revisar)",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "buffer_id": "6b1925455f26c0863ee341db"
   }
  ]
 }
