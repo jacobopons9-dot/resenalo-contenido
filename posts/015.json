@@ -1,0 +1,47 @@
+{
+ "service": "web",
+ "caption": "¿Buscan lo que haces en tu zona… y aparece otro? 📍\n\nEl SEO local no es magia: es ponerle fácil a Google entender qué haces, dónde y para quién.\n\nEmpieza por lo básico: el mismo nombre, dirección y teléfono en la web y en Google, una página para cada servicio que diga en qué zona trabajas, y una web que cargue rápido en el móvil.\n\nNadie puede prometerte el primer puesto, pero sin esto es mucho más difícil que te encuentren. La web completa (desde 950 €) ya incluye SEO local.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y reviso tu web.\n\n#Tenerife #SEOLocal #PaginasWeb #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Que te encuentren en tu [zona]",
+   "text": "Lo básico del SEO local, sin humo.",
+   "kicker": "SEO local"
+  },
+  {
+   "title": "Google necesita *entenderte*",
+   "text": "Qué haces, dónde y para quién. Si tu web no lo dice claro, **Google tampoco lo sabe**."
+  },
+  {
+   "title": "Revisa estas 4 cosas:",
+   "list_style": "ok",
+   "list": [
+    "Mismo nombre, dirección y teléfono en web y Google",
+    "Una página por servicio, con tu zona",
+    "Ficha de Google completa y enlazada a la web",
+    "Que cargue rápido en el móvil"
+   ]
+  },
+  {
+   "title": "Lo que *no* funciona",
+   "list_style": "x",
+   "list": [
+    "Una sola página que lo mezcla todo",
+    "Datos distintos en cada sitio",
+    "Texto genérico sin decir dónde estás"
+   ]
+  },
+  {
+   "big": "950 €",
+   "title": "Web completa con *SEO local*",
+   "text": "Reservas o citas, blog y SEO local. Precio desde, exento de IGIC.",
+   "note": "Nadie puede garantizarte el primer puesto en Google."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Reviso cómo apareces tú?",
+   "text": "Mándame tu web y te digo qué mejoraría.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
