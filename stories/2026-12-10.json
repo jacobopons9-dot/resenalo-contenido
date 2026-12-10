@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-10",
+ "stories": [
+  {
+   "kicker": "Si tienes un restaurante",
+   "title": "Abre tu carta en el móvil: ¿se lee *sin descargar un PDF*?",
+   "text": "Si hay que hacer zoom o esperar a que cargue, **el cliente se va al de al lado**.",
+   "button": "Hoy 19:30 · Lo que tu web necesita"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Cómo te [reservan] tus clientes?",
+   "text": "Vota y te cuento cómo lo pondría más fácil.",
+   "sticker": "Encuesta: «Por teléfono» / «Por WhatsApp» / «Desde la web» / «Llegan sin reservar»"
+  }
+ ]
+}
