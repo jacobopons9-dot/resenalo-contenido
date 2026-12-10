@@ -1,0 +1,53 @@
+{
+ "service": "mix",
+ "caption": "Peluquerías, centros de estética, uñas, barberías: si tu agenda depende del teléfono, esto es para ti. 💇‍♀️\n\nTu cliente quiere saber tres cosas antes de pedir cita: qué haces, cómo queda y cuándo puede ir. Si para eso tiene que llamarte en horario y esperar a que contestes, lo deja para otro día… o se va a otro sitio.\n\nTres piezas que trabajan juntas: una web donde se pueda pedir cita sin llamar, una ficha de Google cuidada con reseñas recientes y un Instagram que enseñe tu trabajo y diga cómo reservar.\n\nNo hace falta hacerlo todo a la vez. Empieza por la que más te falta.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo por cuál empezaría yo.\n\n#Tenerife #CentroDeEstetica #Peluqueria #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Tu centro de estética, con la agenda [más llena]",
+   "text": "3 piezas que trabajan juntas.",
+   "kicker": "Estética y peluquerías"
+  },
+  {
+   "title": "Si solo se puede pedir cita *llamando*…",
+   "text": "Quien te descubre a las once de la noche no puede reservar. **Lo deja para otro día** o se va a otro sitio."
+  },
+  {
+   "kind": "browser",
+   "title": "1. Una web para pedir cita *sin llamar*",
+   "browser": {
+    "url": "tucentro.com",
+    "h": "Uñas, pestañas\ny tratamientos",
+    "sub": "Elige servicio, día y hora",
+    "cta": "Pedir cita"
+   }
+  },
+  {
+   "kind": "plate",
+   "title": "2. Google con *reseñas recientes*",
+   "text": "Pídela al terminar, cuando el cliente se mira al espejo. Una placa NFC en recepción **se lo pone fácil**."
+  },
+  {
+   "title": "3. Un Instagram que *enseñe tu trabajo*",
+   "list_style": "ok",
+   "list": [
+    "Resultados reales de tu trabajo",
+    "Precios o tratamientos destacados",
+    "Bio que diga cómo reservar",
+    "Botón «Contactar» con WhatsApp"
+   ]
+  },
+  {
+   "big": "950 €",
+   "title": "Web completa con *citas online*",
+   "text": "Reservas o citas, blog y SEO local. Precio desde, exento de IGIC.",
+   "note": "Pago fraccionado disponible. Propuesta en 48 h."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Por cuál empiezo en tu centro?",
+   "text": "Cuéntame qué tienes y te digo qué falta.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
