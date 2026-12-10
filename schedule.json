@@ -1,5 +1,5 @@
 {
- "next_post_number": 16,
+ "next_post_number": 17,
  "scheduled": [
   {
    "post": "001",
@@ -120,6 +120,14 @@
    "date": "2026-12-18",
    "time": "19:30",
    "buffer_id": "6b1925455f26c0863ee341db"
+  },
+  {
+   "post": "016",
+   "service": "mix",
+   "topic": "Estética y peluquerías: 3 piezas para llenar la agenda (web con citas, Google + NFC, Instagram)",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "buffer_id": "6b1a76831c984e8abe19e210"
   }
  ]
 }
