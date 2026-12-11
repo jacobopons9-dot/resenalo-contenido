@@ -104,7 +104,10 @@ def slide(s, i, n):
     k = s.get("kind", "text")
     out = ""
     if s.get("kicker"): out += f'<div class="kicker">{fmt(s["kicker"])}</div>'
-    if s.get("big"): out += f'<div class="big">{fmt(s["big"])}</div>'
+    if s.get("big"):
+        # cifras largas (p. ej. "1.300 €"): fuente menor para que quepan en una línea
+        bst = ' style="font-size:170px;white-space:nowrap"' if len(s["big"]) > 6 else ''
+        out += f'<div class="big"{bst}>{fmt(s["big"])}</div>'
     if s.get("title"):
         tag = "h1" if k == "cover" else "h2"
         out += f"<{tag}>{fmt(s['title'])}</{tag}>"

@@ -1,0 +1,48 @@
+{
+ "service": "web",
+ "caption": "¿Quieres vender por internet? Antes de abrir la tienda, ten claro esto. 🛒\n\nUna tienda online no es subir fotos con un precio. El cliente compra cuando lo tiene todo claro: qué le llega, cuánto paga en total, cuándo lo recibe y qué pasa si algo falla.\n\nSi alguna de esas respuestas no está a la vista, duda… y cierra la pestaña.\n\nRevisa estas 4 cosas antes de lanzarte. Y si quieres que la monte yo, la tienda online (pagos, envíos y pedidos) está desde 1.300 €, con el código y el dominio a tu nombre.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y vemos qué necesita la tuya.\n\n#Tenerife #TiendaOnline #Ecommerce #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Antes de abrir tu [tienda online]",
+   "text": "4 cosas que tu cliente necesita ver para comprar.",
+   "kicker": "Vender por internet"
+  },
+  {
+   "title": "Una tienda no es *subir fotos* con un precio",
+   "text": "El cliente compra cuando lo tiene todo claro. Si duda, **cierra la pestaña** y no vuelve."
+  },
+  {
+   "title": "Revisa estas *4 cosas*",
+   "list_style": "ok",
+   "list": [
+    "Fichas con buenas fotos y descripción",
+    "Precio final claro, envío incluido",
+    "Plazos de entrega y devoluciones visibles",
+    "Pago seguro y WhatsApp para dudas"
+   ]
+  },
+  {
+   "kind": "browser",
+   "title": "Y detrás, que los pedidos *no te desborden*",
+   "browser": {
+    "url": "tutienda.com",
+    "h": "Pedido recibido",
+    "sub": "Pago confirmado · Envío en preparación",
+    "cta": "Ver mi pedido"
+   }
+  },
+  {
+   "big": "1.300 €",
+   "title": "Tienda online *lista para vender*",
+   "text": "Pagos, envíos y pedidos. Precio desde, exento de IGIC.",
+   "note": "Código y dominio a tu nombre. Pago fraccionado disponible."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Qué quieres vender?",
+   "text": "Cuéntamelo y te digo qué necesita tu tienda.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
