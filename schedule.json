@@ -1,5 +1,5 @@
 {
- "next_post_number": 17,
+ "next_post_number": 18,
  "scheduled": [
   {
    "post": "001",
@@ -128,6 +128,14 @@
    "date": "2026-12-19",
    "time": "19:30",
    "buffer_id": "6b1a76831c984e8abe19e210"
+  },
+  {
+   "post": "017",
+   "service": "web",
+   "topic": "Antes de abrir tu tienda online: 4 cosas que el cliente necesita ver para comprar",
+   "date": "2026-12-20",
+   "time": "19:30",
+   "buffer_id": "6b1bc818c1057e0cdfef12cd"
   }
  ]
 }
