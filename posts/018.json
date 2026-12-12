@@ -1,0 +1,37 @@
+{
+ "service": "redes",
+ "caption": "«Es que no sé qué publicar». Si te suena, no eres el único. 🤷\n\nY casi siempre tienen el contenido delante: lo que haces cada día, las preguntas que te repiten los clientes, la gente que trabaja contigo. Lo que para ti es rutina, para quien no te conoce es justo lo que necesita ver para fiarse.\n\nGuarda estas 5 ideas para la próxima vez que te quedes en blanco.\n\nY si prefieres que me encargue yo de tus redes, tengo planes desde 80 €/mes, sin permanencia.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te preparo ideas para tu negocio.\n\n#Tenerife #RedesSociales #IdeasDeContenido #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "¿No sabes qué [publicar]?",
+   "text": "5 ideas que tu negocio ya tiene delante.",
+   "kicker": "Redes sociales"
+  },
+  {
+   "title": "Tu rutina es *contenido*",
+   "text": "Lo que para ti es el día a día, para quien no te conoce es **lo que necesita ver** para fiarse."
+  },
+  {
+   "title": "5 ideas para *esta semana*",
+   "list_style": "ok",
+   "list": [
+    "Cómo se hace algo, paso a paso",
+    "La pregunta que más te repiten",
+    "Quién está detrás del mostrador",
+    "Un antes y un después de tu trabajo",
+    "Qué hay hoy: horario, novedad, plazas"
+   ]
+  },
+  {
+   "title": "Y en cada una, *di qué hacer*",
+   "text": "Reservar, escribir, llamar. Una idea buena sin llamada a la acción **se queda en un like**."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Te preparo las ideas?",
+   "text": "Gestión de redes desde 80 €/mes. Sin permanencia.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
