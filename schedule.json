@@ -1,5 +1,5 @@
 {
- "next_post_number": 18,
+ "next_post_number": 19,
  "scheduled": [
   {
    "post": "001",
@@ -136,6 +136,14 @@
    "date": "2026-12-20",
    "time": "19:30",
    "buffer_id": "6b1bc818c1057e0cdfef12cd"
+  },
+  {
+   "post": "018",
+   "service": "redes",
+   "topic": "¿No sabes qué publicar? 5 ideas de contenido que tu negocio ya tiene delante",
+   "date": "2026-12-21",
+   "time": "19:30",
+   "buffer_id": "6b1d1982eb81417f37ff386e"
   }
  ]
 }
