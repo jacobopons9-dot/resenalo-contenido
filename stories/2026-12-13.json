@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-13",
+ "stories": [
+  {
+   "kicker": "Mira tu ficha de Google",
+   "title": "¿Tus fotos son *de este año*?",
+   "text": "Fotos viejas y horarios sin revisar transmiten dejadez. **El cliente lo ve antes que tu web.**",
+   "button": "Hoy 19:30 · Tu ficha de Google"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Cuándo tocaste tu [ficha] de Google?",
+   "text": "Vota y te digo qué revisaría primero.",
+   "sticker": "Encuesta: «Este mes» / «Este año» / «Ni me acuerdo» / «No tengo ficha»"
+  }
+ ]
+}
