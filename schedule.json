@@ -1,5 +1,5 @@
 {
- "next_post_number": 19,
+ "next_post_number": 20,
  "scheduled": [
   {
    "post": "001",
@@ -144,6 +144,14 @@
    "date": "2026-12-21",
    "time": "19:30",
    "buffer_id": "6b1d1982eb81417f37ff386e"
+  },
+  {
+   "post": "019",
+   "service": "web",
+   "topic": "Lo que tu web tiene que decir sin hacer scroll (la primera pantalla en el móvil)",
+   "date": "2026-12-22",
+   "time": "19:30",
+   "buffer_id": "6b1e6b2857640054286bdfe0"
   }
  ]
 }
