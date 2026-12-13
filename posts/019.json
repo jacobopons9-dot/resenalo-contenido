@@ -1,0 +1,50 @@
+{
+ "service": "web",
+ "caption": "Alguien entra en tu web desde el móvil. Antes de hacer scroll, ya ha decidido si se queda o se va. 📱\n\nEn esa primera pantalla tiene que entender tres cosas: qué haces, dónde estás y cómo te escribe o te reserva. Si para saberlo tiene que bajar, buscar o adivinar, se va a la siguiente opción.\n\nAbre tu web en el móvil ahora y compruébalo. Sin hacer scroll.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo qué cambiaría en la tuya. Propuesta en 48 h.\n\n#Tenerife #PaginasWeb #DiseñoWeb #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Lo que tu web tiene que decir [sin hacer scroll]",
+   "text": "La primera pantalla en el móvil decide si se quedan.",
+   "kicker": "Diseño web"
+  },
+  {
+   "title": "Tienes *una pantalla*",
+   "text": "Quien entra desde el móvil no lee: mira. Si no entiende rápido qué ofreces, **vuelve atrás y entra en otra**."
+  },
+  {
+   "title": "Lo que tiene que *verse arriba*",
+   "list_style": "ok",
+   "list": [
+    "Qué haces, en una frase clara",
+    "Dónde estás o a qué zona llegas",
+    "Un botón para escribir o reservar"
+   ]
+  },
+  {
+   "title": "Lo que *sobra* ahí",
+   "list_style": "x",
+   "list": [
+    "Un «Bienvenidos a nuestra web»",
+    "Una foto enorme sin texto",
+    "El contacto escondido al final"
+   ]
+  },
+  {
+   "kind": "browser",
+   "title": "Así, *de un vistazo*",
+   "browser": {
+    "url": "tunegocio.com",
+    "h": "Fisioterapia en La Laguna",
+    "sub": "Lunes a sábado · De 9 a 20 h",
+    "cta": "Pedir cita"
+   }
+  },
+  {
+   "theme": "blue",
+   "title": "¿Reviso la tuya?",
+   "text": "Te digo qué cambiaría en tu primera pantalla. Propuesta en 48 h.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
