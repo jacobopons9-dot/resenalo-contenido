@@ -1,5 +1,5 @@
 {
- "next_post_number": 20,
+ "next_post_number": 21,
  "scheduled": [
   {
    "post": "001",
@@ -152,6 +152,14 @@
    "date": "2026-12-22",
    "time": "19:30",
    "buffer_id": "6b1e6b2857640054286bdfe0"
+  },
+  {
+   "post": "020",
+   "service": "nfc",
+   "topic": "Contesta tus reseñas de Google, también las malas (cómo responder a malas y buenas)",
+   "date": "2026-12-23",
+   "time": "19:30",
+   "buffer_id": "6b1fbcb5393dc6031be3b743"
   }
  ]
 }
