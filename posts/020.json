@@ -1,0 +1,66 @@
+{
+ "service": "nfc",
+ "caption": "Una reseña mala sin contestar dice más de tu negocio que la propia reseña. 💬\n\nQuien busca tu negocio en Google no solo lee lo que opinan tus clientes: lee cómo respondes. Una respuesta tranquila y educada a una crítica transmite más confianza que diez reseñas buenas sin contestar.\n\nY a las buenas, también: dar las gracias de verdad cuesta un minuto y se nota.\n\nSi no tienes tiempo para estar encima, me encargo yo de tu ficha de Google, respuesta a reseñas incluida.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y le echo un vistazo a tus reseñas.\n\n#Tenerife #ReseñasGoogle #GoogleBusiness #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Contesta tus reseñas. [También las malas]",
+   "text": "Quien lee tu ficha también lee cómo respondes.",
+   "kicker": "Reseñas en Google"
+  },
+  {
+   "title": "Tu respuesta la lee *el siguiente cliente*",
+   "text": "Una crítica sin contestar parece que te da igual. **Bien contestada, transmite confianza.**"
+  },
+  {
+   "title": "A una reseña *mala*",
+   "list_style": "ok",
+   "list": [
+    "Da las gracias y no discutas",
+    "Reconoce lo que falló, sin excusas",
+    "Di qué has cambiado o invita a hablarlo en privado"
+   ]
+  },
+  {
+   "title": "Lo que *no* hay que hacer",
+   "list_style": "x",
+   "list": [
+    "Contestar en caliente",
+    "Copiar y pegar la misma frase",
+    "Dejarla semanas sin respuesta"
+   ]
+  },
+  {
+   "title": "A una *buena*, también",
+   "list_style": "ok",
+   "list": [
+    "Agradece con su nombre",
+    "Menciona lo que destacó",
+    "Invítale a volver"
+   ]
+  },
+  {
+   "title": "¿Sin tiempo? *Lo hago yo*",
+   "prices": [
+    {
+     "name": "Básico",
+     "price": "50 €/mes",
+     "desc": "Tu ficha cuidada y al día."
+    },
+    {
+     "name": "Completo",
+     "price": "100 €/mes",
+     "desc": "Publicaciones, fotos y respuesta a reseñas.",
+     "hl": true
+    }
+   ],
+   "note": "Precios desde. Exentos de IGIC. Sin permanencia."
+  },
+  {
+   "theme": "blue",
+   "title": "¿Miro tus reseñas?",
+   "text": "Te digo cómo contestaría las que tienes pendientes.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
