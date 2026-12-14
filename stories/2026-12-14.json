@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-14",
+ "stories": [
+  {
+   "kicker": "Antes de pedir presupuesto",
+   "title": "No elijas la web por el precio, *elígela por lo que tiene que hacer*",
+   "text": "¿Que te escriban? ¿Reservas? ¿Que te encuentren en tu zona? **La respuesta decide si te basta una landing.**",
+   "button": "Hoy 19:30 · ¿Qué web necesitas?"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Qué tiene que hacer tu [web]?",
+   "text": "Vota y te digo qué tipo de web te encaja.",
+   "sticker": "Encuesta: «Que me escriban» / «Reservas o citas» / «Vender online» / «Aún no lo sé»"
+  }
+ ]
+}
