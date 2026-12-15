@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-15",
+ "stories": [
+  {
+   "kicker": "Placa NFC de reseñas",
+   "title": "Si tu cliente tiene que buscarla, *no la va a usar*",
+   "text": "Ponla donde ya mira al final: **la caja, la mesa o el mostrador.** No escondida detrás de la puerta.",
+   "button": "Hoy 19:30 · Dónde poner tu placa"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Dónde [pondrías] tu placa?",
+   "text": "Vota y te digo si es buen sitio para tu negocio.",
+   "sticker": "Encuesta: «En la caja» / «En las mesas» / «En la puerta» / «Aún no tengo»"
+  }
+ ]
+}
