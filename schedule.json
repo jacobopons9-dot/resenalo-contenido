@@ -1,5 +1,5 @@
 {
- "next_post_number": 21,
+ "next_post_number": 22,
  "scheduled": [
   {
    "post": "001",
@@ -160,6 +160,14 @@
    "date": "2026-12-23",
    "time": "19:30",
    "buffer_id": "6b1fbcb5393dc6031be3b743"
+  },
+  {
+   "post": "021",
+   "service": "web",
+   "topic": "Las fotos de tu web venden o espantan (fotos propias frente a fotos de banco)",
+   "date": "2026-12-24",
+   "time": "19:30",
+   "buffer_id": "6b210e30e8a49a7f8b8954c1"
   }
  ]
 }
