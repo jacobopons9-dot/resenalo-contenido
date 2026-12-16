@@ -1,5 +1,5 @@
 {
- "next_post_number": 22,
+ "next_post_number": 23,
  "scheduled": [
   {
    "post": "001",
@@ -168,6 +168,14 @@
    "date": "2026-12-24",
    "time": "19:30",
    "buffer_id": "6b210e30e8a49a7f8b8954c1"
+  },
+  {
+   "post": "022",
+   "service": "nfc",
+   "topic": "Cómo pedir la reseña sin pasar vergüenza (el momento, la frase y lo que no hacer)",
+   "date": "2026-12-25",
+   "time": "19:30",
+   "buffer_id": "6b225f8978083b44cb27b9a8"
   }
  ]
 }
