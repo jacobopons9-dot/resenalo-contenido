@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-16",
+ "stories": [
+  {
+   "kicker": "Mantenimiento web",
+   "title": "¿Cuándo fue la última vez que *cambiaste algo* en tu web?",
+   "text": "Si tus horarios o precios han cambiado y la web no, **el cliente llega con información que ya no vale.**",
+   "button": "Hoy 19:30 · Mantenimiento web"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Cada cuánto [actualizas] tu web?",
+   "text": "Vota y te digo qué revisaría yo primero en la tuya.",
+   "sticker": "Encuesta: «Cada mes» / «Cuando me acuerdo» / «Nunca la he tocado» / «No tengo web»"
+  }
+ ]
+}

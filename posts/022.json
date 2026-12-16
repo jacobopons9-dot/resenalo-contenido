@@ -1,0 +1,49 @@
+{
+ "service": "nfc",
+ "caption": "Muchos clientes contentos se van sin dejarte reseña. No porque no quieran: porque nadie se lo ha pedido. 🙋\n\nPedirla da vergüenza, lo sé. Pero no es suplicar: es recordarle a alguien que su opinión ayuda a otros a decidir. Y el mejor momento es justo al final, cuando todavía está en tu negocio.\n\nUna frase corta, natural y sin presión. Y pídesela a todos tus clientes, no solo a los que crees que te pondrán cinco estrellas: así lo marcan las normas de Google.\n\nLo que más frena es el «ya lo haré luego». Por eso la placa NFC ayuda: acercan el móvil y la ficha de Google se abre al momento.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te preparo la placa con tu marca.\n\n#Tenerife #ReseñasGoogle #PlacaNFC #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Pide la reseña [sin pasar vergüenza]",
+   "text": "El momento, la frase y lo que no debes hacer.",
+   "kicker": "Reseñas en Google"
+  },
+  {
+   "title": "Si no la pides, *no llega*",
+   "text": "Muchos clientes contentos se van sin escribir nada. **No es que no quieran: es que nadie se lo ha pedido.**"
+  },
+  {
+   "title": "El momento: *al final*",
+   "list_style": "ok",
+   "list": [
+    "Al cobrar, en la caja o el mostrador",
+    "Al entregar el trabajo terminado",
+    "Cuando el cliente te da las gracias"
+   ]
+  },
+  {
+   "title": "La frase: *corta y sin presión*",
+   "text": "«¿Me dejarías una reseña en Google? **A otros clientes les ayuda mucho a decidir.**» Y ya está."
+  },
+  {
+   "title": "Lo que *no* debes hacer",
+   "list_style": "x",
+   "list": [
+    "Ofrecer algo a cambio de la reseña",
+    "Pedírsela solo a los que están contentos",
+    "Mandar un enlace largo que nadie abre"
+   ]
+  },
+  {
+   "title": "Que sea *fácil*",
+   "kind": "plate",
+   "text": "Con una placa NFC acercan el móvil y **se abre tu ficha de Google al momento.**"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Te preparo tu placa?",
+   "text": "Personalizada con tu marca y enlazada a tu ficha de Google.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
