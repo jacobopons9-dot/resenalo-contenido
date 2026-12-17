@@ -1,0 +1,49 @@
+{
+ "service": "web",
+ "caption": "Si cada día te preguntan lo mismo por WhatsApp, a tu web le falta algo. 💬\n\nHorarios, precios, zona, cómo reservar, cuánto tarda… Cada duda que tu web no responde es un cliente que te escribe y espera, o que se va a otro que sí lo explica.\n\nUna sección de preguntas frecuentes bien hecha responde por ti a cualquier hora. Apunta lo que te repiten esta semana y ya tienes la mitad del trabajo.\n\nRespuestas cortas, con datos concretos y un botón para escribirte al final.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo qué preguntas pondría yo en la tuya.\n\n#Tenerife #DiseñoWeb #NegociosLocales #PáginaWeb #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Lo que te preguntan cada día, [en tu web]",
+   "text": "Preguntas frecuentes que responden por ti.",
+   "kicker": "Diseño web"
+  },
+  {
+   "title": "Si te lo preguntan por WhatsApp, *falta en tu web*",
+   "text": "Horarios, precios, zona, cómo reservar… **Cada duda sin respuesta es un cliente que espera o que se va.**"
+  },
+  {
+   "title": "Empieza por *apuntarlas*",
+   "list_style": "ok",
+   "list": [
+    "Lo que te preguntan por teléfono",
+    "Lo que te escriben por WhatsApp o DM",
+    "Lo que te preguntan en el mostrador"
+   ]
+  },
+  {
+   "title": "Respuestas *cortas y concretas*",
+   "list_style": "ok",
+   "list": [
+    "Una pregunta, una respuesta clara",
+    "Con datos: horario, zona, plazos",
+    "Y al final, un botón para escribirte"
+   ]
+  },
+  {
+   "title": "Lo que *no* funciona",
+   "list_style": "x",
+   "list": [
+    "Respuestas largas que no dicen nada",
+    "Preguntas que nadie te hace",
+    "Esconderlas donde nadie las encuentra"
+   ]
+  },
+  {
+   "theme": "blue",
+   "title": "¿Te preparo las tuyas?",
+   "text": "Webs desde 500 €, exento de IGIC. Propuesta en 48 h.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
