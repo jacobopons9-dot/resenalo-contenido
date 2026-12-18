@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-18",
+ "stories": [
+  {
+   "kicker": "SEO local",
+   "title": "Busca en Google *lo que haces + tu zona*",
+   "text": "Así te buscan tus clientes: «fisioterapia en La Laguna». **Si no sales tú, eligen a otro.**",
+   "button": "Hoy 19:30 · SEO local"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Sales cuando buscan [tu servicio]?",
+   "text": "Vota y, si quieres, hago la búsqueda por ti y te cuento qué veo.",
+   "sticker": "Encuesta: «Salgo arriba» / «Salgo, pero abajo» / «No salgo» / «Nunca lo he mirado»"
+  }
+ ]
+}
