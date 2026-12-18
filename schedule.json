@@ -1,5 +1,5 @@
 {
- "next_post_number": 24,
+ "next_post_number": 25,
  "scheduled": [
   {
    "post": "001",
@@ -184,6 +184,14 @@
    "date": "2026-12-26",
    "time": "19:30",
    "buffer_id": "6b23b10c048c522fefc27bb6"
+  },
+  {
+   "post": "024",
+   "service": "redes",
+   "topic": "Contesta los DMs y comentarios: cada mensaje sin responder es un cliente que se enfría (qué funciona, qué espanta y el siguiente paso)",
+   "date": "2026-12-27",
+   "time": "19:30",
+   "buffer_id": "6b250288528dc8e768435ad4"
   }
  ]
 }
