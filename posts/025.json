@@ -1,0 +1,49 @@
+{
+ "service": "web",
+ "caption": "Tu web gusta, pero nadie te escribe desde ella. Muchas veces el problema no es el diseño: es lo difícil que es contactarte. 📲\n\nNadie va a copiar tu número a mano ni bajar hasta el final de la página para encontrar cómo escribirte. Desde el móvil, si no está a un toque, se va a la siguiente opción.\n\nUn botón de WhatsApp siempre a la vista, un teléfono que se pulsa para llamar y un formulario corto. Y una frase que diga cuándo vas a contestar.\n\nSi quieres, reviso cómo te escriben desde tu web. Webs desde 500 €, con propuesta en 48 h.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil.\n\n#Tenerife #DiseñoWeb #WhatsApp #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Diseño web",
+   "title": "Tu web gusta, pero [nadie te escribe]",
+   "text": "Casi siempre falla cómo contactarte."
+  },
+  {
+   "title": "Si cuesta escribirte, *no te escriben*",
+   "text": "Nadie copia tu número a mano ni busca el contacto al final de la página. **Tiene que estar a un toque.**"
+  },
+  {
+   "title": "Lo que *funciona*",
+   "list_style": "ok",
+   "list": [
+    "Botón de WhatsApp siempre a la vista en el móvil",
+    "Un teléfono que se pulsa para llamar",
+    "Formulario corto: nombre, contacto y qué necesita"
+   ]
+  },
+  {
+   "title": "Lo que *frena*",
+   "list_style": "x",
+   "list": [
+    "El contacto solo al final de la página",
+    "Un número que no se puede pulsar",
+    "Formularios con diez campos obligatorios"
+   ]
+  },
+  {
+   "title": "Di *cuándo contestas*",
+   "text": "«Te respondo hoy» o «Te llamo en 24 h». **Saber qué pasa después da confianza para escribir.**"
+  },
+  {
+   "kind": "browser",
+   "title": "Ejemplo: *todo a un toque*",
+   "browser": {"url": "tunegocio.com", "h": "Reformas en Santa Cruz", "sub": "Presupuesto sin compromiso", "cta": "Pedir presupuesto"}
+  },
+  {
+   "theme": "blue",
+   "title": "¿Reviso cómo te escriben desde tu web?",
+   "text": "Webs desde 500 €, exento de IGIC. Propuesta en 48 h.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}

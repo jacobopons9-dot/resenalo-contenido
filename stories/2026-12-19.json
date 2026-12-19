@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-19",
+ "stories": [
+  {
+   "kicker": "Estética y peluquerías",
+   "title": "Quien te descubre de noche *no puede llamarte*",
+   "text": "Si la cita solo se pide por teléfono, **lo deja para otro día o reserva en otro sitio.**",
+   "button": "Hoy 19:30 · Agenda más llena"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Cómo te [piden cita]?",
+   "text": "Vota y te digo qué cambiaría yo primero en tu negocio.",
+   "sticker": "Encuesta: «Llamando» / «Por WhatsApp» / «Online, desde la web» / «Un poco de todo»"
+  }
+ ]
+}
