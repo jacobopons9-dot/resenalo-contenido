@@ -1,5 +1,5 @@
 {
- "next_post_number": 25,
+ "next_post_number": 26,
  "scheduled": [
   {
    "post": "001",
@@ -192,6 +192,14 @@
    "date": "2026-12-27",
    "time": "19:30",
    "buffer_id": "6b250288528dc8e768435ad4"
+  },
+  {
+   "post": "025",
+   "service": "web",
+   "topic": "Tu web gusta, pero nadie te escribe: que contactarte esté a un toque (WhatsApp, teléfono que se pulsa, formulario corto)",
+   "date": "2026-12-28",
+   "time": "19:30",
+   "buffer_id": "6b265410b69b913abbb8c497"
   }
  ]
 }
