@@ -1,5 +1,5 @@
 {
- "next_post_number": 26,
+ "next_post_number": 27,
  "scheduled": [
   {
    "post": "001",
@@ -200,6 +200,14 @@
    "date": "2026-12-28",
    "time": "19:30",
    "buffer_id": "6b265410b69b913abbb8c497"
+  },
+  {
+   "post": "026",
+   "service": "mix",
+   "topic": "Hoteles y apartamentos: tu huésped te investiga antes de reservar (Google, web con reservas, Instagram y reseña en el check-out con NFC)",
+   "date": "2026-12-29",
+   "time": "19:30",
+   "buffer_id": "6b27a58c544619e160faab2a"
   }
  ]
 }
