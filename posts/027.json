@@ -1,0 +1,40 @@
+{
+ "service": "web",
+ "caption": "¿Estás pensando en hacer tu web? Lo que más la retrasa casi nunca es el diseño: son los textos y las fotos que faltan. 📂\n\nUna web completa tarda de 2 a 4 semanas, pero ese plazo empieza a contar cuando tengo tus textos y tus fotos. Si los preparas antes, la web sale antes y sale mejor.\n\nNo hace falta que lo tengas perfecto: con tu logo, unas fotos reales de tu negocio, lo que ofreces y tus datos de contacto ya podemos empezar. El resto lo vemos juntos en una videollamada.\n\nWebs desde 500 €, con presupuesto cerrado y primera propuesta en 48 h.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te paso la lista.\n\n#Tenerife #DiseñoWeb #PáginaWeb #NegociosLocales #ReseñaloAgency",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "Diseño web",
+   "title": "Antes de pedir tu web, [prepara esto]",
+   "text": "Lo que hace que salga antes y mejor."
+  },
+  {
+   "title": "Lo que retrasa una web *no es el diseño*",
+   "text": "Una web completa tarda de 2 a 4 semanas **desde que tengo tus textos y fotos.** Si faltan, todo espera."
+  },
+  {
+   "title": "Ten a mano *esto*",
+   "list_style": "ok",
+   "list": [
+    "Tu logo y tus colores, si ya los tienes",
+    "Fotos reales de tu local, tu equipo y tu trabajo",
+    "Lo que ofreces, con precios si los publicas",
+    "Horario, zona y cómo quieres que te contacten"
+   ]
+  },
+  {
+   "title": "Y piensa *qué tiene que conseguir*",
+   "text": "Llamadas, reservas, presupuestos o ventas. **Cada web se diseña para un objetivo.**"
+  },
+  {
+   "title": "No tiene que estar *perfecto*",
+   "text": "Con lo básico empezamos. **El resto lo vemos juntos por videollamada.**"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Te paso la lista?",
+   "text": "Webs desde 500 €, exento de IGIC. Presupuesto cerrado y propuesta en 48 h.",
+   "button": "Escríbeme por DM"
+  }
+ ]
+}
