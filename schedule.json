@@ -1,5 +1,5 @@
 {
- "next_post_number": 28,
+ "next_post_number": 29,
  "scheduled": [
   {
    "post": "001",
@@ -216,6 +216,14 @@
    "date": "2026-12-30",
    "time": "19:30",
    "buffer_id": "6b28f7183e8f671930b0c238"
+  },
+  {
+   "post": "028",
+   "service": "redes",
+   "topic": "Graba tu negocio con el móvil: 4 trucos para vídeos que se ven bien sin equipo (vertical, luz, sonido y el primer segundo)",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "buffer_id": "6b2a48bb7b2848b682e26185"
   }
  ]
 }
