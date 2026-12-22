@@ -1,49 +1,126 @@
 {
  "service": "web",
  "caption": "Si cada día te preguntan lo mismo por WhatsApp, a tu web le falta algo. 💬\n\nHorarios, precios, zona, cómo reservar, cuánto tarda… Cada duda que tu web no responde es un cliente que te escribe y espera, o que se va a otro que sí lo explica.\n\nUna sección de preguntas frecuentes bien hecha responde por ti a cualquier hora. Apunta lo que te repiten esta semana y ya tienes la mitad del trabajo.\n\nRespuestas cortas, con datos concretos y un botón para escribirte al final.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo qué preguntas pondría yo en la tuya.\n\n#Tenerife #DiseñoWeb #NegociosLocales #PáginaWeb #ReseñaloAgency",
+ "format": "notas",
  "slides": [
   {
-   "kind": "cover",
-   "title": "Lo que te preguntan cada día, [en tu web]",
-   "text": "Preguntas frecuentes que responden por ti.",
-   "kicker": "Diseño web"
-  },
-  {
-   "title": "Si te lo preguntan por WhatsApp, *falta en tu web*",
-   "text": "Horarios, precios, zona, cómo reservar… **Cada duda sin respuesta es un cliente que espera o que se va.**"
-  },
-  {
-   "title": "Empieza por *apuntarlas*",
-   "list_style": "ok",
-   "list": [
-    "Lo que te preguntan por teléfono",
-    "Lo que te escriben por WhatsApp o DM",
-    "Lo que te preguntan en el mostrador"
+   "title": "Lo que te preguntan cada día",
+   "notes": [
+    {
+     "t": "¿abrís los domingos?",
+     "x": 70,
+     "y": 480,
+     "w": 430,
+     "r": -4,
+     "c": ""
+    },
+    {
+     "t": "¿cuánto cuesta?",
+     "x": 560,
+     "y": 450,
+     "w": 430,
+     "r": 3,
+     "c": "a"
+    },
+    {
+     "t": "¿tenéis parking?",
+     "x": 120,
+     "y": 860,
+     "w": 420,
+     "r": 3,
+     "c": "r"
+    },
+    {
+     "t": "¿se puede reservar?",
+     "x": 570,
+     "y": 820,
+     "w": 440,
+     "r": -3,
+     "c": "w"
+    }
    ]
   },
   {
-   "title": "Respuestas *cortas y concretas*",
-   "list_style": "ok",
-   "list": [
-    "Una pregunta, una respuesta clara",
-    "Con datos: horario, zona, plazos",
-    "Y al final, un botón para escribirte"
+   "title": "Cada nota es alguien esperando",
+   "notes": [
+    {
+     "t": "Hola, ¿a qué hora cerráis?\n\n(nadie contesta y se va a otro)",
+     "x": 150,
+     "y": 500,
+     "w": 780,
+     "r": -3,
+     "c": "",
+     "h": 520,
+     "fs": 112
+    }
    ]
   },
   {
-   "title": "Lo que *no* funciona",
-   "list_style": "x",
-   "list": [
-    "Respuestas largas que no dicen nada",
-    "Preguntas que nadie te hace",
-    "Esconderlas donde nadie las encuentra"
+   "title": "Pégalas en tu web",
+   "notes": [
+    {
+     "t": "¿Tenéis parking?\n<b>Sí, detrás del local.</b>",
+     "x": 80,
+     "y": 340,
+     "w": 690,
+     "r": -2,
+     "c": "",
+     "h": 220,
+     "fs": 80
+    },
+    {
+     "t": "¿Abrís los domingos?\n<b>De 9 a 14 h.</b>",
+     "x": 300,
+     "y": 645,
+     "w": 700,
+     "r": 2,
+     "c": "a",
+     "h": 220,
+     "fs": 80
+    },
+    {
+     "t": "¿Se reserva?\n<b>Aquí, en un toque.</b>",
+     "x": 80,
+     "y": 950,
+     "w": 690,
+     "r": -2,
+     "c": "w",
+     "h": 220,
+     "fs": 80
+    }
    ]
   },
   {
-   "theme": "blue",
-   "title": "¿Te preparo las tuyas?",
-   "text": "Webs desde 500 €, exento de IGIC. Propuesta en 48 h.",
-   "button": "Escríbeme por DM"
+   "title": "Corto y con datos",
+   "notes": [
+    {
+     "t": "<s>Disponemos de un amplio horario adaptado a sus necesidades</s>",
+     "x": 90,
+     "y": 330,
+     "w": 820,
+     "r": -2,
+     "c": "r",
+     "h": 360,
+     "fs": 92
+    },
+    {
+     "t": "<b>De lunes a sábado, de 9 a 20 h</b>",
+     "x": 200,
+     "y": 800,
+     "w": 780,
+     "r": 2,
+     "c": "",
+     "h": 320,
+     "fs": 118
+    }
+   ]
+  },
+  {
+   "cta": {
+    "title": "¿Las pongo yo en tu web?",
+    "text": "Webs desde 500 €, exento de IGIC. Propuesta en 48 h.",
+    "btn": "Escríbeme por DM"
+   }
   }
  ]
 }

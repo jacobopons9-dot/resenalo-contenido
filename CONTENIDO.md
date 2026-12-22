@@ -37,22 +37,35 @@ El servicio que toca se calcula con `schedule.json` → el número de publicacio
 Primera persona (Jacobo), tuteando, cercano y directo. Frases cortas. Útil antes que comercial: primero se da valor, después la llamada a la acción.
 Texto de la publicación: gancho en la primera línea, 2–4 párrafos cortos, llamada a la acción ("Escríbeme por DM" o "por WhatsApp desde el botón «Contactar» del perfil"; nunca "enlace en el perfil") y 4–6 hashtags (#Tenerife siempre).
 
-## Formato del carrusel
-- 4–7 diapositivas. La 1 es la portada (`kind: cover`) con un gancho fuerte y una palabra entre [corchetes]. La última, en `theme: blue`, con botón.
-- Herramientas de la plantilla (`tools/render.py`): `title`, `text`, `kicker`, `list` (+ `list_style` x/ok), `prices`, `big`, `note`, `kind: browser|plate`, `button`, `wa`.
-- `[texto]` = caja azul · `*texto*` = cursiva azul cielo · `**texto**` = negrita en el párrafo.
-- Si el renderizado avisa de desbordamiento, hay que acortar el texto.
+## Formato del carrusel (desde el 23/12/2026)
+La plantilla oscura antigua (`tools/render.py`) está RETIRADA por repetitiva: no usarla. Cada carrusel es un objeto que el dueño de un negocio ya conoce. Se renderiza con `tools/render_formatos.py posts/NNN.json img/v2/NNN` (añadir `--story` para 1080x1920).
+| format | Qué es | Ejemplo para copiar la estructura |
+|---|---|---|
+| `chat` | conversación; `tema: noche` y `name` para variar | 024, 026 |
+| `comanda` | nota de cocina escrita a mano y «la cuenta» al final | 022, 027 |
+| `visor` | cámara con dibujo (`scene`: plato, horizontal, luz, banco, oscura, persona, sonido, primer) | 021, 028 |
+| `resena` | una reseña y su respuesta | 020 |
+| `notas` | notas adhesivas sobre pared verde | 023 |
+| `cartel` | cartel colgado en la puerta | 025 |
+Reglas:
+- Nunca el mismo formato dos días seguidos (campo `format` en schedule.json). Ir rotando los seis y elegir el que mejor cuente el tema.
+- 5 o 6 diapositivas. La portada engancha sola, con una situación concreta del negocio, no con un consejo genérico. Una idea por diapositiva, títulos de menos de 9 palabras. La última lleva `cta`.
+- Contar una historia o enseñar un ejemplo. Prohibido volver a «Lo que funciona / Lo que no» con listas de ✓ y ✕.
+- Variar la historia, no solo el tema: distinto negocio (bar, peluquería, taller, clínica, tienda, alojamiento), distinta conversación y distinta frase final. No reutilizar textos de carruseles anteriores.
+- Conversaciones y reseñas son ejemplos inventados: nombre de pila o «Un cliente», nunca un negocio ni presentadas como un caso real.
+- Se pueden añadir dibujos nuevos (`scene`) con formas planas y la misma paleta: azul #2E6BFF, amarillo #FFC83D, rojo #E5402F, verde #0E7C4A, azul noche #0A1230.
+- Si avisa de desbordamiento, acortar el texto. Si da ERROR de tipografías, ejecutar `npm i` y repetir; si sigue fallando, NO publicar. Mirar siempre todas las imágenes: títulos en Unbounded (ancha), nunca en una letra tipo Times.
 
 ## Publicación
 - Buffer, canal Instagram `6b11abf38541f09ecb3368bf`, carrusel (`type: post`, `shouldShareToFeed: true`), `customScheduled` a las 19:30 hora de Canarias.
-- Imágenes: `https://raw.githubusercontent.com/jacobopons9-dot/resenalo-contenido/main/img/NNN/XX.jpg`
+- Imágenes: `https://raw.githubusercontent.com/jacobopons9-dot/resenalo-contenido/main/img/v2/NNN/XX.jpg`
 - El plan gratuito de Buffer admite 10 publicaciones programadas a la vez: como máximo 9 carruseles en cola, para dejar siempre un hueco al reel del día.
 
 ## Stories (2 al día, las sube Jacobo a mano desde el móvil)
-- Cada día: `stories/AAAA-MM-DD.json` → `img/stories/AAAA-MM-DD/01.jpg` y `02.jpg`, con `tools/render_story.py` (1080×1920, misma plantilla).
+- Cada día: `stories/AAAA-MM-DD.json` → `img/stories/AAAA-MM-DD/01.jpg` y `02.jpg`, con `tools/render_formatos.py stories/AAAA-MM-DD.json img/stories/AAAA-MM-DD --story` (1080×1920). El JSON lleva `date`, `format`, `slides` (2) y `sticker`. Usar un formato distinto al del día anterior y al del carrusel de hoy.
 - Mismas reglas de datos, prohibiciones y tono que los carruseles. No repetir el gancho de días anteriores.
 - Story 1: valor (un consejo, una prueba rápida, un error típico, un antes/después descrito) o el tema del carrusel que sale ese día.
-- Story 2: interacción, con `theme: blue` y `sticker` (encuesta, caja de preguntas, sticker de enlace a WhatsApp, «responde con un emoji»). El campo `sticker` deja el hueco y dice qué sticker añadir; no se pinta.
+- Story 2: interacción, con una diapositiva `hueco` ({title, text, bg}: fondo liso que deja sitio para el sticker) y `sticker` en el JSON (encuesta, caja de preguntas, sticker de enlace a WhatsApp, «responde con un emoji»). El campo `sticker` deja el hueco y dice qué sticker añadir; no se pinta.
 - Nada importante en los 250 px de arriba ni en los 330 px de abajo. Si avisa de desbordamiento, acortar.
 - Entrega: se envían a Jacobo por notificación con los enlaces raw de GitHub y el sticker que tiene que añadir.
 

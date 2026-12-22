@@ -1,53 +1,78 @@
 {
  "service": "mix",
  "caption": "¿Tienes un hotel, apartamentos vacacionales o una casa rural? Antes de reservar, tu huésped ya te ha investigado. 🏨\n\nTe busca en Google y lee las reseñas. Entra en tu web para ver fotos, ubicación y si puede reservar. Y muchas veces pasa por tu Instagram para ver cómo es de verdad.\n\nSi en alguno de esos pasos encuentra dudas, fotos viejas o un «llámanos para consultar», sigue mirando otras opciones.\n\nY cuando se va contento, es el mejor momento para pedirle la reseña que ayudará al siguiente huésped a decidir.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo qué paso revisaría primero en tu alojamiento.\n\n#Tenerife #Hoteles #AlquilerVacacional #TurismoTenerife #NegociosLocales #ReseñaloAgency",
+ "format": "chat",
  "slides": [
   {
-   "kind": "cover",
-   "title": "Tu huésped te investiga [antes de reservar]",
-   "text": "Los 3 sitios donde decide si se queda contigo.",
-   "kicker": "Hoteles y apartamentos"
+   "name": "Escapada a Tenerife",
+   "status": "Marta, Dani y tú",
+   "tema": "noche",
+   "title": "Tu huésped te investiga antes de reservar",
+   "msgs": [
+    {
+     "t": "¿Miramos estos apartamentos?",
+     "h": "22:10"
+    }
+   ],
+   "input": 1
   },
   {
-   "title": "1. Te busca *en Google*",
-   "text": "Lo primero que ve es tu ficha: fotos, ubicación y **reseñas recientes**. Si las últimas son de hace años, duda."
-  },
-  {
-   "kind": "browser",
-   "title": "2. Entra en tu web para *reservar*",
-   "browser": {
-    "url": "tualojamiento.com",
-    "h": "Apartamentos\nfrente al mar",
-    "sub": "Elige fechas y reserva",
-    "cta": "Ver disponibilidad"
-   }
-  },
-  {
-   "title": "3. Mira tu Instagram *para ver cómo es*",
-   "list_style": "ok",
-   "list": [
-    "Fotos reales de habitaciones y zonas",
-    "Lo que hay cerca: playa, restaurantes",
-    "Bio con ubicación y cómo reservar",
-    "Botón «Contactar» con WhatsApp"
+   "name": "Escapada a Tenerife",
+   "status": "Marta, Dani y tú",
+   "tema": "noche",
+   "title": "Primero, en Google",
+   "msgs": [
+    {
+     "t": "Las últimas reseñas son de hace tres años",
+     "h": "22:12"
+    },
+    {
+     "me": 1,
+     "t": "Uy. ¿Seguirán abiertos?",
+     "h": "22:13"
+    }
    ]
   },
   {
-   "kind": "plate",
-   "title": "Y al irse, *pídele la reseña*",
-   "text": "En el check-out, con una placa NFC en recepción: acerca el móvil y **se abre tu ficha de Google.**"
+   "name": "Escapada a Tenerife",
+   "status": "Marta, Dani y tú",
+   "tema": "noche",
+   "title": "Luego, en tu web",
+   "msgs": [
+    {
+     "t": "No veo si está libre. Pone «consultar»",
+     "h": "22:15"
+    },
+    {
+     "me": 1,
+     "t": "Qué pereza. Busca otro",
+     "h": "22:15"
+    }
+   ]
   },
   {
-   "big": "950 €",
-   "title": "Web completa con *reservas*",
-   "text": "Reservas, blog y SEO local. Precio desde, exento de IGIC.",
-   "note": "Pago fraccionado disponible. Propuesta en 48 h."
+   "name": "Escapada a Tenerife",
+   "status": "Marta, Dani y tú",
+   "tema": "noche",
+   "title": "Y se quedan donde lo ven claro",
+   "msgs": [
+    {
+     "t": "Estos tienen fotos, contestan a las reseñas y se reserva en la web",
+     "h": "22:21"
+    },
+    {
+     "me": 1,
+     "t": "Venga, reserva",
+     "h": "22:22"
+    }
+   ]
   },
   {
-   "theme": "blue",
-   "title": "¿Qué paso falla en tu alojamiento?",
-   "text": "Cuéntame cómo te reservan y te digo qué revisaría primero.",
-   "button": "Escríbeme por DM"
+   "cta": {
+    "title": "¿Y en tu alojamiento?",
+    "text": "Web con reservas desde 950 €, exento de IGIC.",
+    "btn": "Escríbeme por DM"
+   }
   }
  ]
 }

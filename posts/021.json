@@ -1,44 +1,35 @@
 {
  "service": "web",
  "caption": "Tu cliente quiere ver tu negocio, no uno cualquiera. Y eso empieza por las fotos de tu web. 📸\n\nUna foto de banco de imágenes se nota: es la misma que usan otros cien negocios y no cuenta nada de ti. Una foto de tu local, de tu equipo o de tu trabajo transmite confianza antes de que leas una palabra.\n\nNo necesitas un fotógrafo para empezar: con el móvil, luz de día y el objetivo limpio ya mejoras mucho. Y ojo con las fotos enormes: si pesan demasiado, la web tarda en cargar en el móvil.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo qué fotos dejaría y cuáles cambiaría en tu web.\n\n#Tenerife #PaginasWeb #DiseñoWeb #NegociosLocales #ReseñaloAgency",
+ "format": "visor",
  "slides": [
   {
-   "kind": "cover",
-   "title": "Las fotos de tu web [venden o espantan]",
-   "text": "Tu cliente quiere ver tu negocio, no uno cualquiera.",
-   "kicker": "Diseño web"
+   "scene": "banco",
+   "title": "Esta chica no trabaja en tu negocio",
+   "text": "Tu cliente lo sabe. Quiere verte a ti."
   },
   {
-   "title": "Una foto de banco *se nota*",
-   "text": "Es la misma que usan otros cien negocios y no cuenta nada de ti. **La de tu local, tu equipo o tu trabajo, sí.**"
+   "scene": "oscura",
+   "title": "Oscura y movida, tampoco",
+   "text": "Si el plato no se ve, no apetece."
   },
   {
-   "title": "Fotos que *sí* funcionan",
-   "list_style": "ok",
-   "list": [
-    "Tu local, por dentro y por fuera",
-    "Tu equipo, con cara y sonrisa",
-    "Tu trabajo terminado o tus platos"
-   ]
+   "scene": "plato",
+   "rec": "FOTO",
+   "title": "Luz de día y objetivo limpio",
+   "text": "Con el móvil te basta para empezar."
   },
   {
-   "title": "Lo que *resta*",
-   "list_style": "x",
-   "list": [
-    "Fotos oscuras o movidas",
-    "Imágenes de banco que no son tú",
-    "Fotos tan pesadas que la web tarda en cargar"
-   ]
+   "scene": "persona",
+   "title": "Y tu gente, con su cara",
+   "text": "Tu local, tu equipo y tu trabajo terminado."
   },
   {
-   "title": "No hace falta *un fotógrafo*",
-   "text": "Con el móvil, luz de día y el objetivo limpio ya mejoras mucho. **Elige las mejores y yo las preparo para tu web.**"
-  },
-  {
-   "theme": "blue",
-   "title": "¿Reviso tus fotos?",
-   "text": "Te digo cuáles dejaría y cuáles cambiaría en tu web.",
-   "button": "Escríbeme por DM"
+   "cta": {
+    "title": "¿Te digo qué fotos cambiaría?",
+    "text": "Mándame tu web y le echo un vistazo.",
+    "btn": "Escríbeme por DM"
+   }
   }
  ]
 }

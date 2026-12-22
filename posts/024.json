@@ -1,44 +1,73 @@
 {
  "service": "redes",
  "caption": "Un cliente te escribe por Instagram. Le contestas tres días después. Ya ha reservado en otro sitio. 📩\n\nUn mensaje directo o un comentario con una pregunta es alguien levantando la mano: quiere saber precio, horario o si tienes hueco. Es el momento más caliente de la venta, y muchos negocios lo dejan en visto.\n\nNo hace falta estar pegado al móvil: revisa los mensajes a horas fijas, guarda respuestas para lo que te repiten y termina siempre con un siguiente paso.\n\nY si prefieres que me encargue yo de tus redes, tengo planes desde 80 €/mes, sin permanencia.\n\n👉 Escríbeme por DM (te contesto, prometido) o por WhatsApp desde el botón «Contactar» del perfil.\n\n#Tenerife #RedesSociales #Instagram #NegociosLocales #ReseñaloAgency",
+ "format": "chat",
  "slides": [
   {
-   "kind": "cover",
-   "title": "Te escribió un cliente. [¿Le contestaste?]",
-   "text": "Los DMs y los comentarios también venden.",
-   "kicker": "Redes sociales"
+   "title": "Te escribió un cliente. ¿Le contestaste?",
+   "msgs": [
+    {
+     "t": "Hola, ¿tenéis mesa para 6 esta noche?",
+     "h": "20:14"
+    }
+   ],
+   "input": 1
   },
   {
-   "title": "Un DM es un cliente *levantando la mano*",
-   "text": "Pregunta precio, horario o si tienes hueco. **Si tardas días, ya se lo ha preguntado a otro.**"
+   "title": "Está esperando. Y tiene hambre.",
+   "msgs": [
+    {
+     "t": "¿Hola?",
+     "h": "20:41"
+    },
+    {
+     "t": "Bueno, no pasa nada, miro otro sitio",
+     "h": "21:05"
+    }
+   ],
+   "status": "escribiendo…"
   },
   {
-   "title": "Lo que *funciona*",
-   "list_style": "ok",
-   "list": [
-    "Revisar mensajes a horas fijas",
-    "Respuestas guardadas para lo que se repite",
-    "Contestar los comentarios, también los cortos"
+   "title": "Tres días después ya no hay mesa que valga",
+   "msgs": [
+    {
+     "day": "Domingo"
+    },
+    {
+     "me": 1,
+     "t": "¡Hola! Sí, tenemos mesa",
+     "h": "11:30"
+    },
+    {
+     "t": "Era para el jueves. Gracias igualmente",
+     "h": "11:32"
+    }
    ]
   },
   {
-   "title": "Lo que *espanta*",
-   "list_style": "x",
-   "list": [
-    "Dejar un mensaje en visto",
-    "Preguntas sin respuesta en los comentarios",
-    "Contestar solo con un precio, sin más"
+   "title": "Así se queda contigo",
+   "msgs": [
+    {
+     "t": "Hola, ¿tenéis mesa para 6 esta noche?",
+     "h": "20:14"
+    },
+    {
+     "me": 1,
+     "t": "¡Hola, Laura! Nos queda una a las 21:30. ¿Te la guardo?",
+     "h": "20:19"
+    },
+    {
+     "t": "¡Sí, por favor!",
+     "h": "20:20"
+    }
    ]
   },
   {
-   "title": "Termina con *un siguiente paso*",
-   "text": "Un enlace para reservar, tu WhatsApp o una pregunta. **Que sepa qué hacer después.**"
-  },
-  {
-   "theme": "blue",
-   "title": "¿Te llevo las redes?",
-   "text": "Gestión desde 80 €/mes, exento de IGIC. Sin permanencia.",
-   "button": "Escríbeme por DM"
+   "cta": {
+    "title": "¿No te da la vida para contestar?",
+    "text": "Llevo tus redes desde 80 €/mes, exento de IGIC y sin permanencia.",
+    "btn": "Escríbeme por DM"
+   }
   }
  ]
 }

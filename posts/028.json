@@ -1,39 +1,39 @@
 {
  "service": "redes",
  "caption": "No necesitas cámara ni micro para grabar tu negocio. Necesitas tu móvil y cuatro cosas bien hechas. 🎥\n\nMuchos vídeos de negocios locales fallan por detalles fáciles de arreglar: grabados en horizontal, a contraluz, con el ruido de la calle o con un primer segundo en el que no pasa nada.\n\nGraba en vertical, de cara a la luz, cerca de quien habla y empieza por lo que llama la atención: el plato saliendo, el antes de un trabajo, tu cara diciendo qué vas a enseñar.\n\nY si prefieres que me encargue yo, tengo planes de redes con reels desde 150 €/mes, sin permanencia.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil.\n\n#Tenerife #RedesSociales #Reels #NegociosLocales #ReseñaloAgency",
+ "format": "visor",
  "slides": [
   {
-   "kind": "cover",
-   "kicker": "Redes sociales",
-   "title": "Graba tu negocio [con el móvil]",
-   "text": "4 trucos para vídeos que se ven bien, sin equipo."
+   "scene": "plato",
+   "rec": "00:00",
+   "title": "Graba tu negocio con el móvil y que apetezca"
   },
   {
-   "title": "01 · Siempre *en vertical*",
-   "text": "Instagram se ve con el móvil en la mano. **Un vídeo en horizontal se queda pequeño** y con bandas."
+   "scene": "horizontal",
+   "title": "En horizontal, regalas media pantalla",
+   "text": "Gira el móvil. En Instagram se mira de pie."
   },
   {
-   "title": "02 · *De cara a la luz*",
-   "text": "Ponte mirando a la ventana, no de espaldas. **Con luz de día, el móvil hace el resto.**"
+   "scene": "luz",
+   "title": "La ventana, delante de ti",
+   "text": "Si te queda a la espalda, sales en negro."
   },
   {
-   "title": "03 · Que se te *oiga bien*",
-   "text": "Graba cerca de quien habla y lejos de la cafetera o la calle. **Un mal sonido echa antes que una mala imagen.**"
+   "scene": "sonido",
+   "title": "La cafetera también sale en el vídeo",
+   "text": "Graba cerca de quien habla y lejos del ruido."
   },
   {
-   "title": "04 · El *primer segundo* manda",
-   "list_style": "ok",
-   "list": [
-    "El plato saliendo de cocina",
-    "El antes de un trabajo",
-    "Tu cara diciendo qué vas a enseñar"
-   ]
+   "scene": "primer",
+   "title": "El primer segundo lo decide todo",
+   "text": "Empieza por el plato, no por «hola, buenas»."
   },
   {
-   "theme": "blue",
-   "title": "¿Me encargo yo de tus reels?",
-   "text": "Redes con reels desde 150 €/mes, exento de IGIC. Sin permanencia.",
-   "button": "Escríbeme por DM"
+   "cta": {
+    "title": "¿Me encargo yo de tus reels?",
+    "text": "Redes con reels desde 150 €/mes, exento de IGIC y sin permanencia.",
+    "btn": "Escríbeme por DM"
+   }
   }
  ]
 }

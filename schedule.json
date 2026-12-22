@@ -159,7 +159,8 @@
    "topic": "Contesta tus reseñas de Google, también las malas (cómo responder a malas y buenas)",
    "date": "2026-12-23",
    "time": "19:30",
-   "buffer_id": "6b1fbcb5393dc6031be3b743"
+   "buffer_id": "6b1fbcb5393dc6031be3b743",
+   "format": "resena"
   },
   {
    "post": "021",
@@ -167,7 +168,8 @@
    "topic": "Las fotos de tu web venden o espantan (fotos propias frente a fotos de banco)",
    "date": "2026-12-24",
    "time": "19:30",
-   "buffer_id": "6b210e30e8a49a7f8b8954c1"
+   "buffer_id": "6b210e30e8a49a7f8b8954c1",
+   "format": "visor"
   },
   {
    "post": "022",
@@ -175,7 +177,8 @@
    "topic": "Cómo pedir la reseña sin pasar vergüenza (el momento, la frase y lo que no hacer)",
    "date": "2026-12-25",
    "time": "19:30",
-   "buffer_id": "6b225f8978083b44cb27b9a8"
+   "buffer_id": "6b225f8978083b44cb27b9a8",
+   "format": "comanda"
   },
   {
    "post": "023",
@@ -183,7 +186,8 @@
    "topic": "Preguntas frecuentes en tu web: lo que te repiten cada día, respondido antes de que te escriban",
    "date": "2026-12-26",
    "time": "19:30",
-   "buffer_id": "6b23b10c048c522fefc27bb6"
+   "buffer_id": "6b23b10c048c522fefc27bb6",
+   "format": "notas"
   },
   {
    "post": "024",
@@ -191,7 +195,8 @@
    "topic": "Contesta los DMs y comentarios: cada mensaje sin responder es un cliente que se enfría (qué funciona, qué espanta y el siguiente paso)",
    "date": "2026-12-27",
    "time": "19:30",
-   "buffer_id": "6b250288528dc8e768435ad4"
+   "buffer_id": "6b250288528dc8e768435ad4",
+   "format": "chat"
   },
   {
    "post": "025",
@@ -199,7 +204,8 @@
    "topic": "Tu web gusta, pero nadie te escribe: que contactarte esté a un toque (WhatsApp, teléfono que se pulsa, formulario corto)",
    "date": "2026-12-28",
    "time": "19:30",
-   "buffer_id": "6b265410b69b913abbb8c497"
+   "buffer_id": "6b265410b69b913abbb8c497",
+   "format": "cartel"
   },
   {
    "post": "026",
@@ -207,7 +213,8 @@
    "topic": "Hoteles y apartamentos: tu huésped te investiga antes de reservar (Google, web con reservas, Instagram y reseña en el check-out con NFC)",
    "date": "2026-12-29",
    "time": "19:30",
-   "buffer_id": "6b27a58c544619e160faab2a"
+   "buffer_id": "6b27a58c544619e160faab2a",
+   "format": "chat"
   },
   {
    "post": "027",
@@ -215,7 +222,8 @@
    "topic": "Antes de pedir tu web, prepara esto (logo, fotos reales, qué ofreces, contacto y objetivo)",
    "date": "2026-12-30",
    "time": "19:30",
-   "buffer_id": "6b28f7183e8f671930b0c238"
+   "buffer_id": "6b28f7183e8f671930b0c238",
+   "format": "comanda"
   },
   {
    "post": "028",
@@ -223,7 +231,8 @@
    "topic": "Graba tu negocio con el móvil: 4 trucos para vídeos que se ven bien sin equipo (vertical, luz, sonido y el primer segundo)",
    "date": "2026-12-31",
    "time": "19:30",
-   "buffer_id": "6b2a48bb7b2848b682e26185"
+   "buffer_id": "6b2a48bb7b2848b682e26185",
+   "format": "visor"
   }
  ]
 }
