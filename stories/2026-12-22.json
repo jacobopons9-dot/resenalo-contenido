@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-22",
+ "stories": [
+  {
+   "kicker": "Prueba de 5 segundos",
+   "title": "Enseña tu web a alguien *solo 5 segundos*",
+   "text": "Sin hacer scroll. Luego pregúntale qué haces y cómo te escribiría. **Si no lo sabe, tu primera pantalla falla.**",
+   "button": "Hoy 19:30 · Sin hacer scroll"
+  },
+  {
+   "theme": "blue",
+   "title": "¿Qué se ve [arriba] en tu web?",
+   "text": "Déjame tu web aquí y te digo qué cambiaría en la primera pantalla.",
+   "sticker": "Caja de preguntas: «Pega aquí tu web y te digo qué cambiaría arriba»"
+  }
+ ]
+}
