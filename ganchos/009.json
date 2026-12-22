@@ -1,0 +1,27 @@
+{
+ "service": "nfc",
+ "topic": "Los cerditos: un cliente trae a otro, y las reseñas igual",
+ "clip": "clips/cerditos.mp4",
+ "in": 1.6,
+ "out": 7.4,
+ "cards": [
+  {
+   "text": "primero\nviene uno.",
+   "dur": 1.6,
+   "theme": "dark"
+  },
+  {
+   "text": "con las reseñas\npasa igual.",
+   "dur": 1.6,
+   "theme": "blue"
+  },
+  {
+   "text": "te ayudo\na pedirlas.",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme RESEÑAS por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Primero viene uno. Luego, todos los demás. 🐷\n\nLa gente se fía más cuando ve que otros ya han pasado por tu negocio. Pero la reseña hay que pedirla.\n\nCon una placa NFC, tu cliente acerca el móvil y se abre tu ficha de Google.\n\n👉 Escríbeme RESEÑAS por DM y te cuento cómo sería la tuya.\n\n#Tenerife #ReseñasGoogle #PlacaNFC #NegociosLocales #ReseñaloAgency"
+}

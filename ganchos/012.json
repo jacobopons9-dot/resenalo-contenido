@@ -1,0 +1,27 @@
+{
+ "service": "web",
+ "topic": "El pato de sombra: webs que parecen profesionales",
+ "clip": "clips/pato.mp4",
+ "in": 0,
+ "out": 4.95,
+ "cards": [
+  {
+   "text": "parece\nun pato.",
+   "dur": 1.6,
+   "theme": "dark"
+  },
+  {
+   "text": "hay webs que\nparecen\nprofesionales.",
+   "dur": 1.6,
+   "theme": "blue"
+  },
+  {
+   "text": "¿miro la tuya?",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme WEB por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Parece un pato, pero no lo es. 🦆\n\nCon algunas webs pasa igual: de lejos quedan bien, pero no cargan en el móvil, no explican nada o nadie sabe cómo contactar.\n\nWebs desde 500 €, con presupuesto cerrado y primera propuesta en 48 h.\n\n👉 Escríbeme WEB por DM y te digo qué cambiaría.\n\n#Tenerife #PaginasWeb #DiseñoWeb #NegociosLocales #ReseñaloAgency"
+}

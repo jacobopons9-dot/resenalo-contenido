@@ -1,0 +1,27 @@
+{
+ "service": "nfc",
+ "topic": "El gorila que baila: cuando entra una reseña nueva",
+ "clip": "clips/gorila.mp4",
+ "in": 0,
+ "out": 3.2,
+ "cards": [
+  {
+   "text": "tú, cuando\nentra una\nreseña nueva.",
+   "dur": 1.6,
+   "theme": "dark"
+  },
+  {
+   "text": "¿a cuántos\nse la has\npedido hoy?",
+   "dur": 1.6,
+   "theme": "blue"
+  },
+  {
+   "text": "te lo pongo fácil.",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme RESEÑAS por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Ese baile cuando un cliente te deja una reseña bonita. 🦍\n\nMuchos la dejarían si alguien se lo pidiera en el momento. Con una placa NFC es acercar el móvil y escribir.\n\nY pídesela a todos, no solo a los contentos: son las normas de Google.\n\n👉 Escríbeme RESEÑAS por DM.\n\n#Tenerife #ReseñasGoogle #PlacaNFC #NegociosLocales #ReseñaloAgency"
+}

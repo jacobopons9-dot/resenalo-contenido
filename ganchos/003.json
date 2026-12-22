@@ -1,0 +1,27 @@
+{
+ "service": "web",
+ "topic": "Hamburguesa y batería baja: tu cliente esperando tu web",
+ "clip": "clips/burger.mp4",
+ "in": 0,
+ "out": 3.3,
+ "cards": [
+  {
+   "text": "tranquilo,\nno es tu móvil.",
+   "dur": 1.5,
+   "theme": "dark"
+  },
+  {
+   "text": "es tu cliente\nesperando\ntu web.",
+   "dur": 1.7,
+   "theme": "blue"
+  },
+  {
+   "text": "¿la arreglamos?",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme WEB por DM",
+   "logo": true
+  }
+ ],
+ "caption": "¿Has mirado tu batería? 🔋🍔\n\nEse segundo de «¿pero qué pasa?» es lo que siente quien entra en tu web desde el móvil y no carga, no encuentra la carta o no sabe cómo reservar.\n\nWebs desde 500 €, con presupuesto cerrado y primera propuesta en 48 h.\n\n👉 Escríbeme WEB por DM y miro la tuya.\n\n#Tenerife #RestaurantesTenerife #Hosteleria #PaginasWeb #ReseñaloAgency"
+}

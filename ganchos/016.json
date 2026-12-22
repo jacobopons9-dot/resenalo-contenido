@@ -1,0 +1,27 @@
+{
+ "service": "web",
+ "topic": "El papel desde la avioneta: publicidad que lleva a una web mala",
+ "clip": "clips/papel.mp4",
+ "in": 0,
+ "out": 2.8,
+ "cards": [
+  {
+   "text": "así se va\ntu publicidad.",
+   "dur": 1.6,
+   "theme": "dark"
+  },
+  {
+   "text": "si lleva a\nuna web mala.",
+   "dur": 1.6,
+   "theme": "blue"
+  },
+  {
+   "text": "¿la arreglamos?",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme WEB por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Pagar anuncios que llevan a una web que no convence es tirar el dinero por la ventana. 🧻\n\nPrimero la web: clara, rápida y con un botón para escribirte. Después, la publicidad.\n\nWebs desde 500 €, con presupuesto cerrado y primera propuesta en 48 h.\n\n👉 Escríbeme WEB por DM.\n\n#Tenerife #PaginasWeb #DiseñoWeb #NegociosLocales #ReseñaloAgency"
+}

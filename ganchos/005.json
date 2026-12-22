@@ -1,0 +1,27 @@
+{
+ "service": "redes",
+ "topic": "La sandía a punto de abrirse: eso es un gancho",
+ "clip": "clips/sandia.mp4",
+ "in": 0,
+ "out": 3.25,
+ "cards": [
+  {
+   "text": "¿querías ver\ncómo acaba?",
+   "dur": 1.5,
+   "theme": "dark"
+  },
+  {
+   "text": "eso es un\nbuen gancho.",
+   "dur": 1.4,
+   "theme": "blue"
+  },
+  {
+   "text": "¿hago los tuyos?",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme REELS por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Te has quedado mirando una sandía. 🍉\n\nEso es un gancho: los primeros segundos deciden si alguien sigue viendo o pasa de largo. Con tu negocio funciona igual.\n\nRedes con reels desde 150 €/mes, sin permanencia.\n\n👉 Escríbeme REELS por DM y te digo por dónde empezaría.\n\n#Tenerife #RedesSociales #Reels #NegociosLocales #ReseñaloAgency"
+}

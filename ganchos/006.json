@@ -1,0 +1,27 @@
+{
+ "service": "web",
+ "topic": "La botella a punto de romperse: tu web en el móvil",
+ "clip": "clips/botella.mp4",
+ "in": 0,
+ "out": 2.95,
+ "cards": [
+  {
+   "text": "tu web, cuando\nentran desde\nel móvil.",
+   "dur": 1.6,
+   "theme": "dark"
+  },
+  {
+   "text": "¿aguanta\nel golpe?",
+   "dur": 1.6,
+   "theme": "blue"
+  },
+  {
+   "text": "¿la reviso?",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme WEB por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Tu web se ve bien en tu ordenador. ¿Y en el móvil de tu cliente? 📱\n\nÁbrela ahora y prueba tres cosas: que cargue rápido, que se entienda qué haces y que escribirte sea un toque.\n\nWebs desde 500 €, con presupuesto cerrado y primera propuesta en 48 h.\n\n👉 Escríbeme WEB por DM y le echo un vistazo.\n\n#Tenerife #PaginasWeb #DiseñoWeb #NegociosLocales #ReseñaloAgency"
+}

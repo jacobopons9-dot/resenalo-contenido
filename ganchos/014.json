@@ -1,0 +1,27 @@
+{
+ "service": "web",
+ "topic": "El mono que entra por la ventana: visitas que no se quedan",
+ "clip": "clips/ventana.mp4",
+ "in": 0,
+ "out": 1.65,
+ "cards": [
+  {
+   "text": "así entra\nla gente\nen tu web.",
+   "dur": 1.6,
+   "theme": "dark"
+  },
+  {
+   "text": "y así\nse va.",
+   "dur": 1.6,
+   "theme": "blue"
+  },
+  {
+   "text": "¿hacemos\nque se quede?",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme WEB por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Entran, miran y se van. 🐒\n\nQue entre gente en tu web no sirve de mucho si nadie llama, reserva o escribe. Cada página tiene que llevar a un siguiente paso.\n\nWebs desde 500 €, con presupuesto cerrado y primera propuesta en 48 h.\n\n👉 Escríbeme WEB por DM y vemos por dónde se te escapan.\n\n#Tenerife #PaginasWeb #DiseñoWeb #NegociosLocales #ReseñaloAgency"
+}

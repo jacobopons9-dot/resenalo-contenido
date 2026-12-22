@@ -1,0 +1,27 @@
+{
+ "service": "web",
+ "topic": "La garrafa que no para: el cliente que pasa de largo",
+ "clip": "clips/garrafa.mp4",
+ "in": 0,
+ "out": 4.4,
+ "cards": [
+  {
+   "text": "así pasa\nde largo\nun cliente.",
+   "dur": 1.6,
+   "theme": "dark"
+  },
+  {
+   "text": "si tu web\nno lo para.",
+   "dur": 1.6,
+   "theme": "blue"
+  },
+  {
+   "text": "¿la arreglamos?",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme WEB por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Entró en tu web. Y siguió rodando. 💧\n\nSi en la primera pantalla no se entiende qué haces, dónde estás y cómo escribirte, la gente sigue buscando.\n\nWebs desde 500 €, con presupuesto cerrado y primera propuesta en 48 h.\n\n👉 Escríbeme WEB por DM y miro la tuya.\n\n#Tenerife #PaginasWeb #DiseñoWeb #NegociosLocales #ReseñaloAgency"
+}

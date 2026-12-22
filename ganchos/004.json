@@ -1,0 +1,27 @@
+{
+ "service": "nfc",
+ "topic": "La copa a punto de romperse: una mala reseña sin contestar",
+ "clip": "clips/copa.mp4",
+ "in": 0,
+ "out": 1.9,
+ "cards": [
+  {
+   "text": "así llega una\nmala reseña.",
+   "dur": 1.5,
+   "theme": "dark"
+  },
+  {
+   "text": "¿quién la\ncontesta?",
+   "dur": 1.3,
+   "theme": "blue"
+  },
+  {
+   "text": "me encargo yo.",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme RESEÑAS por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Las malas reseñas llegan sin avisar. 🍷\n\nNo puedes evitarlas todas, pero sí decidir cómo respondes. Quien busca tu negocio en Google también lee eso.\n\nGestiono tu ficha de Google, con publicaciones, fotos y respuesta a reseñas, desde 100 €/mes y sin permanencia.\n\n👉 Escríbeme RESEÑAS por DM y le echo un vistazo a tu ficha.\n\n#Tenerife #ReseñasGoogle #GoogleBusiness #NegociosLocales #ReseñaloAgency"
+}

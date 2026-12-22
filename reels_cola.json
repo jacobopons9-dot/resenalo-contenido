@@ -1,0 +1,131 @@
+{
+ "nota": "Se publica el primero con estado 'pendiente'. 'consultar' = Jacobo puede haberlo subido ya a mano: no publicar hasta que lo confirme. 'programado' = hecho.",
+ "reels": [
+  {
+   "id": "003",
+   "service": "web",
+   "topic": "Hamburguesa y batería baja: tu cliente esperando tu web",
+   "video": "video/g003/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "009",
+   "service": "nfc",
+   "topic": "Los cerditos: un cliente trae a otro, y las reseñas igual",
+   "video": "video/g009/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "006",
+   "service": "web",
+   "topic": "La botella a punto de romperse: tu web en el móvil",
+   "video": "video/g006/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "015",
+   "service": "redes",
+   "topic": "El martillo y la cámara: reels que no ve nadie",
+   "video": "video/g015/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "008",
+   "service": "mix",
+   "topic": "El sándwich que encaja: web, Google y redes",
+   "video": "video/g008/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "007",
+   "service": "web",
+   "topic": "El coche: «no pasa nada» y el mantenimiento web",
+   "video": "video/g007/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "013",
+   "service": "nfc",
+   "topic": "El gorila que baila: cuando entra una reseña nueva",
+   "video": "video/g013/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "010",
+   "service": "web",
+   "topic": "La garrafa que no para: el cliente que pasa de largo",
+   "video": "video/g010/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "012",
+   "service": "web",
+   "topic": "El pato de sombra: webs que parecen profesionales",
+   "video": "video/g012/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "014",
+   "service": "web",
+   "topic": "El mono que entra por la ventana: visitas que no se quedan",
+   "video": "video/g014/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "011",
+   "service": "web",
+   "topic": "El animalito que duda si saltar: la confianza del cliente nuevo",
+   "video": "video/g011/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "016",
+   "service": "web",
+   "topic": "El papel desde la avioneta: publicidad que lleva a una web mala",
+   "video": "video/g016/reel.mp4",
+   "estado": "pendiente",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "004",
+   "service": "nfc",
+   "topic": "La copa a punto de romperse: una mala reseña sin contestar",
+   "video": "video/g004/reel.mp4",
+   "estado": "consultar",
+   "fecha": null,
+   "buffer_id": null
+  },
+  {
+   "id": "005",
+   "service": "redes",
+   "topic": "La sandía a punto de abrirse: eso es un gancho",
+   "video": "video/g005/reel.mp4",
+   "estado": "consultar",
+   "fecha": null,
+   "buffer_id": null
+  }
+ ]
+}

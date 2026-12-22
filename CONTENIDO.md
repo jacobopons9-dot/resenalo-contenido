@@ -30,7 +30,7 @@ El servicio que toca se calcula con `schedule.json` → el número de publicacio
 - Nombrar clientes reales sin autorización expresa de Jacobo (aún no hay ninguna).
 - Prometer posiciones en Google o un número de reseñas concreto.
 - Sugerir que se ofrezca algo a cambio de las reseñas o que solo se pidan las positivas (va contra las normas de Google).
-- Fotos o imágenes generadas con IA. Solo la plantilla gráfica.
+- Fotos o imágenes generadas con IA en carruseles y stories: solo la plantilla gráfica. (Los reels gancho llevan clips de vídeo aprobados por Jacobo.)
 - Repetir un tema ya publicado (ver `schedule.json`). Se puede volver a un servicio, pero con otro enfoque.
 
 ## Tono
@@ -46,7 +46,7 @@ Texto de la publicación: gancho en la primera línea, 2–4 párrafos cortos, l
 ## Publicación
 - Buffer, canal Instagram `6b11abf38541f09ecb3368bf`, carrusel (`type: post`, `shouldShareToFeed: true`), `customScheduled` a las 19:30 hora de Canarias.
 - Imágenes: `https://raw.githubusercontent.com/jacobopons9-dot/resenalo-contenido/main/img/NNN/XX.jpg`
-- El plan gratuito de Buffer admite 10 publicaciones programadas a la vez: hay que mantener la cola en 10, sin pasarse.
+- El plan gratuito de Buffer admite 10 publicaciones programadas a la vez: como máximo 9 carruseles en cola, para dejar siempre un hueco al reel del día.
 
 ## Stories (2 al día, las sube Jacobo a mano desde el móvil)
 - Cada día: `stories/AAAA-MM-DD.json` → `img/stories/AAAA-MM-DD/01.jpg` y `02.jpg`, con `tools/render_story.py` (1080×1920, misma plantilla).
@@ -62,3 +62,10 @@ Texto de la publicación: gancho en la primera línea, 2–4 párrafos cortos, l
 - Primero `--frames` para revisar fotogramas de control; luego el render completo.
 - Mismas reglas de datos, prohibiciones y tono. Contenido entre y=250 e y=1480 (abajo van los textos de Instagram).
 - El vídeo va sin música: si se sube a mano, añadir un audio de Instagram.
+
+## Reels gancho (1 al día, 13:00 hora de Canarias)
+- Clip corto que se corta antes del desenlace + 3 rótulos + palabra clave por DM (WEB, RESEÑAS, REELS). Ya vienen terminados en `video/gNNN/reel.mp4`, con su texto en `ganchos/NNN.json` (`caption`).
+- El orden y el estado están en `reels_cola.json`. La tarea diaria publica el primero `pendiente` y lo marca `programado`.
+- La tarea no crea ni descarga clips: la reserva se repone con Jacobo en un chat. Los clips originales no se suben al repositorio (`clips/` está ignorado): solo los reels terminados.
+- Clips: malloystudio.ai/opt-in/transitional-hooks. Sin caras reconocibles, famosos, menores ni accidentes. No gastar créditos de Higgsfield.
+- Montaje: `tools/render_gancho.py`.

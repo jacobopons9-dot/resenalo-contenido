@@ -1,0 +1,27 @@
+{
+ "service": "redes",
+ "topic": "El martillo y la cámara: reels que no ve nadie",
+ "clip": "clips/objetivo.mp4",
+ "in": 0,
+ "out": 1.0,
+ "cards": [
+  {
+   "text": "¿tus reels\nno los ve\nnadie?",
+   "dur": 1.6,
+   "theme": "dark"
+  },
+  {
+   "text": "no rompas\nla cámara.",
+   "dur": 1.6,
+   "theme": "blue"
+  },
+  {
+   "text": "¿te los hago?",
+   "dur": 2.2,
+   "theme": "dark",
+   "small": "Escríbeme REELS por DM",
+   "logo": true
+  }
+ ],
+ "caption": "Antes de romper la cámara, cambia el primer segundo. 🔨\n\nMuchas veces el problema no es el equipo: es que el vídeo empieza sin nada que te haga parar.\n\nRedes con reels desde 150 €/mes, sin permanencia.\n\n👉 Escríbeme REELS por DM.\n\n#Tenerife #RedesSociales #Reels #NegociosLocales #ReseñaloAgency"
+}
