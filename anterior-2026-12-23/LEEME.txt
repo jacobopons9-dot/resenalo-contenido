@@ -1,0 +1,4 @@
+Web de reseñalo.eu antes del 23/12/2026: index.html y assets/css/styles.css.
+cookies.html decía: "Este sitio web no instala cookies propias ni de terceros" (sin analítica).
+privacidad.html era igual que la actual, sin las menciones a Google Analytics.
+main.js, opiniones.js, fuentes e imágenes siguen en el servidor sin cambios.

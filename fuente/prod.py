@@ -6,12 +6,14 @@ css=open(R+'out/assets/css/web.css').read()
 css=re.sub(r'@font-face\{font-family:"(Unbounded";font-weight:(500|700)|Inter";font-weight:500).*?\n','',css)
 css=css.replace('font-family:"Unbounded";font-weight:600','font-family:"Unbounded";font-weight:500 700')
 css=re.sub(r'font:700 ','font:600 ',css)
+css=css.replace('@media(min-width:900px){.ck{max-width:296px;font-size:14.5px;padding:16px}}','')
 css+='''
 @media(max-width:899px){.js .arcos path{animation:none}}
 .ck{position:fixed;z-index:70;left:16px;bottom:16px;max-width:430px;padding:18px 20px;border-radius:22px;background:#0f1a36;box-shadow:inset 0 0 0 1px rgb(141 184 255/.34),0 24px 60px rgb(0 0 0/.6);font-size:15px;line-height:1.5;color:#d3def5;animation:sube 420ms var(--ease) both}
 .ck div{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.ck button{min-height:46px;border:0;border-radius:99px;background:#24418a;color:#fff;font-weight:600;cursor:pointer}
 @media(hover:hover){.ck button:hover{background:#2e55b4}}
 @media(max-width:520px){.ck{left:10px;right:10px;bottom:10px;max-width:none;padding:15px 16px}.ck div{margin-top:11px}}
+@media(min-width:900px){.ck{max-width:296px;font-size:14.5px;padding:16px}}
 .footer .ck-b{all:unset;cursor:pointer;padding-block:4px}.footer .ck-b:hover{color:#fff;text-decoration:underline}.footer .ck-b:focus-visible{outline:3px solid var(--sky)}
 .legal{padding-top:64px}.legal table{width:100%;border-collapse:collapse;margin-top:14px;font-size:16px}.legal td,.legal th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);color:#c3d0ea}
 '''
