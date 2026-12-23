@@ -20,7 +20,8 @@ css+='''
 css=css.replace('../fonts/','/assets/fonts/').replace('../img/','/assets/img/')
 open('/tmp/p.css','w').write(css)
 subprocess.run([BIN+'lightningcss','--minify','--targets','>= 0.5% and last 3 versions','/tmp/p.css','-o','/tmp/p.min.css'],check=True)
-mc=open('/tmp/p.min.css').read()
+subprocess.run([BIN+'purgecss','--css','/tmp/p.min.css','--content',R+'out/*.html',R+'out/assets/js/web.js',R+'prod.py',R+'dist0/*.html','--safelist','js','--output','/tmp/pu.css'],check=True,stdout=subprocess.DEVNULL)
+mc=open('/tmp/pu.css').read()
 # ---- js
 js=open(R+'out/assets/js/web.js').read()
 i=js.rindex('})();')
@@ -66,12 +67,12 @@ js=js[:i]+'''
   d.addEventListener('lead', function (e) { mide('generate_lead', { formulario: e.detail.f, servicio: e.detail.s }); });
   d.addEventListener('muestra', function () { mide('ver_muestra'); });
 '''+js[i:]
-a="open(wa('Hola Jacobo, quiero ver la muestra"; assert a in js
-js=js.replace(a,"d.dispatchEvent(new CustomEvent('lead', { detail: { f: 'muestra', s: sel().value } }));\n      "+a)
+a="      open(wa('Hola Jacobo, quiero ver la muestra"; assert a in js
+js=js.replace(a,"      d.dispatchEvent(new CustomEvent('lead', { detail: { f: 'muestra', s: elegido() } }));\n"+a)
 a="    open(wa(m), '_blank', 'noopener');"; assert a in js
 js=js.replace(a,"    d.dispatchEvent(new CustomEvent('lead', { detail: { f: 'contacto', s: el.necesidad.value } }));\n"+a)
-a="      $('#prueba').scrollIntoView();"; assert a in js
-js=js.replace(a,"      if (v) d.dispatchEvent(new CustomEvent('muestra'));\n"+a)
+a="    nom.addEventListener('change', function () {"; assert a in js
+js=js.replace(a,"    nom.addEventListener('change', function () { if (nom.value.trim()) d.dispatchEvent(new CustomEvent('muestra')); });\n"+a,1)
 open('/tmp/p.js','w').write(js)
 D=R+'dist/';shutil.rmtree(D,ignore_errors=True);os.makedirs(D+'assets/js');os.makedirs(D+'assets/img')
 subprocess.run([BIN+'terser','/tmp/p.js','-c','-m','-o',D+'assets/js/web.js'],check=True)
@@ -81,7 +82,7 @@ im.resize((1023,720)).save(D+'assets/img/arte-persa-1100.webp',quality=80,method
 # ---- html
 def mini(h):
     h=re.sub(r'<link rel="stylesheet"[^>]*>',lambda m:'<style>'+mc+'</style>',h)
-    h=h.replace('web.js?v=5','web.js?v=6').replace('<a href="/cookies.html">Cookies</a></nav>','<a href="/cookies.html">Cookies</a><button type="button" class="ck-b">Configurar cookies</button></nav>')
+    h=h.replace('web.js?v=5','web.js?v=8').replace('<a href="/cookies.html">Cookies</a></nav>','<a href="/cookies.html">Cookies</a><button type="button" class="ck-b">Configurar cookies</button></nav>')
     h=re.sub(r'<img src="/assets/img/arte-persa.png" width="1252" height="881"','<img src="/assets/img/arte-persa-640.webp" srcset="/assets/img/arte-persa-640.webp 640w, /assets/img/arte-persa-1100.webp 1023w" sizes="(max-width:620px) 72vw, (max-width:1020px) 42vw, 380px" width="1023" height="720"',h)
     return re.sub(r'>\n+<','><',h)
 import glob
@@ -112,6 +113,6 @@ pv=f'''<h1>Política de privacidad</h1><p class="updated">Última actualización
 <h2>8. Seguridad</h2><p>Aplicamos medidas técnicas y organizativas adecuadas para proteger tus datos frente a pérdida, uso indebido o acceso no autorizado. La web funciona siempre con conexión cifrada (HTTPS).</p>'''
 for f,t,x,b in (('cookies.html','Política de cookies | Reseñalo Agency','Qué cookies usa la web de Reseñalo Agency y cómo aceptarlas, rechazarlas o cambiar tu decisión.',ck),('privacidad.html','Política de privacidad | Reseñalo Agency','Política de privacidad de Reseñalo Agency: cómo tratamos tus datos y cómo ejercer tus derechos.',pv)):
     foot=re.sub(r'<script src="/assets/js/opiniones.*?</script>\n','',ns['FOOT'])
-    h=ns['head'](t,x,f,[ns['NEG']])+ns['ARCOS']+ns['nav']('/').replace('href="#prueba"','href="/#prueba"')+'<main id="main" class="wrap legal">'+b+'</main>'+foot
+    h=ns['head'](t,x,f,[ns['NEG']])+ns['ARCOS']+ns['nav']('/').replace('href="#inicio"','href="/#inicio"')+'<main id="main" class="wrap legal">'+b+'</main>'+foot
     h=h.replace('href="#contacto"','href="/#contacto"')
     open(D+f,'w').write(mini(h))
