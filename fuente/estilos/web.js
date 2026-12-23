@@ -40,7 +40,7 @@
     if (datos) {
       var foto = $('.d-f', demo), turno = 0;
       $$('[name=oficio]').forEach(function (r) { r.addEventListener('change', function () {
-        var k = r.dataset.k, x = datos[k], mio = ++turno, im = new Image(), base = '/assets/foto/' + k + '-h-';
+        var k = r.dataset.k, x = datos[k], mio = ++turno, im = new Image(), base = '/assets/img/foto-' + k + '-h-';
         im.sizes = foto.sizes; im.srcset = base + '800.webp 800w, ' + base + '1600.webp 1600w';
         demo.classList.add('cambia');
         var pon = function () {

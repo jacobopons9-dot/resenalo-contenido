@@ -23,7 +23,7 @@ ARCOS=open('src/arcos.html').read()
 def baja(t): return t[0].lower()+t[1:]
 def nb(s): return re.sub(r'(\d) (€|%)','\\1\u00a0\\2',s)
 def foto(k,q,alt,sz,ws=(800,1600),cls='',lazy=True,wh=(1600,1000)):
-    f=f'/assets/foto/{k}-{q}'
+    f=f'/assets/img/foto-{k}-{q}'
     return f'<img{" class="+chr(34)+cls+chr(34) if cls else ""} src="{f}-{ws[0]}.webp" srcset="'+', '.join(f'{f}-{w}.webp {w}w' for w in ws)+f'" sizes="{sz}" width="{wh[0]}" height="{wh[1]}" '+('loading="lazy" decoding="async"' if lazy else 'fetchpriority="high"')+f' alt="{alt}">'
 NEG={"@type":"ProfessionalService","@id":B+"/#negocio","name":"Reseñalo Agency","url":B+"/","image":B+"/assets/img/og.jpg","logo":B+"/assets/img/favicon-512.png","description":"Páginas web, SEO local y ficha de Google para empresas de reformas, construcción y servicios de toda España.","email":"contacto@xn--resealo-7za.eu","telephone":"+34619408877","priceRange":"€€","address":{"@type":"PostalAddress","streetAddress":"Calle de Numancia 41","postalCode":"38004","addressLocality":"Santa Cruz de Tenerife","addressRegion":"Islas Canarias","addressCountry":"ES"},"areaServed":{"@type":"Country","name":"España"},"founder":{"@type":"Person","name":"Jacobo Pons Bencomo"},"sameAs":["https://www.instagram.com/resenalo.eu/"],"makesOffer":[{"@type":"Offer","name":n,"price":p,"priceCurrency":"EUR","itemOffered":{"@type":"Service","name":s}} for n,p,s in (("Pack Presencia",1490,"Web profesional con ficha de Google optimizada"),("Pack Captación",2490,"Web con SEO local por municipio, informe mensual y placas NFC de reseñas"),("Pack Dominio Local",4490,"Web, SEO local y gestión de Google Ads"))]}
 def faqld(q): return {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":a,"acceptedAnswer":{"@type":"Answer","text":b}} for a,b in q]}
@@ -63,7 +63,7 @@ def head(title,desc,path,ld,og='og-inicio.jpg',k=None):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/unbounded-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-{f'<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="/assets/foto/{k}-h-800.webp 800w, /assets/foto/{k}-h-1600.webp 1600w" imagesizes="{SZH}">' if k else ''}
+{f'<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="/assets/img/foto-{k}-h-800.webp 800w, /assets/img/foto-{k}-h-1600.webp 1600w" imagesizes="{SZH}">' if k else ''}
 <link rel="stylesheet" href="/assets/css/web.css?v=7">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{g}</script>
