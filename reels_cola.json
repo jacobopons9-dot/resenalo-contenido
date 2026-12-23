@@ -6,9 +6,9 @@
    "service": "web",
    "topic": "Hamburguesa y batería baja: tu cliente esperando tu web",
    "video": "video/g003/reel.mp4",
-   "estado": "pendiente",
-   "fecha": null,
-   "buffer_id": null
+   "estado": "programado",
+   "fecha": "2026-12-23",
+   "buffer_id": "6b2b99d9b205fc5c2e340351"
   },
   {
    "id": "009",
