@@ -99,3 +99,4 @@ def salon(ac):
     if ac: o+=[r('d',150,330,6,150),p('w','M112 330L128 276H178L194 330Z'),r('d',122,474,62,8)]
     return o
 S.update(solar=sol,bano=bn,salon=salon(True),pared=salon(False))
+S['liso']=[x for i,x in enumerate(t) if not (cut<=i<cut+6)]

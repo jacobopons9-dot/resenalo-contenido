@@ -1,5 +1,7 @@
 import sys,json,re;sys.path.insert(0,'src')
 from scenes import symbol,S
+from nichos import V
+import html as _h
 from urllib.parse import quote
 B='https://xn--resealo-7za.eu'
 def wa(t): return 'https://wa.me/34619408877?text='+quote(t)
@@ -33,7 +35,7 @@ def faqh(tit,q,grupos=None):
         l=''.join(det(*q[k],f' data-g="{i}"',x==0) for i,(g,n) in enumerate(grupos) for x,k in enumerate(n))
     else: l=''.join(det(*x,ab=i==0) for i,x in enumerate(q))
     return f'<div class="pq"><div class="pq-i"><h2>{tit}</h2>{t}{j}</div><div class="pq-l">{l}</div></div>'
-def head(title,desc,path,ld):
+def head(title,desc,path,ld,og='og-inicio.jpg'):
     g=json.dumps({"@context":"https://schema.org","@graph":ld},ensure_ascii=False)
     return f'''<!doctype html>
 <html lang="es">
@@ -54,13 +56,13 @@ def head(title,desc,path,ld):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{B}/{path}">
-<meta property="og:image" content="{B}/assets/img/og.jpg">
+<meta property="og:image" content="{B}/assets/img/{og}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/unbounded-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/web.css?v=3">
+<link rel="stylesheet" href="/assets/css/web.css?v=5">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{g}</script>
 </head>
@@ -83,10 +85,10 @@ def muestra(k):
     return f'''<div class="muestra" data-scene="{n}" role="img" aria-label="Ejemplo de web para una empresa del sector, en ordenador y en móvil">
 <div class="web"><div class="web-top"><span class="web-n" data-n>Tu empresa</span><span class="web-m"><span>Obras</span><span>Servicios</span><b>Pedir presupuesto</b></span></div><div class="web-h"><span data-h>{f} en tu ciudad</span></div>{e}</div>
 <div class="movil"><p data-n>Tu empresa</p><strong data-h>{f} en tu ciudad</strong>{e}<b>Llamar</b></div></div>'''
-def hero(h1,lead,k,badge,marq=False):
+def hero(h1,lead,k,badge,marq=False,tx='Más presupuestos · Más llamadas · Más reseñas ·'):
     m=''
-    if marq:
-        t='<span>Más presupuestos · Más llamadas · Más reseñas ·</span>'*2
+    if tx:
+        t=f'<span>{tx}</span>'*2
         m=f'<div class="marquee" aria-hidden="true"><div>{t}{t}</div></div>'
     rad=''.join(f'<label><input type="radio" name="oficio" value="{v[1]}" data-f="{v[2]}" data-s="{v[3]}"{" checked" if x==k else ""}><span>{v[1].split(" e ")[0]}</span></label>' for x,v in N.items())
     return f'''
@@ -121,7 +123,7 @@ FOOT=f'''
 <nav aria-label="Pie">{''.join(f'<a href="/{u}">Webs para {baja(t)}</a>' for u,t in P.values())}<a href="https://www.instagram.com/resenalo.eu/"{X}>Instagram</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></nav></div></footer>
 <a class="wa-float fuera" href="{wa('Hola Jacobo, me interesa una web para mi negocio')}"{X} aria-label="Escribir por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.3 14.8L2.3 21.8l4.9-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.2.1-.1 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
 <script src="/assets/js/opiniones.js?v=4" defer></script>
-<script src="/assets/js/web.js?v=3" defer></script>
+<script src="/assets/js/web.js?v=5" defer></script>
 </body></html>
 '''
 # ---------------- PORTADA
@@ -242,19 +244,43 @@ h='Páginas web para pintores',l='Todo el mundo cree que pintar es barato hasta 
 bh='Trabajos distintos, páginas distintas',b=[('«pintar piso 80 metros precio»','La búsqueda más repetida del oficio. Explica qué entra en el precio: preparación, manos, techos, muebles.'),('«quitar gotelé»','Tiene miedo al polvo y a los días de obra. Un vídeo corto del proceso le quita la mitad de las dudas.'),('«pintar fachada comunidad»','Presupuesto grande y decisión lenta. Pide medios, seguros y referencias de otros edificios.')],
 th='Que se note el oficio',x=[('Los bordes, de cerca','Encuentros con el techo, enchufes, rodapiés. Una foto de detalle vende más que diez salones vacíos.'),('Cómo dejas la casa','Qué cubres, cómo lijas y quién limpia al acabar. Es lo que recuerda un cliente cuando te recomienda.'),('Presupuesto en dos fotos','Metros aproximados, estado de la pared y un par de fotos por WhatsApp. Contestas en minutos, sin visita previa.')],
 f=[('Me piden siempre lo más barato. ¿Una web cambia eso?','Ayuda. Cuando el cliente entiende qué incluye tu precio, deja de compararte solo por el total.'),('¿Pongo tarifas por metro?','Un «desde» con lo que incluye funciona bien. Aclara siempre qué lo encarece: gotelé, humedades, altura.'),('¿Me interesa salir en redes también?','El antes y después de pintura funciona muy bien en vídeo. Puedo llevarlas aparte, o aprovechar el mismo material en la web.')],c='¿Le damos la primera mano?')})
-H1={'reformas':'Webs para empresas de <span class="mark">reformas</span>','construccion':'Webs para empresas de <span class="mark">construcción</span>','tejados':'Webs para empresas de <span class="mark">tejados</span> e impermeabilización','piscinas':'Webs para empresas de <span class="mark">piscinas</span>','electricistas':'Páginas web para <span class="mark">electricistas</span>','fontaneros':'Páginas web para <span class="mark">fontaneros</span>','climatizacion':'Webs para empresas de <span class="mark">climatización</span>','solar':'Webs para empresas de <span class="mark">placas solares</span>','ventanas':'Webs para <span class="mark">ventanas</span>, aluminio y PVC','pintores':'Páginas web para <span class="mark">pintores</span>'}
+H1={'reformas':'Webs para empresas de <span class="mark">reformas</span>','construccion':'Webs para empresas de <span class="mark">construcción</span>','tejados':'Webs para empresas de <span class="mark">tejados</span> e impermeabilización','piscinas':'Webs para empresas de <span class="mark">piscinas</span>','electricistas':'Páginas web para <span class="mark">electricistas</span>','fontaneros':'Páginas web para <span class="mark">fontaneros</span>','climatizacion':'Webs para empresas de <span class="mark">climatización</span>','solar':'Webs para empresas de <span class="mark">placas solares</span>','ventanas':'Webs para empresas de <span class="mark">ventanas</span> y aluminio','pintores':'Páginas web para <span class="mark">pintores</span>'}
 for k in D: D[k]['h1']=H1[k]
 for k,v in D.items():
     u=P[k][0]; pu=f'{B}/{u}'
     v['f']=[(a,b.replace('¿Podéis','¿Puedes')) for a,b in v['f']]; v['f']=[(a.replace('¿Podéis usar','¿Puedes usar'),b) for a,b in v['f']]
     ld=[{"@type":"Service","@id":pu+"#servicio","name":v['h'],"serviceType":"Diseño web y SEO local","description":v['d'],"provider":{"@id":B+"/#negocio"},"areaServed":{"@type":"Country","name":"España"},"offers":{"@type":"AggregateOffer","lowPrice":1490,"highPrice":4490,"priceCurrency":"EUR"}},{k2:NEG[k2] for k2 in ('@type','@id','name','url','telephone','address','image','logo')},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":B+"/"},{"@type":"ListItem","position":2,"name":P[k][1],"item":pu}]},faqld(v['f'])]
-    ot=''.join(f'<a class="tlink" href="/{P[o][0]}">{P[o][1]}</a>' for o in P if o!=k)
-    h=head(v['t'],v['d'],u,ld)+symbols(['reformas','construccion','tejados','piscinas','salon','bano','solar','pared'])+ARCOS+nav('/')+'<main id="main">'+hero(v['h1'],v['l'],k,P[k][1]+' · Toda España')
-    h+=f'''
-<section class="sec"><div class="wrap"><h2 style="margin-bottom:clamp(32px,4vw,60px)">{v['bh']}</h2><ul class="bus">'''+''.join(f'<li>{a}<span>{b}</span></li>' for a,b in v['b'])+f'''</ul></div></section>
-<section class="sec"><div class="wrap dos"><h2>{v['th']}</h2><div class="txt">'''+''.join(f'<div><h3>{a}</h3><p>{b}</p></div>' for a,b in v['x'])+f'''</div></div></section>
-<section class="sec"><div class="wrap"><div class="res-p"><div><h2>Desde 1.490 €, o 129 €/mes sin pago inicial</h2><p class="lead" style="margin-top:20px">La cuota de 129 € tiene un compromiso de 24 meses e incluye la web y el mantenimiento. Con pago único, el mantenimiento son 59 €/mes sin permanencia.</p></div><a class="btn btn--line" href="/#packs">Comparar los tres packs</a></div></div></section>
-<section class="sec"><div class="wrap">{faqh("Dudas del oficio",v['f'])}<p class="otras" style="margin-top:48px">{ot}</p></div></section>'''+contacto(v['c'],'Dime el nombre de tu empresa. Preparo una muestra y te la enseño en una videollamada de 15 minutos, gratis.')+'</main>'+FOOT
+    ot=''.join(f'<a href="/{N[o][0]}">{mini(o)}<span>{P[o][1]}</span></a>' for o in N if o!=k)
+    e=V[k]; sd='construccion' if N[k][3]=='noche' else N[k][3]
+    esc='construccion construccion'
+    h=head(v['t'],v['d'],u,ld,f'og-{k}.jpg')+symbols(['reformas','construccion','tejados','piscinas','salon','bano','solar','pared']+(['liso'] if k=='solar' else []))+ARCOS+nav('/')+'<main id="main">'+hero(v['h1'],v['l'],k,P[k][1]+' · Toda España',tx=e['m'])
+    # antes y después
+    h+=f"""
+<section class="sec" id="antes"><div class="wrap"><div class="tr-top"><h2>{e['ct']}</h2><p class="lead">Así de claro lo tiene que ver tu cliente. Toca los puntos para saber qué enseñar.</p></div>
+<div class="cmp" data-scene="{N[k][3]}"><svg class="obra" aria-hidden="true"><use href="#sc-{sd}"/></svg><div class="cmp-a"><svg class="{'obra' if e['ca']!='plano' else 'plano'} {e['ca']}" aria-hidden="true"><use href="#sc-{e['sa']}"/></svg>{'<i class="lluvia"></i>' if k=='tejados' else ''}</div>
+<span class="cmp-l">{e['an']}</span><span class="cmp-l cmp-r">{e['de']}</span><i class="cmp-b" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></i>
+<input type="range" min="0" max="100" value="50" aria-label="Comparar {e['an']} y {e['de']}">
+{''.join(f'<button type="button" class="pin" style="left:{x}%;top:{y}%" aria-pressed="{"true" if i==0 else "false"}" aria-label="{t}"></button>' for i,(x,y,t,_) in enumerate(e['p']))}</div>
+<div class="pins" aria-live="polite">{''.join(f'<div class="pin-t{" on" if i==0 else ""}"><h3>{t}</h3><p>{x}</p></div>' for i,(_,_,t,x) in enumerate(e['p']))}</div></div></section>"""
+    # lo que busca
+    ph=''
+    for i,((q,_),(ti,da,bo)) in enumerate(zip(v['b'],e['t'])):
+        qq=q.replace('«','').replace('»','')
+        sp=e['ts'][i] if 'ts' in e else N[k][3]; sq='construccion' if sp=='noche' else sp
+        ph+=f'<div class="pant pb{" on" if i==0 else ""}" data-scene="{sp}"><div class="busca"><span style="--n:{len(qq)}">{qq}</span></div><div class="pb-c"><div class="pb-i"><svg class="obra" preserveAspectRatio="xMidYMid slice"><use href="#sc-{sq}"/></svg></div><b>{ti}</b>{"".join(f"<p>{x}</p>" for x in da)}<strong>{bo}</strong></div></div>'
+    h+=f"""
+<section class="sec"><div class="wrap"><h2>{v['bh']}</h2><div class="ve" id="ve"><div class="ve-l">"""+''.join(f'<div class="ve-b{on(i)}"><h3><button type="button" aria-expanded="{"true" if i==0 else "false"}" aria-controls="ve-{i}">{a}</button></h3><div class="ve-p" id="ve-{i}"><p>{b}</p></div></div>' for i,(a,b) in enumerate(v['b']))+f"""</div><div class="ve-e" data-i="0" aria-hidden="true"><i></i><i></i><i></i><i></i><div class="tel">{ph}</div></div></div></div></section>"""
+    # pedido
+    gl,op=e['g'][0]; sl,mi,ma,de,un=e['s']
+    h+=f"""
+<section class="inf ped-s"><div class="wrap ped"><div><h2>Así te llegará cada cliente</h2><p class="lead" style="margin-top:18px">Ponte en su lugar y toca las opciones. A ti te llega el mensaje ya ordenado.</p>
+<form class="ped-f" id="pedido" data-m="{_h.escape(e['msg'])}" data-u="{un}"><fieldset class="oficios"><legend>{gl}</legend>{''.join(f'<label><input type="radio" name="q" value="{o}" data-s="{e['gs'][i] if 'gs' in e else ''}"{" checked" if i==0 else ""}><span>{o[0].upper()+o[1:]}</span></label>' for i,o in enumerate(op))}</fieldset>
+<label class="ped-r" for="ped-n">{sl} <output id="ped-o" for="ped-n">{de} {un}</output></label><input id="ped-n" type="range" name="n" min="{mi}" max="{ma}" value="{de}"></form></div>
+<div class="chat"><div class="chat-t"><i aria-hidden="true"></i><div><b>Cliente nuevo</b><span>desde tu web, ahora mismo</span></div></div><div class="chat-c"><p class="bu" id="ped-m" aria-live="polite">{e['msg'].replace('{0}',op[0]).replace('{n}',str(de))}</p><p class="bu bu-f" data-scene="{e['gs'][0] if 'gs' in e else N[k][3]}"><svg class="obra" viewBox="0 0 1000 620" aria-hidden="true"><use href="#sc-{e['gs'][0] if 'gs' in e else sd}"/></svg></p><p class="bu bu-y">{e['r']}</p></div><p class="rep-e">Conversación de ejemplo</p></div></div></section>
+<section class="sec"><div class="wrap"><div class="tar"><div><h2>Desde 129 €/mes, sin pago inicial</h2><p>Con compromiso de 24 meses. O 1.490 € en pago único y 59 €/mes de mantenimiento sin permanencia.</p></div><a class="btn" href="/#packs">Comparar los tres packs</a></div></div></section>
+<section class="sec"><div class="wrap">{faqh("Dudas del oficio",v['f'])}</div></section>
+<section class="sec"><div class="wrap"><h2 class="ot-h">Otros oficios</h2><nav class="ot" aria-label="Otros oficios">{ot}</nav></div></section>"""+contacto(v['c'],'Dime el nombre de tu empresa. Preparo una muestra y te la enseño en una videollamada de 15 minutos, gratis.')+'</main>'+FOOT
+    h=h.replace('data-scene="'+N[k][3]+'"><div class="busca">','data-scene="'+N[k][3]+'"><div class="busca">')
     open('out/'+u,'w').write(nb(h))
 open('out/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{B}/{x}</loc><lastmod>2026-12-23</lastmod></url>\n' for x in ['']+[P[k][0] for k in P])+''.join(f'<url><loc>{B}/{x}</loc></url>\n' for x in ('aviso-legal.html','privacidad.html','cookies.html'))+'</urlset>\n')
 for f in ['index.html']+[P[k][0] for k in P]:

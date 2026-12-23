@@ -81,7 +81,7 @@ im.resize((1023,720)).save(D+'assets/img/arte-persa-1100.webp',quality=80,method
 # ---- html
 def mini(h):
     h=re.sub(r'<link rel="stylesheet"[^>]*>',lambda m:'<style>'+mc+'</style>',h)
-    h=h.replace('web.js?v=3','web.js?v=4').replace('<a href="/cookies.html">Cookies</a></nav>','<a href="/cookies.html">Cookies</a><button type="button" class="ck-b">Configurar cookies</button></nav>')
+    h=h.replace('web.js?v=5','web.js?v=6').replace('<a href="/cookies.html">Cookies</a></nav>','<a href="/cookies.html">Cookies</a><button type="button" class="ck-b">Configurar cookies</button></nav>')
     h=re.sub(r'<img src="/assets/img/arte-persa.png" width="1252" height="881"','<img src="/assets/img/arte-persa-640.webp" srcset="/assets/img/arte-persa-640.webp 640w, /assets/img/arte-persa-1100.webp 1023w" sizes="(max-width:620px) 72vw, (max-width:1020px) 42vw, 380px" width="1023" height="720"',h)
     return re.sub(r'>\n+<','><',h)
 import glob

@@ -82,6 +82,36 @@
     new IntersectionObserver(function (es) { dentro = es[0].isIntersecting; ritmo(); }, { threshold: .4 }).observe(ve);
   }
 
+  /* Antes y después */
+  var cmp = $('.cmp');
+  if (cmp) {
+    var rg = $('input', cmp), pone = function (v) { cmp.style.setProperty('--x', v + '%'); }, pines = $$('.pin', cmp), txts = $$('.pin-t');
+    rg.addEventListener('input', function () { cmp.classList.remove('sola'); pone(rg.value); });
+    pines.forEach(function (b, i) { b.addEventListener('click', function () {
+      pines.forEach(function (x, k) { x.setAttribute('aria-pressed', String(k === i)); txts[k].classList.toggle('on', k === i); });
+      var x = parseFloat(b.style.left); if (+rg.value > x - 6) { cmp.classList.add('sola'); rg.value = Math.max(0, x - 14); pone(rg.value); }
+    }); });
+    if (!quieto) {
+      pone(100);
+      var ob = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { ob.disconnect(); cmp.classList.add('sola'); setTimeout(function () { pone(rg.value); }, 350); } }, { threshold: .45 });
+      ob.observe(cmp);
+    }
+  }
+
+  /* Simulador de pedido */
+  var pd = $('#pedido');
+  if (pd) {
+    var ms = $('#ped-m'), rn = $('#ped-n');
+    var esc2 = function () {
+      rn.style.setProperty('--v', (rn.value - rn.min) / (rn.max - rn.min) * 100 + '%');
+      $('#ped-o').textContent = rn.value + (pd.dataset.u.charAt(0) === 'ª' ? '' : ' ') + pd.dataset.u;
+      ms.textContent = pd.dataset.m.replace('{0}', $('input[name=q]:checked', pd).value).replace('{n}', rn.value);
+    };
+    pd.addEventListener('input', esc2); esc2();
+    pd.addEventListener('submit', function (e) { e.preventDefault(); });
+    $$('input[name=q]', pd).forEach(function (r) { r.addEventListener('change', function () { var c = $('.chat'), f = $('.bu-f'); if (r.dataset.s) { f.dataset.scene = r.dataset.s; $('use', f).setAttribute('href', '#sc-' + r.dataset.s); } c.classList.remove('in-v'); void c.offsetWidth; c.classList.add('in-v'); }); });
+  }
+
   /* Informe */
   var rep = $('#rep');
   if (rep) {
@@ -120,7 +150,7 @@
 
   /* Entradas */
   var oe = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in-v'); oe.unobserve(e.target); } }); }, { rootMargin: '0px 0px -14% 0px' });
-  $$('.ob,.pasos').forEach(function (e) { oe.observe(e); });
+  $$('.ob,.pasos,.chat').forEach(function (e) { oe.observe(e); });
 
   /* Packs */
   var notas = { unico: '50 % al empezar y 50 % a la entrega. La cuota no tiene permanencia.', cuota: 'Compromiso de 24 meses, con la web y el mantenimiento incluidos.' };
