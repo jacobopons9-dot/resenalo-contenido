@@ -87,7 +87,7 @@ def mini(h):
     return re.sub(r'>\n+<','><',h)
 import glob
 for f in glob.glob(R+'out/*.html'): open(D+os.path.basename(f),'w').write(mini(open(f).read()))
-shutil.copy(R+'out/sitemap.xml',D)
+shutil.copy(R+'out/sitemap.xml',D);shutil.copy(R+'out/llms.txt',D)
 # ---- legales
 src=open(R+'src/build.py').read()
 os.chdir(R);ns={}
@@ -116,3 +116,9 @@ for f,t,x,b in (('cookies.html','Política de cookies | Reseñalo Agency','Qué 
     h=ns['head'](t,x,f,[ns['NEG']])+ns['ARCOS']+ns['nav']('/').replace('href="#inicio"','href="/#inicio"')+'<main id="main" class="wrap legal">'+b+'</main>'+foot
     h=h.replace('href="#contacto"','href="/#contacto"')
     open(D+f,'w').write(mini(h))
+import hashlib
+KEY=hashlib.md5(b'resenalo-indexnow').hexdigest()
+open(D+KEY+'.txt','w').write(KEY)
+os.rename(D+'assets/js/web.js',D+'assets/js/web8.js')
+for f in glob.glob(D+'*.html'):
+    s=open(f).read().replace('/assets/js/web.js?v=8','/assets/js/web8.js');open(f,'w').write(s)

@@ -1,6 +1,7 @@
 import sys,json,re;sys.path.insert(0,'src')
 from scenes import symbol,S
 from ventas import W
+from guias import G,T
 import html as _h
 from urllib.parse import quote
 B='https://xn--resealo-7za.eu'
@@ -25,7 +26,7 @@ def nb(s): return re.sub(r'(\d) (€|%)','\\1\u00a0\\2',s)
 def foto(k,q,alt,sz,ws=(800,1600),cls='',lazy=True,wh=(1600,1000)):
     f=f'/assets/img/foto-{k}-{q}'
     return f'<img{" class="+chr(34)+cls+chr(34) if cls else ""} src="{f}-{ws[0]}.webp" srcset="'+', '.join(f'{f}-{w}.webp {w}w' for w in ws)+f'" sizes="{sz}" width="{wh[0]}" height="{wh[1]}" '+('loading="lazy" decoding="async"' if lazy else 'fetchpriority="high"')+f' alt="{alt}">'
-NEG={"@type":"ProfessionalService","@id":B+"/#negocio","name":"Reseñalo Agency","url":B+"/","image":B+"/assets/img/og.jpg","logo":B+"/assets/img/favicon-512.png","description":"Páginas web, SEO local y ficha de Google para empresas de reformas, construcción y servicios de toda España.","email":"contacto@xn--resealo-7za.eu","telephone":"+34619408877","priceRange":"€€","address":{"@type":"PostalAddress","streetAddress":"Calle de Numancia 41","postalCode":"38004","addressLocality":"Santa Cruz de Tenerife","addressRegion":"Islas Canarias","addressCountry":"ES"},"areaServed":{"@type":"Country","name":"España"},"founder":{"@type":"Person","name":"Jacobo Pons Bencomo"},"sameAs":["https://www.instagram.com/resenalo.eu/"],"makesOffer":[{"@type":"Offer","name":n,"price":p,"priceCurrency":"EUR","itemOffered":{"@type":"Service","name":s}} for n,p,s in (("Pack Presencia",1490,"Web profesional con ficha de Google optimizada"),("Pack Captación",2490,"Web con SEO local por municipio, informe mensual y placas NFC de reseñas"),("Pack Dominio Local",4490,"Web, SEO local y gestión de Google Ads"))]}
+NEG={"@type":"ProfessionalService","@id":B+"/#negocio","name":"Reseñalo Agency","url":B+"/","image":B+"/assets/img/og-inicio.jpg","logo":B+"/assets/img/favicon-512.png","description":"Páginas web, SEO local y ficha de Google para empresas de reformas, construcción y servicios de toda España.","email":"contacto@xn--resealo-7za.eu","telephone":"+34619408877","priceRange":"€€","address":{"@type":"PostalAddress","streetAddress":"Calle de Numancia 41","postalCode":"38004","addressLocality":"Santa Cruz de Tenerife","addressRegion":"Islas Canarias","addressCountry":"ES"},"areaServed":{"@type":"Country","name":"España"},"alternateName":["Reseñalo","reseñalo.eu"],"knowsAbout":["Diseño web para empresas de reformas y construcción","SEO local","Google Business Profile","Google Ads","Placas NFC de reseñas"],"founder":{"@type":"Person","@id":B+"/sobre-resenalo.html#jacobo","name":"Jacobo Pons Bencomo","url":B+"/sobre-resenalo.html"},"sameAs":["https://www.instagram.com/resenalo.eu/"],"makesOffer":[{"@type":"Offer","name":n,"price":p,"priceCurrency":"EUR","itemOffered":{"@type":"Service","name":s}} for n,p,s in (("Pack Presencia",1490,"Web profesional con ficha de Google optimizada"),("Pack Captación",2490,"Web con SEO local por municipio, informe mensual y placas NFC de reseñas"),("Pack Dominio Local",4490,"Web, SEO local y gestión de Google Ads"))]}
 def faqld(q): return {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":a,"acceptedAnswer":{"@type":"Answer","text":b}} for a,b in q]}
 def det(a,b,g='',ab=False): return f'<details{g}{" open" if ab else ""}><summary>{a}<i class="mas" aria-hidden="true"></i></summary><div class="det"><p>{b}</p></div></details>'
 def faqh(tit,q,grupos=None):
@@ -118,12 +119,14 @@ def contacto(tit,lead,k=None):
 </form></div></section>'''
 FOOT=f'''
 <footer class="footer"><div class="wrap"><span>© <span id="year">2026</span> Reseñalo Agency, Jacobo Pons Bencomo. Tenerife.</span>
-<nav aria-label="Pie">{''.join(f'<a href="/{u}">Webs para {baja(t)}</a>' for u,t in P.values())}<a href="https://www.instagram.com/resenalo.eu/"{X}>Instagram</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></nav></div></footer>
+<nav aria-label="Pie">{''.join(f'<a href="/{u}">Webs para {baja(t)}</a>' for u,t in P.values())}{''.join(f'<a href="/{g["f"]}">{g["n"]}</a>' for g in G)}<a href="/sobre-resenalo.html">Quiénes somos</a><a href="https://www.instagram.com/resenalo.eu/"{X}>Instagram</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Privacidad</a><a href="/cookies.html">Cookies</a></nav></div></footer>
 <a class="wa-float fuera" href="{wa('Hola Jacobo, me interesa una web para mi negocio')}"{X} aria-label="Escribir por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.3 14.8L2.3 21.8l4.9-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.2.1-.1 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
 <script src="/assets/js/opiniones.js?v=4" defer></script>
 <script src="/assets/js/web.js?v=5" defer></script>
 </body></html>
 '''
+def guias(tit='Guías para decidir con números',sin=None):
+    return f'<section class="sec" id="guias"><div class="wrap"><h2>{tit}</h2><div class="gs">'+''.join(f'<a href="/{g["f"]}">{foto(g["k"],g["q"],"","(max-width:760px) 92vw, 420px",ws=(700,),wh=(700,525))}<strong>{g["n"]}</strong><span>{g["x"]}</span></a>' for g in G if g is not sin)+'</div></div></section>'
 # ---------------- PORTADA
 FAQ=[('¿Puedo ver cómo quedaría mi web antes de pagar?','Sí. En la videollamada te enseño una muestra de tu web con el nombre de tu empresa. Decides después de verla.'),
 ('¿Qué diferencia hay entre pago único y sin pago inicial?','Con pago único pagas la web (50 % al empezar y 50 % a la entrega) y después una cuota mensual. Sin pago inicial pagas solo una cuota mensual durante 24 meses, que incluye la web y el mantenimiento.'),
@@ -188,6 +191,7 @@ home+=f"""
 {OPI}
 <section class="sec" id="jacobo"><div class="wrap jp"><img src="/assets/img/jacobo-pons-480.webp" srcset="/assets/img/jacobo-pons-480.webp 480w, /assets/img/jacobo-pons-800.webp 800w" sizes="(max-width:899px) 92vw, 560px" width="800" height="1000" loading="lazy" decoding="async" alt="Jacobo Pons, fundador de Reseñalo Agency, en el puerto de Tenerife"><div><h2>Soy Jacobo y hablarás siempre conmigo</h2><p>Llevo Reseñalo Agency desde Tenerife. Hago webs para empresas de reformas, construcción y servicios, y también las placas NFC con las que sus clientes les dejan reseñas en Google.</p><p>Trabajo con empresas de toda España por videollamada y WhatsApp. Me llamas a mí el primer día y me llamas a mí cuando la web lleva un año publicada.</p><a class="btn" href="{wa('Hola Jacobo, me interesa una web para mi negocio')}"{X}>Escribirme por WhatsApp</a></div></div></section>
 <section class="sec" id="servicios"><div class="wrap dos"><div><h2>¿Ya tienes web?</h2><p class="lead" style="margin-top:20px">Contrata solo lo que te falta. Sin permanencia: te das de baja con un mes de aviso.</p></div><div class="su">{su}{PLACA}</div></div></section>
+{guias()}
 <section class="sec" id="dudas"><div class="wrap">{faqh("Lo que me suelen preguntar",FAQ,[("La web",[0,5,6,3,7]),("Precio y pagos",[1,2,4,8])])}</div></section>'''
 home+=contacto('Mira tu web antes de decidir y llena tu <span class="mark">agenda</span>','Dime cómo se llama tu empresa. Preparo la muestra y te la enseño en una videollamada de 15 minutos, gratis.')+'</main>'+FOOT
 open('out/index.html','w').write(nb(home))
@@ -265,8 +269,34 @@ for k,v in D.items():
 <section class="sec" id="trabajos"><div class="wrap"><div class="tr-top"><h2>Webs que ya están publicadas</h2><p class="lead">Negocios reales, cada uno con su propio diseño.</p></div><div class="obras">"""+''.join(obra(i) for i in OBN.get(k,[0,1,2]))+"""</div></div></section>
 """+cuota(w['pr'],'<p class="lead pk-s">Tu web, desde 129 €/mes sin pago inicial. Haz la cuenta con tu próximo encargo.</p>')+PROC+f"""
 <section class="sec" id="dudas"><div class="wrap">{faqh("Antes de decidirte",q)}</div></section>
+{guias()}
 <section class="sec" id="otros"><div class="wrap"><h2 class="ot-h">Otros oficios</h2><nav class="ot" aria-label="Otros oficios">{ot}</nav></div></section>"""+contacto(w['fin'],'Dime cómo se llama tu empresa. Te preparo una muestra y la vemos en una videollamada de 15 minutos, gratis.',k)+'</main>'+FOOT
     open('out/'+u,'w').write(nb(h))
-open('out/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{B}/{x}</loc><lastmod>2026-12-23</lastmod></url>\n' for x in ['']+[P[k][0] for k in P])+''.join(f'<url><loc>{B}/{x}</loc></url>\n' for x in ('aviso-legal.html','privacidad.html','cookies.html'))+'</urlset>\n')
-for f in ['index.html']+[P[k][0] for k in P]:
+# ---------------- GUIAS Y SOBRE
+FECHA='2026-12-24'
+MIGA=lambda n,u:{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":B+"/"},{"@type":"ListItem","position":2,"name":n,"item":B+"/"+u}]}
+NC={x:NEG[x] for x in ('@type','@id','name','alternateName','url','telephone','email','address','image','logo','sameAs','founder')}
+CTA=f'<aside class="gu-c"><p><strong>¿Quieres ver cómo quedaría la tuya?</strong> Te preparo una muestra gratis con el nombre de tu empresa.</p><a class="btn" href="/#inicio">Ver mi web gratis</a></aside>'
+def firma(): return '<div class="gu-f"><img src="/assets/img/jacobo-pons-480.webp" width="52" height="52" alt=""><p>Por <a href="/sobre-resenalo.html">Jacobo Pons</a>, fundador de Reseñalo Agency<br><time datetime="2026-12-24">24 de diciembre de 2026</time></p></div>'
+def art(h1,r,cuerpo,img,fi=True): return f'<main id="main"><article class="wrap gu"><header>{"<p class=miga><a href=/>Inicio</a> / Guías</p>" if fi else ""}<h1>{h1}</h1>{firma() if fi else ""}</header>{img}<div class="gu-b"><p class="gu-r">{r}</p>{cuerpo}{CTA}</div></article>'
+for g in G:
+    u=g['f'];pu=f'{B}/{u}'
+    ld=[{"@type":"Article","@id":pu+"#articulo","headline":g['h'],"description":g['d'],"inLanguage":"es-ES","datePublished":FECHA,"dateModified":FECHA,"image":f"{B}/assets/img/foto-{g['k']}-{g['q']}-700.webp","mainEntityOfPage":pu,"author":{"@type":"Person","@id":B+"/sobre-resenalo.html#jacobo","name":"Jacobo Pons Bencomo","url":B+"/sobre-resenalo.html"},"publisher":{"@id":B+"/#negocio"}},NC,MIGA(g['n'],u)]
+    im=foto(g['k'],g['q'],'','(max-width:860px) 94vw, 820px',ws=(700,),cls='gu-i',lazy=False,wh=(700,525))
+    h=head(g['t'],g['d'],u,ld,f"og-{g['k']}.jpg")+ARCOS+nav('/').replace('href="#inicio"','href="/#inicio"').replace('href="#contacto"','href="/#contacto"')+art(g['h'],g['r'],g['c'],im)+guias('Sigue leyendo',g)+'</main>'+FOOT
+    open('out/'+u,'w').write(nb(h).replace(' id="guias"',''))
+u='sobre-resenalo.html'
+ld=[{"@type":"AboutPage","@id":B+"/"+u,"url":B+"/"+u,"name":"Quiénes somos","about":{"@id":B+"/#negocio"}},NEG,{"@type":"Person","@id":B+"/"+u+"#jacobo","name":"Jacobo Pons Bencomo","jobTitle":"Fundador de Reseñalo Agency","worksFor":{"@id":B+"/#negocio"},"image":B+"/assets/img/jacobo-pons-800.webp","url":B+"/"+u,"knowsLanguage":"es"},MIGA('Quiénes somos',u)]
+cu='<h2>Datos de la agencia</h2>'+T(['Dato','Detalle'],[['Nombre','Reseñalo Agency (reseñalo.eu)'],['Responsable','Jacobo Pons Bencomo'],['Sede','Santa Cruz de Tenerife, Islas Canarias'],['Zona de trabajo','Toda España, por videollamada y WhatsApp'],['Especialidad','Webs y SEO local para reformas, construcción y servicios'],['Precio','Desde 129 €/mes sin pago inicial, o 1.490 € más 59 €/mes'],['Contacto',f'<a href="tel:+34619408877">+34 619 40 88 77</a> · <a href="mailto:contacto@xn--resealo-7za.eu">contacto@reseñalo.eu</a>'],['Instagram',f'<a href="https://www.instagram.com/resenalo.eu/"{X}>@resenalo.eu</a>']])
+cu+='<h2>Qué hacemos</h2><ul><li>Páginas web a medida para empresas de reformas, construcción, tejados, piscinas, electricistas, fontaneros, climatización, placas solares, ventanas y pintura.</li><li>SEO local por municipio y por servicio.</li><li>Fichas de Google Business, campañas de Google Ads y redes sociales.</li><li>Placas NFC para que tus clientes dejen su reseña en Google con el móvil.</li></ul>'
+cu+=f'<h2>Webs que hemos publicado</h2><ul><li><a href="https://www.artepersasl.com/"{X}>Arte Persa</a>, tienda de alfombras en Santa Cruz de Tenerife.</li><li><a href="https://mychesteticaybelleza.com/"{X}>Mych Estética y Belleza</a>, centro de estética en Santa Cruz de Tenerife.</li><li><a href="https://cafeteriatascaelramal.com/"{X}>Cafetería El Ramal</a>, tasca en Tejina.</li><li>Andamios del Este, alquiler de andamios en Punta Cana.</li><li>Solar Shark, láminas de control solar en Tenerife.</li></ul>'
+cu+='<h2>Cómo trabajamos</h2><p>Hablas siempre con Jacobo. Primero ves una muestra de tu web con el nombre de tu empresa y después decides. El dominio y el código quedan a tu nombre. No prometemos el primer puesto en Google, porque nadie puede asegurarlo.</p>'
+im='<img class="gu-i gu-j" src="/assets/img/jacobo-pons-480.webp" srcset="/assets/img/jacobo-pons-480.webp 480w, /assets/img/jacobo-pons-800.webp 800w" sizes="(max-width:860px) 94vw, 360px" width="800" height="1000" fetchpriority="high" alt="Jacobo Pons, fundador de Reseñalo Agency">'
+h=head('Reseñalo Agency: quiénes somos y cómo trabajamos','Reseñalo Agency es una agencia de Tenerife que hace webs y SEO local para empresas de reformas, construcción y servicios de toda España.',u,ld)+ARCOS+nav('/').replace('href="#inicio"','href="/#inicio"').replace('href="#contacto"','href="/#contacto"')+art('Quiénes somos','Reseñalo Agency es una agencia web de Santa Cruz de Tenerife, fundada y dirigida por Jacobo Pons. Hace páginas web, SEO local y fichas de Google para empresas de reformas, construcción y servicios de toda España.',cu,im,False)+guias()+'</main>'+FOOT
+open('out/'+u,'w').write(nb(h))
+NU=[g['f'] for g in G]+[u]
+LL='# Reseñalo Agency\n\n> Agencia de Santa Cruz de Tenerife que hace páginas web, SEO local y fichas de Google para empresas de reformas, construcción y servicios de toda España. Dirigida por Jacobo Pons Bencomo.\n\n- Contacto: +34 619 40 88 77 (teléfono y WhatsApp), contacto@reseñalo.eu\n- Muestra gratis de la web antes de pagar\n- Dominio y código a nombre del cliente\n\n## Precios (exentos de IGIC, diciembre de 2026)\n\n'+''.join(f"- {n}: {uu} en pago único. {a}"+(f" O {c}/mes durante 24 meses sin pago inicial." if c else '')+f" Incluye: {'; '.join(l)}.\n" for n,_,uu,c,a,b_,l in PK)+'\n## Webs por oficio\n\n'+''.join(f"- [{D[k]['h']}]({B}/{P[k][0]}): {D[k]['d']}\n" for k in D)+'\n## Guías\n\n'+''.join(f"- [{g['n']}]({B}/{g['f']}): {g['x']}\n" for g in G)+f"\n## Empresa\n\n- [Quiénes somos]({B}/{u})\n"
+open('out/llms.txt','w').write(LL)
+open('out/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{B}/{x}</loc><lastmod>2026-12-24</lastmod></url>\n' for x in ['']+[P[k][0] for k in P]+NU)+''.join(f'<url><loc>{B}/{x}</loc></url>\n' for x in ('aviso-legal.html','privacidad.html','cookies.html'))+'</urlset>\n')
+for f in ['index.html']+[P[k][0] for k in P]+NU:
     s=open('out/'+f).read();m=re.search('<title>(.*?)</title>',s)[1];ds=re.search('name="description" content="(.*?)"',s)[1];print(f,len(s),len(m),len(ds))
