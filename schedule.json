@@ -1,5 +1,5 @@
 {
- "next_post_number": 29,
+ "next_post_number": 30,
  "scheduled": [
   {
    "post": "001",
@@ -233,6 +233,15 @@
    "time": "19:30",
    "buffer_id": "6b2a48bb7b2848b682e26185",
    "format": "visor"
+  },
+  {
+   "post": "029",
+   "service": "web",
+   "topic": "Tu web tarda en cargar en el móvil: el cliente no espera (fotos pesadas y prueba sin wifi)",
+   "date": "2027-01-01",
+   "time": "19:30",
+   "buffer_id": "6b2cebb0f3f624c49fd20033",
+   "format": "cartel"
   }
  ]
 }
