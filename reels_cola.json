@@ -15,9 +15,9 @@
    "service": "nfc",
    "topic": "Los cerditos: un cliente trae a otro, y las reseñas igual",
    "video": "video/g009/reel.mp4",
-   "estado": "pendiente",
-   "fecha": null,
-   "buffer_id": null
+   "estado": "programado",
+   "fecha": "2026-12-24",
+   "buffer_id": "6b2ceb3acf4001168b6b6336"
   },
   {
    "id": "006",
