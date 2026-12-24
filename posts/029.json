@@ -1,0 +1,35 @@
+{
+ "service": "web",
+ "caption": "Tu cliente te busca desde la guagua, con datos móviles y prisa. Tu web se queda en blanco. Pulsa atrás. 🚌\n\nUna web lenta en el móvil pierde clientes antes de enseñar nada: nadie se queda mirando cómo carga, entra en la siguiente de la lista.\n\nLo que más suele pesar son las fotos subidas tal cual salen de la cámara. Se pueden reducir sin que pierdan calidad. Haz la prueba: abre tu web con el wifi apagado. Si te desespera a ti, a tu cliente también.\n\n👉 Mándame tu web por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo qué la está frenando.\n\n#Tenerife #PaginasWeb #DiseñoWeb #NegociosLocales #ReseñaloAgency",
+ "format": "cartel",
+ "slides": [
+  {
+   "sign": {"t": "cargando…", "size": 92},
+   "title": "Tu web, vista desde la guagua",
+   "text": "Poca cobertura, poca batería y prisa."
+  },
+  {
+   "sign": {"t": "se fue\nal de al lado", "bg": "#FFC83D", "color": "#0A1230", "size": 80},
+   "title": "Nadie espera: pulsa atrás",
+   "text": "Y entra en la siguiente peluquería de la lista."
+  },
+  {
+   "sign": {"t": "fotos\nenormes", "bg": "#2E6BFF", "size": 104},
+   "title": "Lo que más pesa: las fotos",
+   "text": "Se reducen sin que pierdan calidad."
+  },
+  {
+   "sign": {"t": "pruébalo\nsin wifi", "bg": "#fff", "color": "#0A1230", "size": 100},
+   "title": "Ábrela tú con datos móviles",
+   "text": "Si te desespera a ti, a tu cliente también."
+  },
+  {
+   "sign": {"t": "pase,\nya abre", "bg": "#0E7C4A", "size": 112},
+   "cta": {
+    "title": "¿Miro qué frena tu web?",
+    "text": "Mándamela y te lo digo. Webs nuevas desde 500 €, exento de IGIC.",
+    "btn": "Escríbeme por DM"
+   }
+  }
+ ]
+}
