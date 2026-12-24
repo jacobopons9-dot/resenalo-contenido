@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-24",
+ "format": "resena",
+ "sticker": "Encuesta: «Todas mías» / «Mitad y mitad» / «De internet» / «Aún no tengo web»",
+ "slides": [
+  {
+   "title": "Tu web prometió otro local",
+   "review": {
+    "name": "Marta",
+    "n": 3,
+    "text": "El café, rico. Pero por las fotos de la web esperaba una terraza enorme y es un local pequeño."
+   },
+   "text": "Hoy 19:30 · Fotos que venden"
+  },
+  {
+   "hueco": {
+    "title": "¿Las fotos de tu web son tuyas?",
+    "text": "Vota y te digo cuál cambiaría primero.",
+    "bg": "#0A1230"
+   }
+  }
+ ]
+}
