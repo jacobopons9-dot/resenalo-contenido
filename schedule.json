@@ -1,5 +1,5 @@
 {
- "next_post_number": 30,
+ "next_post_number": 31,
  "scheduled": [
   {
    "post": "001",
@@ -242,6 +242,15 @@
    "time": "19:30",
    "buffer_id": "6b2cebb0f3f624c49fd20033",
    "format": "cartel"
+  },
+  {
+   "post": "030",
+   "service": "nfc",
+   "topic": "Google decía abierto y estaba cerrado: tu ficha de Google al día (horarios especiales en festivos, teléfono y fotos actuales)",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "buffer_id": "6b2e3d322b0a871074c2361f",
+   "format": "resena"
   }
  ]
 }
