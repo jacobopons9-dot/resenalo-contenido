@@ -1,0 +1,50 @@
+{
+ "service": "nfc",
+ "caption": "Tu cliente mira en Google si abres. Pone «abierto». Va hasta tu puerta. Está cerrado. 🔒\n\nEsa reseña no habla de tu producto: habla de tu ficha. Un horario sin actualizar, un teléfono que ya no existe o unas fotos de hace años hacen que el cliente llegue con otra idea de tu negocio.\n\nLlegan los festivos de enero: revisa hoy tu horario en Google. La ficha te deja marcar horarios especiales para días concretos, y se cambia en un momento.\n\nSi no quieres estar pendiente, me encargo yo de tu ficha de Google.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y reviso la tuya.\n\n#Tenerife #GoogleBusiness #ReseñasGoogle #NegociosLocales #ReseñaloAgency",
+ "format": "resena",
+ "slides": [
+  {
+   "title": "Google decía abierto. Estaba cerrado",
+   "review": {
+    "name": "Sergio",
+    "n": 2,
+    "text": "Ponía abierto hasta las 14 h. Fuimos a por el roscón el día de Reyes y la panadería estaba cerrada."
+   },
+   "text": "No es tu pan: es tu ficha."
+  },
+  {
+   "title": "El teléfono que ya no existe",
+   "review": {
+    "name": "Una clienta",
+    "n": 3,
+    "text": "El pan, muy rico. Pero llamé al número de Google para encargar y no da señal."
+   },
+   "text": "Horario, teléfono y dirección: lo primero que se mira."
+  },
+  {
+   "title": "Los festivos, antes de que lleguen",
+   "review": {
+    "name": "Lucía",
+    "n": 5,
+    "text": "Miré en Google si abrían el día 6. Tenían el horario especial puesto. Fui directa."
+   },
+   "text": "Google deja marcar horarios para días concretos."
+  },
+  {
+   "title": "Fotos de ahora, no de la apertura",
+   "review": {
+    "name": "Pedro",
+    "n": 4,
+    "text": "En las fotos parecía otro local. En persona está mucho mejor."
+   },
+   "text": "Sube fotos nuevas cuando cambie algo."
+  },
+  {
+   "cta": {
+    "title": "¿Te llevo yo la ficha?",
+    "text": "Google Business desde 50 €/mes, exento de IGIC y sin permanencia.",
+    "btn": "Escríbeme por DM"
+   }
+  }
+ ]
+}
