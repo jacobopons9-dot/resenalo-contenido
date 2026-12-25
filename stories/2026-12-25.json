@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-25",
+ "format": "notas",
+ "sticker": "Encuesta: «Siempre» / «Solo si me lo dicen» / «Me da apuro» / «Nunca lo he hecho»",
+ "slides": [
+  {
+   "title": "La nota que le falta a tu caja",
+   "notes": [
+    {"t": "Al cobrar:\n<b>«¿Me dejas una reseña? Ayuda mucho»</b>", "x": 90, "y": 330, "w": 880, "r": -3, "c": "", "h": 420, "fs": 96},
+    {"t": "A todos, no solo a los contentos", "x": 150, "y": 830, "w": 600, "r": 3, "c": "w", "h": 200, "fs": 64},
+    {"t": "Hoy 19:30 · Cómo pedirla", "x": 560, "y": 1060, "w": 440, "r": -2, "c": "a", "h": 140, "fs": 46}
+   ]
+  },
+  {
+   "hueco": {
+    "title": "¿Pides reseñas a tus clientes?",
+    "text": "Si te da apuro, esta noche a las 19:30 te cuento cuándo y cómo.",
+    "bg": "#FFC83D",
+    "color": "#0A1230"
+   }
+  }
+ ]
+}
