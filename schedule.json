@@ -1,5 +1,5 @@
 {
- "next_post_number": 31,
+ "next_post_number": 32,
  "scheduled": [
   {
    "post": "001",
@@ -251,6 +251,15 @@
    "time": "19:30",
    "buffer_id": "6b2e3d322b0a871074c2361f",
    "format": "resena"
+  },
+  {
+   "post": "031",
+   "service": "web",
+   "topic": "Tu web no dice cuánto cuesta: precios orientativos o «desde» para que el cliente no se vaya a otro",
+   "format": "chat",
+   "date": "2027-01-03",
+   "time": "19:30",
+   "buffer_id": "6b2f8ea820526577bbb9d055"
   }
  ]
 }
