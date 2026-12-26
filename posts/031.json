@@ -1,0 +1,52 @@
+{
+ "service": "web",
+ "caption": "Tu cliente entra en tu web, busca cuánto cuesta y no lo encuentra. No te escribe para preguntar: cierra y mira otra. 💸\n\nCuando no hay ningún precio, mucha gente se imagina el más caro. Y preguntar le da pereza o apuro, sobre todo a las once de la noche desde el sofá.\n\nNo hace falta publicar la tarifa entera. Con un precio orientativo o un «desde» en tus servicios principales, el cliente ya sabe por dónde vas y te escribe con la decisión medio tomada.\n\nYo lo hago igual: webs desde 500 €, exento de IGIC, con presupuesto cerrado y primera propuesta en 48 h.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y vemos cómo enseñar tus precios.\n\n#Tenerife #DiseñoWeb #PaginasWeb #NegociosLocales #ReseñaloAgency",
+ "format": "chat",
+ "slides": [
+  {
+   "tema": "noche",
+   "name": "Dani",
+   "title": "Tu web no dice cuánto cuesta",
+   "msgs": [
+    {"t": "Mira este taller para la revisión del coche", "h": "23:10"},
+    {"t": "No pone ni un precio en toda la web", "h": "23:10"},
+    {"me": 1, "t": "¿Y les escribes?", "h": "23:12"}
+   ]
+  },
+  {
+   "tema": "noche",
+   "name": "Dani",
+   "title": "Sin precio, se imagina el más caro",
+   "msgs": [
+    {"t": "Si no lo ponen, será carísimo", "h": "23:13"},
+    {"t": "Me da pereza preguntar. Miro otro", "h": "23:13"}
+   ],
+   "status": "escribiendo…"
+  },
+  {
+   "tema": "noche",
+   "name": "Dani",
+   "title": "Un «desde» ya le basta",
+   "msgs": [
+    {"t": "Este pone la revisión «desde…»", "h": "23:20"},
+    {"me": 1, "t": "Pues ya sabes por dónde va. Pide cita ahí", "h": "23:21"}
+   ]
+  },
+  {
+   "name": "Dani",
+   "title": "Y te escribe con la decisión tomada",
+   "msgs": [
+    {"day": "Al día siguiente"},
+    {"t": "Hola, he visto el precio de la revisión en la web. ¿Tenéis hueco el lunes?", "h": "9:02"},
+    {"me": 1, "t": "¡Hola, Dani! Sí, a las 10:00. ¿Te va bien?", "h": "9:06"}
+   ]
+  },
+  {
+   "cta": {
+    "title": "¿Tu web enseña precios?",
+    "text": "Te ayudo a ponerlos claros. Webs desde 500 €, exento de IGIC. Propuesta en 48 h.",
+    "btn": "Escríbeme por DM"
+   }
+  }
+ ]
+}
