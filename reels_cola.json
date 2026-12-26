@@ -33,9 +33,9 @@
       "service": "redes",
       "topic": "El martillo y la cámara: reels que no ve nadie",
       "video": "video/g015/reel.mp4",
-      "estado": "pendiente",
-      "fecha": null,
-      "buffer_id": null
+      "estado": "programado",
+      "fecha": "2026-12-26",
+      "buffer_id": "6b2f8e4320526577bbb9abf5"
     },
     {
       "id": "008",
