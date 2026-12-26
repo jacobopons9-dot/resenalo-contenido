@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-26",
+ "format": "cartel",
+ "sticker": "Caja de preguntas: «¿Qué te preguntan más tus clientes?»",
+ "slides": [
+  {
+   "sign": {"t": "sí, cobramos\ncon tarjeta", "bg": "#FFC83D", "color": "#0A1230", "size": 84},
+   "title": "Tu puerta ya contesta. ¿Y tu web?",
+   "text": "Lo que te preguntan en el mostrador, tu cliente lo busca antes en internet.\nHoy 19:30 · Preguntas frecuentes"
+  },
+  {
+   "hueco": {
+    "title": "¿Qué te preguntan cada día?",
+    "text": "Escríbelo aquí y te digo cómo lo pondría en tu web.",
+    "bg": "#E5402F"
+   }
+  }
+ ]
+}
