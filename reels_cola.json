@@ -42,9 +42,9 @@
       "service": "mix",
       "topic": "El sándwich que encaja: web, Google y redes",
       "video": "video/g008/reel.mp4",
-      "estado": "pendiente",
-      "fecha": null,
-      "buffer_id": null
+      "estado": "programado",
+      "fecha": "2026-12-27",
+      "buffer_id": "6b30dfc2099bea9d03f379c8"
     },
     {
       "id": "007",
