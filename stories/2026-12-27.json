@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-27",
+ "format": "comanda",
+ "sticker": "Encuesta: «En menos de 1 hora» / «El mismo día» / «Tardo días» / «Se me pasan»",
+ "slides": [
+  {
+   "tag": "SIN CONTESTAR",
+   "items": [
+    ["1", "¿tenéis hueco el sábado?"],
+    ["1", "¿cuánto cuesta?"],
+    ["1", "¿hacéis envíos?"]
+   ],
+   "note": "Tres pedidos esperando en tus DMs.\nHoy 19:30 · Contesta a tiempo"
+  },
+  {
+   "hueco": {
+    "title": "¿Cuánto tardas en contestar un DM?",
+    "text": "Vota y te cuento cómo no dejar a nadie esperando.",
+    "bg": "#0E7C4A"
+   }
+  }
+ ]
+}

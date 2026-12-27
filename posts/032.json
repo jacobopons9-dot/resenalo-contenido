@@ -1,0 +1,52 @@
+{
+ "service": "nfc",
+ "caption": "Tu cliente abre tu ficha de Google y lo último que ve es «¡Os esperamos este verano!». De hace dos años. 📌\n\nMucha gente no sabe que Google Business deja publicar en la ficha: novedades, ofertas y eventos, con foto y botón. Es lo que ve quien te busca justo antes de decidir si va o no.\n\nNo hace falta un plan complicado. Una publicación corta a la semana, con una foto real: tu equipo, un trabajo terminado, lo nuevo del mes. Y en el mostrador, la placa NFC para que quien sale contento deje su reseña en un toque.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo qué publicaría yo en tu ficha.\n\n#Tenerife #GoogleBusiness #FichaDeGoogle #PlacaNFC #NegociosLocales #ReseñaloAgency",
+ "format": "notas",
+ "slides": [
+  {
+   "title": "Lo último en tu Google: hace dos años",
+   "notes": [
+    {"t": "«¡Os esperamos este verano!»\n\n(publicado hace 2 años)", "x": 110, "y": 470, "w": 760, "r": -3, "c": "", "h": 430, "fs": 96},
+    {"t": "¿seguirán abiertos?", "x": 520, "y": 960, "w": 480, "r": 4, "c": "r", "h": 210, "fs": 70}
+  ]
+  },
+  {
+   "title": "Tu ficha también publica",
+   "notes": [
+    {"t": "<b>Novedad</b>\nabrimos los martes por la tarde", "x": 70, "y": 360, "w": 560, "r": -3, "c": "", "h": 280, "fs": 68},
+    {"t": "<b>Oferta</b>\nrebajas de enero", "x": 500, "y": 640, "w": 520, "r": 3, "c": "a", "h": 260, "fs": 68},
+    {"t": "<b>Evento</b>\ntaller el sábado a las 11", "x": 90, "y": 930, "w": 580, "r": -2, "c": "w", "h": 260, "fs": 68}
+   ]
+  },
+  {
+   "title": "Una al mes no. Una a la semana",
+   "notes": [
+    {"t": "semana 1\n<b>tu equipo</b>", "x": 70, "y": 420, "w": 440, "r": -4, "c": "", "fs": 72},
+    {"t": "semana 2\n<b>un trabajo terminado</b>", "x": 570, "y": 400, "w": 440, "r": 3, "c": "a", "fs": 72},
+    {"t": "semana 3\n<b>lo nuevo del mes</b>", "x": 90, "y": 820, "w": 440, "r": 3, "c": "w", "fs": 72},
+    {"t": "semana 4\n<b>una duda resuelta</b>", "x": 570, "y": 800, "w": 440, "r": -3, "c": "r", "fs": 72}
+   ]
+  },
+  {
+   "title": "Corto, con foto y con botón",
+   "notes": [
+    {"t": "<s>Somos un equipo de profesionales con amplia experiencia</s>", "x": 90, "y": 330, "w": 820, "r": -2, "c": "r", "h": 360, "fs": 88},
+    {"t": "<b>Nuevo: abrimos martes por la tarde. Reserva aquí.</b>", "x": 180, "y": 790, "w": 800, "r": 2, "c": "", "h": 340, "fs": 96}
+   ]
+  },
+  {
+   "title": "Y en el mostrador, la placa",
+   "notes": [
+    {"t": "acercan el móvil\n→ se abre tu ficha\n→ dejan su reseña", "x": 130, "y": 450, "w": 820, "r": -2, "c": "a", "h": 460, "fs": 92},
+    {"t": "a todos, no solo a los contentos", "x": 330, "y": 980, "w": 650, "r": 3, "c": "w", "h": 190, "fs": 60}
+   ]
+  },
+  {
+   "cta": {
+    "title": "¿Publico yo por ti en Google?",
+    "text": "Google Business desde 100 €/mes: publicaciones, fotos y respuesta a reseñas. Exento de IGIC y sin permanencia.",
+    "btn": "Escríbeme por DM"
+   }
+  }
+ ]
+}
