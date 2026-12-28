@@ -1,0 +1,51 @@
+{
+ "service": "web",
+ "caption": "«Para qué quiero web, si ya tengo Instagram.» Lo oigo cada semana. Y lo entiendo: Instagram es gratis y ahí tienes tus fotos. 📱\n\nEl problema es quien no te sigue todavía. Busca en Google «ramos a domicilio en Santa Cruz», ve las webs que salen y elige entre ellas. Y si llega a tu perfil, tiene que bajar entre cientos de fotos para encontrar precios, zona o cómo encargar.\n\nAdemás, tu cuenta de Instagram no es tuya del todo: las normas las pone otro. Tu web, tu dominio y tu código sí están a tu nombre.\n\nNo hay que elegir: Instagram enamora y la web cierra el pedido. Una landing está lista en 7–10 días.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo qué necesitaría la tuya.\n\n#Tenerife #PaginasWeb #DiseñoWeb #Instagram #NegociosLocales #ReseñaloAgency",
+ "format": "resena",
+ "slides": [
+  {
+   "title": "Solo tenía Instagram. Y no la encontré",
+   "review": {
+    "name": "Andrea",
+    "n": 3,
+    "text": "Busqué ramos a domicilio en Santa Cruz y salieron otras tres floristerías. A esta la conocí de casualidad."
+   },
+   "text": "Quien aún no te sigue, te busca en Google."
+  },
+  {
+   "title": "Tus precios, enterrados entre fotos",
+   "review": {
+    "name": "Una clienta",
+    "n": 2,
+    "text": "Quería ver precios y si llegaban a mi zona. Bajé y bajé por su Instagram y acabé encargando en otra."
+   },
+   "text": "Una web pone a mano precios, zona, horario y cómo encargar."
+  },
+  {
+   "title": "Tu cuenta no es tuya. Tu web, sí",
+   "review": {
+    "name": "Carlos",
+    "n": 4,
+    "text": "Las flores, preciosas. Pero una semana no podía entrar en su Instagram para encargar."
+   },
+   "reply": "Gracias, Carlos. Ya tenemos web, con el WhatsApp a un toque.",
+   "text": "Dominio, hosting y código, a tu nombre."
+  },
+  {
+   "title": "Instagram enamora. La web cierra",
+   "review": {
+    "name": "Un cliente",
+    "n": 5,
+    "text": "Vi el ramo en un reel, entré en su web, elegí el tamaño y lo encargué para el día siguiente."
+   },
+   "text": "No hay que elegir: cada uno hace su parte."
+  },
+  {
+   "cta": {
+    "title": "¿Solo tienes Instagram?",
+    "text": "Landing desde 500 €, exento de IGIC. Lista en 7–10 días y a tu nombre.",
+    "btn": "Escríbeme por DM"
+   }
+  }
+ ]
+}
