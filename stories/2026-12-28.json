@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-28",
+ "format": "chat",
+ "sticker": "Encuesta: «WhatsApp» / «Llamada» / «DM de Instagram» / «Formulario web»",
+ "slides": [
+  {
+   "title": "Quería cita. No pudo llamarte.",
+   "name": "Iván",
+   "status": "en línea",
+   "msgs": [
+    {"t": "Me duele la espalda. ¿Pido cita en este fisio?", "h": "22:10"},
+    {"t": "Le doy al teléfono de su web y no hace nada", "h": "22:11"},
+    {"t": "Pues mira el de la otra calle: tiene botón de WhatsApp", "h": "22:12", "me": 1},
+    {"day": "Hoy 19:30 · Que te escriban a un toque"}
+   ]
+  },
+  {
+   "hueco": {
+    "title": "¿Por dónde te escriben más tus clientes?",
+    "text": "Vota y te digo qué botón pondría yo arriba del todo en tu web.",
+    "bg": "#2E6BFF"
+   }
+  }
+ ]
+}
