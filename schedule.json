@@ -1,5 +1,5 @@
 {
- "next_post_number": 33,
+ "next_post_number": 34,
  "scheduled": [
   {
    "post": "001",
@@ -269,6 +269,15 @@
    "date": "2027-01-04",
    "time": "19:30",
    "buffer_id": "6b30e031cd21efd2627e27b5"
+  },
+  {
+   "post": "033",
+   "service": "web",
+   "topic": "Solo tengo Instagram, ¿para qué quiero web? (que te encuentren en Google, precios a mano, una web a tu nombre e Instagram + web juntos)",
+   "format": "resena",
+   "date": "2027-01-05",
+   "time": "19:30",
+   "buffer_id": "6b3231d3c62895d0de61b0eb"
   }
  ]
 }
