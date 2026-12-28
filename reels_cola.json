@@ -51,9 +51,9 @@
       "service": "web",
       "topic": "El coche: «no pasa nada» y el mantenimiento web",
       "video": "video/g007/reel.mp4",
-      "estado": "pendiente",
-      "fecha": null,
-      "buffer_id": null
+      "estado": "programado",
+      "fecha": "2026-12-28",
+      "buffer_id": "6b3231405e47106afe5d92b0"
     },
     {
       "id": "013",
