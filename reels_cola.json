@@ -60,9 +60,9 @@
       "service": "nfc",
       "topic": "El gorila que baila: cuando entra una reseña nueva",
       "video": "video/g013/reel.mp4",
-      "estado": "pendiente",
-      "fecha": null,
-      "buffer_id": null
+      "estado": "programado",
+      "fecha": "2026-12-29",
+      "buffer_id": "6b3382c57cf40506c891caf3"
     },
     {
       "id": "010",
