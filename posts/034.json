@@ -1,0 +1,12 @@
+{
+ "service": "redes",
+ "caption": "Entras en el Instagram de una tienda de bicis. Lo último es de agosto. ¿Habrán cerrado? 🚲\n\nEs fácil que pase: en temporada publicas cada día, luego llega el lío y desapareces. El problema no es publicar poco: es dejar de publicar de golpe.\n\nNo hace falta subir algo cada día. Elige dos días fijos a la semana, prepara el contenido de una sentada y déjalo programado. Y entre medias, stories de lo que pasa hoy en tu negocio.\n\nSi prefieres no pensar en ello, me encargo yo: gestión de redes desde 80 €/mes, exento de IGIC y sin permanencia.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil.\n\n#Tenerife #RedesSociales #Instagram #NegociosLocales #ReseñaloAgency",
+ "format": "cartel",
+ "slides": [
+  {"sign": {"t": "última\npublicación:\nagosto", "size": 84}, "title": "Tu Instagram, parado desde agosto", "text": "Quien te descubre hoy duda si sigues abierto."},
+  {"sign": {"t": "martes\ny viernes", "bg": "#FFC83D", "color": "#0A1230", "size": 104}, "title": "Dos días fijos, y cúmplelos", "text": "Mejor dos que se cumplen que siete que se abandonan."},
+  {"sign": {"t": "una tarde,\nun mes", "bg": "#2E6BFF", "size": 100}, "title": "Prepara el mes de una sentada", "text": "Graba y escribe varias publicaciones y déjalas programadas."},
+  {"sign": {"t": "hoy: bici\nnueva en\nla tienda", "bg": "#fff", "color": "#0A1230", "size": 84}, "title": "Entre medias, stories del día", "text": "Lo que entra, lo que sale, lo que estás arreglando."},
+  {"sign": {"t": "seguimos\naquí", "bg": "#0E7C4A", "size": 112}, "cta": {"title": "¿Lo llevo yo por ti?", "text": "Redes desde 80 €/mes, exento de IGIC y sin permanencia.", "btn": "Escríbeme por DM"}}
+ ]
+}
