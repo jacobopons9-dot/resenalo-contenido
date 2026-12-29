@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-29",
+ "format": "visor",
+ "sticker": "Encuesta: «Sí, en mi web» / «Solo por plataformas» / «Me escriben y contesto» / «Aún no tengo web»",
+ "slides": [
+  {
+   "scene": "cama",
+   "title": "Tu huésped hace zoom en cada foto",
+   "text": "Antes de escribirte mira tus fotos, tus reseñas y si puede reservar.\nHoy 19:30 · Tu huésped te investiga"
+  },
+  {
+   "hueco": {
+    "title": "¿Pueden reservar en tu web?",
+    "text": "Vota y te digo qué le falta para que reserven directo contigo.",
+    "bg": "#0A1230"
+   }
+  }
+ ]
+}
