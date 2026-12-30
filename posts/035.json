@@ -1,0 +1,85 @@
+{
+ "service": "web",
+ "caption": "Dos presupuestos para reformar la cocina. Casi el mismo precio. Elena eligió al que le puso cara. 🧱\n\nCuando alguien va a meterte en su casa, en su boca o en su coche, no compara solo precios: busca a quién tiene delante. Y una web que solo dice «somos un equipo de profesionales» no le cuenta nada.\n\nTu nombre, una foto tuya trabajando, dos líneas sobre ti y dónde estás. Con eso, el cliente te escribe sintiendo que ya te conoce un poco.\n\nWebs desde 500 €, exento de IGIC, con presupuesto cerrado y primera propuesta en 48 h.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y vemos cómo contar quién eres.\n\n#Tenerife #DiseñoWeb #PaginasWeb #NegociosLocales #ReseñaloAgency",
+ "format": "chat",
+ "slides": [
+  {
+   "name": "Elena",
+   "title": "Mismo precio. ¿A quién llamas?",
+   "msgs": [
+    {
+     "t": "Tengo dos presupuestos para la cocina",
+     "h": "18:40"
+    },
+    {
+     "t": "Casi el mismo precio 🤔",
+     "h": "18:40"
+    },
+    {
+     "me": 1,
+     "t": "¿Y cuál te da más confianza?",
+     "h": "18:42"
+    }
+   ]
+  },
+  {
+   "name": "Elena",
+   "title": "Una web sin nadie detrás",
+   "msgs": [
+    {
+     "t": "La web del primero: «somos un equipo de profesionales»",
+     "h": "18:43"
+    },
+    {
+     "t": "Ni un nombre, ni una cara. No sé ni dónde están",
+     "h": "18:43"
+    }
+   ],
+   "status": "escribiendo…"
+  },
+  {
+   "name": "Elena",
+   "title": "La otra tiene nombre y cara",
+   "msgs": [
+    {
+     "t": "En la del segundo sale Ramón en una obra",
+     "h": "18:45"
+    },
+    {
+     "t": "Cuenta quién es, que trabaja en La Laguna y enseña cocinas terminadas",
+     "h": "18:45"
+    },
+    {
+     "me": 1,
+     "t": "Ese ya te ha contado más que el otro",
+     "h": "18:46"
+    }
+   ]
+  },
+  {
+   "name": "Elena",
+   "title": "Y le escribe a quien conoce",
+   "msgs": [
+    {
+     "day": "Esa misma tarde"
+    },
+    {
+     "t": "Hola, Ramón. He visto tu web y tus cocinas. ¿Puedes venir a ver la mía?",
+     "h": "19:15"
+    },
+    {
+     "me": 1,
+     "t": "¡Hola, Elena! El jueves a las 17:00 me paso",
+     "h": "19:20"
+    }
+   ]
+  },
+  {
+   "cta": {
+    "title": "¿Tu web dice quién eres?",
+    "text": "Te ayudo a contarlo en pocas líneas y con fotos tuyas. Webs desde 500 €, exento de IGIC. Propuesta en 48 h.",
+    "btn": "Escríbeme por DM"
+   }
+  }
+ ]
+}
