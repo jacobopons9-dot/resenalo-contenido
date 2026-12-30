@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-30",
+ "format": "notas",
+ "sticker": "Encuesta: «Las fotos» / «Los textos» / «El logo» / «Lo tengo todo»",
+ "slides": [
+  {
+   "title": "Carpeta vacía, web parada",
+   "notes": [
+    {
+     "t": "carpeta «fotos web»\n<b>0 archivos</b>",
+     "x": 90,
+     "y": 330,
+     "w": 860,
+     "r": -3,
+     "c": "",
+     "h": 320,
+     "fs": 92
+    },
+    {
+     "t": "«los textos los escribo este finde»",
+     "x": 140,
+     "y": 740,
+     "w": 640,
+     "r": 3,
+     "c": "r",
+     "h": 230,
+     "fs": 60
+    },
+    {
+     "t": "Hoy 19:30 · Qué preparar",
+     "x": 500,
+     "y": 1010,
+     "w": 500,
+     "r": -2,
+     "c": "a",
+     "h": 200,
+     "fs": 46
+    }
+   ]
+  },
+  {
+   "hueco": {
+    "title": "¿Qué te falta para tener tu web?",
+    "text": "Vota y te digo por dónde empezaría yo, sin agobios.",
+    "bg": "#2E6BFF"
+   }
+  }
+ ]
+}
