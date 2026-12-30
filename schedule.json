@@ -1,292 +1,301 @@
 {
- "next_post_number": 35,
- "scheduled": [
-  {
-   "post": "001",
-   "service": "web",
-   "topic": "5 señales de que tu web te cuesta clientes",
-   "date": "2026-12-04",
-   "time": "19:30",
-   "buffer_id": "6b11dc60002cc6624da4b31f"
-  },
-  {
-   "post": "003",
-   "service": "nfc",
-   "topic": "Tu competencia solo tiene más reseñas (placa NFC)",
-   "date": "2026-12-05",
-   "time": "19:30",
-   "buffer_id": "6b11dc9530f847d3b8aefee8"
-  },
-  {
-   "post": "002",
-   "service": "web",
-   "topic": "Precios de las webs",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "buffer_id": "6b11dc9530f847d3b8aeff76"
-  },
-  {
-   "post": "005",
-   "service": "redes",
-   "topic": "Publicar no es lo mismo que vender: 4 errores en redes",
-   "date": "2026-12-07",
-   "time": "19:30",
-   "buffer_id": "6b11dc96e68d7d88b9f352c1"
-  },
-  {
-   "post": "004",
-   "service": "web",
-   "topic": "Tu web es tuya: código, dominio y sin permanencia",
-   "date": "2026-12-08",
-   "time": "19:30",
-   "buffer_id": "6b11dc96b1cc518ea1813ff8"
-  },
-  {
-   "post": "007",
-   "service": "mix",
-   "topic": "Método en 3 pasos",
-   "date": "2026-12-09",
-   "time": "19:30",
-   "buffer_id": "6b11dc9730f847d3b8af0028"
-  },
-  {
-   "post": "009",
-   "service": "web",
-   "topic": "Lo que necesita la web de un restaurante",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "buffer_id": "6b11dc98e68d7d88b9f3533c"
-  },
-  {
-   "post": "008",
-   "service": "redes",
-   "topic": "Planes de gestión de redes",
-   "date": "2026-12-11",
-   "time": "19:30",
-   "buffer_id": "6b11dc9830f847d3b8af0084"
-  },
-  {
-   "post": "006",
-   "service": "web",
-   "topic": "Proceso y plazos: de la llamada a la web online",
-   "date": "2026-12-12",
-   "time": "19:30",
-   "buffer_id": "6b11dc99002cc6624da4d305"
-  },
-  {
-   "post": "010",
-   "service": "nfc",
-   "topic": "Tu ficha de Google es tu escaparate (Google Business + NFC)",
-   "date": "2026-12-13",
-   "time": "19:30",
-   "buffer_id": "6b11dc99e68d7d88b9f353a8"
-  },
-  {
-   "post": "011",
-   "service": "web",
-   "topic": "¿Landing o web completa? Cómo elegir",
-   "date": "2026-12-14",
-   "time": "19:30",
-   "buffer_id": "6b13df2479316601d74bba70"
-  },
-  {
-   "post": "012",
-   "service": "nfc",
-   "topic": "Dónde poner tu placa NFC para que funcione",
-   "date": "2026-12-15",
-   "time": "19:30",
-   "buffer_id": "6b1530a26f7991d6c531f92c"
-  },
-  {
-   "post": "013",
-   "service": "web",
-   "topic": "Mantenimiento web: tu web no se acaba el día que sale online",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "buffer_id": "6b16821526ab8c0d8d007e42"
-  },
-  {
-   "post": "014",
-   "service": "redes",
-   "topic": "Tu perfil de Instagram decide antes que tus publicaciones (4 cosas que revisar)",
-   "date": "2026-12-17",
-   "time": "19:30",
-   "buffer_id": "6b17d371f2d1e54d1c7a0515"
-  },
-  {
-   "post": "015",
-   "service": "web",
-   "topic": "SEO local: que te encuentren en tu zona (4 cosas que revisar)",
-   "date": "2026-12-18",
-   "time": "19:30",
-   "buffer_id": "6b1925455f26c0863ee341db"
-  },
-  {
-   "post": "016",
-   "service": "mix",
-   "topic": "Estética y peluquerías: 3 piezas para llenar la agenda (web con citas, Google + NFC, Instagram)",
-   "date": "2026-12-19",
-   "time": "19:30",
-   "buffer_id": "6b1a76831c984e8abe19e210"
-  },
-  {
-   "post": "017",
-   "service": "web",
-   "topic": "Antes de abrir tu tienda online: 4 cosas que el cliente necesita ver para comprar",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "buffer_id": "6b1bc818c1057e0cdfef12cd"
-  },
-  {
-   "post": "018",
-   "service": "redes",
-   "topic": "¿No sabes qué publicar? 5 ideas de contenido que tu negocio ya tiene delante",
-   "date": "2026-12-21",
-   "time": "19:30",
-   "buffer_id": "6b1d1982eb81417f37ff386e"
-  },
-  {
-   "post": "019",
-   "service": "web",
-   "topic": "Lo que tu web tiene que decir sin hacer scroll (la primera pantalla en el móvil)",
-   "date": "2026-12-22",
-   "time": "19:30",
-   "buffer_id": "6b1e6b2857640054286bdfe0"
-  },
-  {
-   "post": "020",
-   "service": "nfc",
-   "topic": "Contesta tus reseñas de Google, también las malas (cómo responder a malas y buenas)",
-   "date": "2026-12-23",
-   "time": "19:30",
-   "buffer_id": "6b1fbcb5393dc6031be3b743",
-   "format": "resena"
-  },
-  {
-   "post": "021",
-   "service": "web",
-   "topic": "Las fotos de tu web venden o espantan (fotos propias frente a fotos de banco)",
-   "date": "2026-12-24",
-   "time": "19:30",
-   "buffer_id": "6b210e30e8a49a7f8b8954c1",
-   "format": "visor"
-  },
-  {
-   "post": "022",
-   "service": "nfc",
-   "topic": "Cómo pedir la reseña sin pasar vergüenza (el momento, la frase y lo que no hacer)",
-   "date": "2026-12-25",
-   "time": "19:30",
-   "buffer_id": "6b225f8978083b44cb27b9a8",
-   "format": "comanda"
-  },
-  {
-   "post": "023",
-   "service": "web",
-   "topic": "Preguntas frecuentes en tu web: lo que te repiten cada día, respondido antes de que te escriban",
-   "date": "2026-12-26",
-   "time": "19:30",
-   "buffer_id": "6b23b10c048c522fefc27bb6",
-   "format": "notas"
-  },
-  {
-   "post": "024",
-   "service": "redes",
-   "topic": "Contesta los DMs y comentarios: cada mensaje sin responder es un cliente que se enfría (qué funciona, qué espanta y el siguiente paso)",
-   "date": "2026-12-27",
-   "time": "19:30",
-   "buffer_id": "6b250288528dc8e768435ad4",
-   "format": "chat"
-  },
-  {
-   "post": "025",
-   "service": "web",
-   "topic": "Tu web gusta, pero nadie te escribe: que contactarte esté a un toque (WhatsApp, teléfono que se pulsa, formulario corto)",
-   "date": "2026-12-28",
-   "time": "19:30",
-   "buffer_id": "6b265410b69b913abbb8c497",
-   "format": "cartel"
-  },
-  {
-   "post": "026",
-   "service": "mix",
-   "topic": "Hoteles y apartamentos: tu huésped te investiga antes de reservar (Google, web con reservas, Instagram y reseña en el check-out con NFC)",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "buffer_id": "6b27a58c544619e160faab2a",
-   "format": "chat"
-  },
-  {
-   "post": "027",
-   "service": "web",
-   "topic": "Antes de pedir tu web, prepara esto (logo, fotos reales, qué ofreces, contacto y objetivo)",
-   "date": "2026-12-30",
-   "time": "19:30",
-   "buffer_id": "6b28f7183e8f671930b0c238",
-   "format": "comanda"
-  },
-  {
-   "post": "028",
-   "service": "redes",
-   "topic": "Graba tu negocio con el móvil: 4 trucos para vídeos que se ven bien sin equipo (vertical, luz, sonido y el primer segundo)",
-   "date": "2026-12-31",
-   "time": "19:30",
-   "buffer_id": "6b2a48bb7b2848b682e26185",
-   "format": "visor"
-  },
-  {
-   "post": "029",
-   "service": "web",
-   "topic": "Tu web tarda en cargar en el móvil: el cliente no espera (fotos pesadas y prueba sin wifi)",
-   "date": "2027-01-01",
-   "time": "19:30",
-   "buffer_id": "6b2cebb0f3f624c49fd20033",
-   "format": "cartel"
-  },
-  {
-   "post": "030",
-   "service": "nfc",
-   "topic": "Google decía abierto y estaba cerrado: tu ficha de Google al día (horarios especiales en festivos, teléfono y fotos actuales)",
-   "date": "2027-01-02",
-   "time": "19:30",
-   "buffer_id": "6b2e3d322b0a871074c2361f",
-   "format": "resena"
-  },
-  {
-   "post": "031",
-   "service": "web",
-   "topic": "Tu web no dice cuánto cuesta: precios orientativos o «desde» para que el cliente no se vaya a otro",
-   "format": "chat",
-   "date": "2027-01-03",
-   "time": "19:30",
-   "buffer_id": "6b2f8ea820526577bbb9d055"
-  },
-  {
-   "post": "032",
-   "service": "nfc",
-   "topic": "Tu ficha de Google también publica: novedades, ofertas y eventos cada semana (publicaciones de Google Business + placa NFC en el mostrador)",
-   "format": "notas",
-   "date": "2027-01-04",
-   "time": "19:30",
-   "buffer_id": "6b30e031cd21efd2627e27b5"
-  },
-  {
-   "post": "033",
-   "service": "web",
-   "topic": "Solo tengo Instagram, ¿para qué quiero web? (que te encuentren en Google, precios a mano, una web a tu nombre e Instagram + web juntos)",
-   "format": "resena",
-   "date": "2027-01-05",
-   "time": "19:30",
-   "buffer_id": "6b3231d3c62895d0de61b0eb"
-  },
-  {
-   "post": "034",
-   "service": "redes",
-   "topic": "Tu Instagram, parado desde agosto: constancia antes que perfección (dos días fijos, el mes preparado de una sentada y stories del día)",
-   "format": "cartel",
-   "date": "2027-01-06",
-   "time": "19:30",
-   "buffer_id": "6b33834bf01cea63a0ef23e8"
-  }
- ]
+  "next_post_number": 36,
+  "scheduled": [
+    {
+      "post": "001",
+      "service": "web",
+      "topic": "5 señales de que tu web te cuesta clientes",
+      "date": "2026-12-04",
+      "time": "19:30",
+      "buffer_id": "6b11dc60002cc6624da4b31f"
+    },
+    {
+      "post": "003",
+      "service": "nfc",
+      "topic": "Tu competencia solo tiene más reseñas (placa NFC)",
+      "date": "2026-12-05",
+      "time": "19:30",
+      "buffer_id": "6b11dc9530f847d3b8aefee8"
+    },
+    {
+      "post": "002",
+      "service": "web",
+      "topic": "Precios de las webs",
+      "date": "2026-12-06",
+      "time": "19:30",
+      "buffer_id": "6b11dc9530f847d3b8aeff76"
+    },
+    {
+      "post": "005",
+      "service": "redes",
+      "topic": "Publicar no es lo mismo que vender: 4 errores en redes",
+      "date": "2026-12-07",
+      "time": "19:30",
+      "buffer_id": "6b11dc96e68d7d88b9f352c1"
+    },
+    {
+      "post": "004",
+      "service": "web",
+      "topic": "Tu web es tuya: código, dominio y sin permanencia",
+      "date": "2026-12-08",
+      "time": "19:30",
+      "buffer_id": "6b11dc96b1cc518ea1813ff8"
+    },
+    {
+      "post": "007",
+      "service": "mix",
+      "topic": "Método en 3 pasos",
+      "date": "2026-12-09",
+      "time": "19:30",
+      "buffer_id": "6b11dc9730f847d3b8af0028"
+    },
+    {
+      "post": "009",
+      "service": "web",
+      "topic": "Lo que necesita la web de un restaurante",
+      "date": "2026-12-10",
+      "time": "19:30",
+      "buffer_id": "6b11dc98e68d7d88b9f3533c"
+    },
+    {
+      "post": "008",
+      "service": "redes",
+      "topic": "Planes de gestión de redes",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "buffer_id": "6b11dc9830f847d3b8af0084"
+    },
+    {
+      "post": "006",
+      "service": "web",
+      "topic": "Proceso y plazos: de la llamada a la web online",
+      "date": "2026-12-12",
+      "time": "19:30",
+      "buffer_id": "6b11dc99002cc6624da4d305"
+    },
+    {
+      "post": "010",
+      "service": "nfc",
+      "topic": "Tu ficha de Google es tu escaparate (Google Business + NFC)",
+      "date": "2026-12-13",
+      "time": "19:30",
+      "buffer_id": "6b11dc99e68d7d88b9f353a8"
+    },
+    {
+      "post": "011",
+      "service": "web",
+      "topic": "¿Landing o web completa? Cómo elegir",
+      "date": "2026-12-14",
+      "time": "19:30",
+      "buffer_id": "6b13df2479316601d74bba70"
+    },
+    {
+      "post": "012",
+      "service": "nfc",
+      "topic": "Dónde poner tu placa NFC para que funcione",
+      "date": "2026-12-15",
+      "time": "19:30",
+      "buffer_id": "6b1530a26f7991d6c531f92c"
+    },
+    {
+      "post": "013",
+      "service": "web",
+      "topic": "Mantenimiento web: tu web no se acaba el día que sale online",
+      "date": "2026-12-16",
+      "time": "19:30",
+      "buffer_id": "6b16821526ab8c0d8d007e42"
+    },
+    {
+      "post": "014",
+      "service": "redes",
+      "topic": "Tu perfil de Instagram decide antes que tus publicaciones (4 cosas que revisar)",
+      "date": "2026-12-17",
+      "time": "19:30",
+      "buffer_id": "6b17d371f2d1e54d1c7a0515"
+    },
+    {
+      "post": "015",
+      "service": "web",
+      "topic": "SEO local: que te encuentren en tu zona (4 cosas que revisar)",
+      "date": "2026-12-18",
+      "time": "19:30",
+      "buffer_id": "6b1925455f26c0863ee341db"
+    },
+    {
+      "post": "016",
+      "service": "mix",
+      "topic": "Estética y peluquerías: 3 piezas para llenar la agenda (web con citas, Google + NFC, Instagram)",
+      "date": "2026-12-19",
+      "time": "19:30",
+      "buffer_id": "6b1a76831c984e8abe19e210"
+    },
+    {
+      "post": "017",
+      "service": "web",
+      "topic": "Antes de abrir tu tienda online: 4 cosas que el cliente necesita ver para comprar",
+      "date": "2026-12-20",
+      "time": "19:30",
+      "buffer_id": "6b1bc818c1057e0cdfef12cd"
+    },
+    {
+      "post": "018",
+      "service": "redes",
+      "topic": "¿No sabes qué publicar? 5 ideas de contenido que tu negocio ya tiene delante",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "buffer_id": "6b1d1982eb81417f37ff386e"
+    },
+    {
+      "post": "019",
+      "service": "web",
+      "topic": "Lo que tu web tiene que decir sin hacer scroll (la primera pantalla en el móvil)",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "buffer_id": "6b1e6b2857640054286bdfe0"
+    },
+    {
+      "post": "020",
+      "service": "nfc",
+      "topic": "Contesta tus reseñas de Google, también las malas (cómo responder a malas y buenas)",
+      "date": "2026-12-23",
+      "time": "19:30",
+      "buffer_id": "6b1fbcb5393dc6031be3b743",
+      "format": "resena"
+    },
+    {
+      "post": "021",
+      "service": "web",
+      "topic": "Las fotos de tu web venden o espantan (fotos propias frente a fotos de banco)",
+      "date": "2026-12-24",
+      "time": "19:30",
+      "buffer_id": "6b210e30e8a49a7f8b8954c1",
+      "format": "visor"
+    },
+    {
+      "post": "022",
+      "service": "nfc",
+      "topic": "Cómo pedir la reseña sin pasar vergüenza (el momento, la frase y lo que no hacer)",
+      "date": "2026-12-25",
+      "time": "19:30",
+      "buffer_id": "6b225f8978083b44cb27b9a8",
+      "format": "comanda"
+    },
+    {
+      "post": "023",
+      "service": "web",
+      "topic": "Preguntas frecuentes en tu web: lo que te repiten cada día, respondido antes de que te escriban",
+      "date": "2026-12-26",
+      "time": "19:30",
+      "buffer_id": "6b23b10c048c522fefc27bb6",
+      "format": "notas"
+    },
+    {
+      "post": "024",
+      "service": "redes",
+      "topic": "Contesta los DMs y comentarios: cada mensaje sin responder es un cliente que se enfría (qué funciona, qué espanta y el siguiente paso)",
+      "date": "2026-12-27",
+      "time": "19:30",
+      "buffer_id": "6b250288528dc8e768435ad4",
+      "format": "chat"
+    },
+    {
+      "post": "025",
+      "service": "web",
+      "topic": "Tu web gusta, pero nadie te escribe: que contactarte esté a un toque (WhatsApp, teléfono que se pulsa, formulario corto)",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "buffer_id": "6b265410b69b913abbb8c497",
+      "format": "cartel"
+    },
+    {
+      "post": "026",
+      "service": "mix",
+      "topic": "Hoteles y apartamentos: tu huésped te investiga antes de reservar (Google, web con reservas, Instagram y reseña en el check-out con NFC)",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "buffer_id": "6b27a58c544619e160faab2a",
+      "format": "chat"
+    },
+    {
+      "post": "027",
+      "service": "web",
+      "topic": "Antes de pedir tu web, prepara esto (logo, fotos reales, qué ofreces, contacto y objetivo)",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "buffer_id": "6b28f7183e8f671930b0c238",
+      "format": "comanda"
+    },
+    {
+      "post": "028",
+      "service": "redes",
+      "topic": "Graba tu negocio con el móvil: 4 trucos para vídeos que se ven bien sin equipo (vertical, luz, sonido y el primer segundo)",
+      "date": "2026-12-31",
+      "time": "19:30",
+      "buffer_id": "6b2a48bb7b2848b682e26185",
+      "format": "visor"
+    },
+    {
+      "post": "029",
+      "service": "web",
+      "topic": "Tu web tarda en cargar en el móvil: el cliente no espera (fotos pesadas y prueba sin wifi)",
+      "date": "2027-01-01",
+      "time": "19:30",
+      "buffer_id": "6b2cebb0f3f624c49fd20033",
+      "format": "cartel"
+    },
+    {
+      "post": "030",
+      "service": "nfc",
+      "topic": "Google decía abierto y estaba cerrado: tu ficha de Google al día (horarios especiales en festivos, teléfono y fotos actuales)",
+      "date": "2027-01-02",
+      "time": "19:30",
+      "buffer_id": "6b2e3d322b0a871074c2361f",
+      "format": "resena"
+    },
+    {
+      "post": "031",
+      "service": "web",
+      "topic": "Tu web no dice cuánto cuesta: precios orientativos o «desde» para que el cliente no se vaya a otro",
+      "format": "chat",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "buffer_id": "6b2f8ea820526577bbb9d055"
+    },
+    {
+      "post": "032",
+      "service": "nfc",
+      "topic": "Tu ficha de Google también publica: novedades, ofertas y eventos cada semana (publicaciones de Google Business + placa NFC en el mostrador)",
+      "format": "notas",
+      "date": "2027-01-04",
+      "time": "19:30",
+      "buffer_id": "6b30e031cd21efd2627e27b5"
+    },
+    {
+      "post": "033",
+      "service": "web",
+      "topic": "Solo tengo Instagram, ¿para qué quiero web? (que te encuentren en Google, precios a mano, una web a tu nombre e Instagram + web juntos)",
+      "format": "resena",
+      "date": "2027-01-05",
+      "time": "19:30",
+      "buffer_id": "6b3231d3c62895d0de61b0eb"
+    },
+    {
+      "post": "034",
+      "service": "redes",
+      "topic": "Tu Instagram, parado desde agosto: constancia antes que perfección (dos días fijos, el mes preparado de una sentada y stories del día)",
+      "format": "cartel",
+      "date": "2027-01-06",
+      "time": "19:30",
+      "buffer_id": "6b33834bf01cea63a0ef23e8"
+    },
+    {
+      "post": "035",
+      "service": "web",
+      "topic": "Tu web no dice quién está detrás: nombre, cara y dos líneas sobre ti para que te elijan a ti (reformas, mismo precio)",
+      "format": "chat",
+      "date": "2027-01-07",
+      "time": "19:30",
+      "buffer_id": "6b34d4ceee76f8b08e690429"
+    }
+  ]
 }
