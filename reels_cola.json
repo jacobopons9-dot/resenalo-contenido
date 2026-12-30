@@ -69,9 +69,9 @@
       "service": "web",
       "topic": "La garrafa que no para: el cliente que pasa de largo",
       "video": "video/g010/reel.mp4",
-      "estado": "pendiente",
-      "fecha": null,
-      "buffer_id": null
+      "estado": "programado",
+      "fecha": "2026-12-30",
+      "buffer_id": "6b34d440f825697b22b2dcc5"
     },
     {
       "id": "012",
