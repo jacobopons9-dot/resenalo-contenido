@@ -78,9 +78,9 @@
       "service": "web",
       "topic": "El pato de sombra: webs que parecen profesionales",
       "video": "video/g012/reel.mp4",
-      "estado": "pendiente",
-      "fecha": null,
-      "buffer_id": null
+      "estado": "programado",
+      "fecha": "2026-12-31",
+      "buffer_id": "6b3625d0897ea29066fd914f"
     },
     {
       "id": "014",
