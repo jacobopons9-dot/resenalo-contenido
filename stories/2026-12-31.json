@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-31",
+ "format": "cartel",
+ "sticker": "Encuesta: «Cada semana» / «A veces» / «Me da corte» / «Nunca»",
+ "slides": [
+  {
+   "sign": {"t": "aquí se graba\nen vertical", "bg": "#E5402F", "color": "#FFFFFF", "size": 80},
+   "title": "Tu móvil ya es la cámara",
+   "text": "Para enseñar tu horno, tu taller o tu salón no hace falta equipo. Hacen falta cuatro trucos.\nHoy 19:30 · Graba con el móvil"
+  },
+  {
+   "hueco": {
+    "title": "¿Grabas vídeos de tu negocio?",
+    "text": "Vota y te cuento por dónde empezaría yo tu primer reel.",
+    "bg": "#0E7C4A"
+   }
+  }
+ ]
+}
