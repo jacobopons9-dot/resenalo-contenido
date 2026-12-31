@@ -1,0 +1,52 @@
+{
+ "service": "mix",
+ "caption": "Alguien nuevo en el barrio busca «desayunos cerca» en el móvil. No conoce tu bar. Elige en dos minutos. ☕\n\nEn una cafetería o un bar, el cliente nuevo decide antes de entrar: mira tu ficha de Google, echa un ojo a tu Instagram y, si quiere encargar algo, busca cómo escribirte.\n\nSon cuatro piezas sencillas: la ficha de Google con el horario al día y fotos de tu barra, una story con lo que sale hoy, el WhatsApp para encargos y grupos, y una placa NFC en la barra para pedir la reseña a todos al cobrar.\n\nGoogle Business desde 50 €/mes, redes desde 80 €/mes y placas NFC personalizadas con tu marca. Exento de IGIC y sin permanencia.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y vemos qué le falta a tu bar.\n\n#Tenerife #Cafeterías #Hostelería #NegociosLocales #ReseñaloAgency",
+ "format": "comanda",
+ "slides": [
+  {
+   "tag": "BARRA 2",
+   "hand": "Buscó desayuno cerca. ¿Salió tu bar?"
+  },
+  {
+   "tag": "1 · GOOGLE",
+   "hand": "Tu ficha es la puerta",
+   "note": "Horario al día y fotos de tu barra de verdad. Es lo primero que mira."
+  },
+  {
+   "tag": "2 · INSTAGRAM",
+   "hand": "Lo de hoy, en una story",
+   "note": "El bizcocho recién salido o el menú del día. Diez segundos con el móvil."
+  },
+  {
+   "tag": "3 · WHATSAPP",
+   "hand": "Encargos y grupos, por mensaje",
+   "note": "«¿Me guardas una tarta para el sábado?» Si puede escribirte, no tiene que pasarse."
+  },
+  {
+   "tag": "4 · LA BARRA",
+   "hand": "Al cobrar, la placa NFC",
+   "note": "Acercan el móvil, se abre tu ficha y dejan su reseña. A todos, no solo a los de siempre."
+  },
+  {
+   "cta": {
+    "tag": "BARRA 2",
+    "rows": [
+     [
+      "Google",
+      "desde 50 €/mes"
+     ],
+     [
+      "Redes",
+      "desde 80 €/mes"
+     ],
+     [
+      "Placa NFC",
+      "con tu marca"
+     ]
+    ],
+    "title": "¿Te pongo las cuatro?",
+    "btn": "Escríbeme por DM"
+   }
+  }
+ ]
+}
