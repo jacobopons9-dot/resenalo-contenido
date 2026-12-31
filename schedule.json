@@ -1,5 +1,5 @@
 {
-  "next_post_number": 36,
+  "next_post_number": 37,
   "scheduled": [
     {
       "post": "001",
@@ -296,6 +296,15 @@
       "date": "2027-01-07",
       "time": "19:30",
       "buffer_id": "6b34d4ceee76f8b08e690429"
+    },
+    {
+      "post": "036",
+      "service": "mix",
+      "topic": "Cafeterías y bares: el cliente nuevo te elige antes de entrar (ficha de Google, story de lo del día, WhatsApp para encargos y placa NFC en la barra)",
+      "format": "comanda",
+      "date": "2027-01-08",
+      "time": "19:30",
+      "buffer_id": "6b36268cbb0f54f22dca4f38"
     }
   ]
 }
