@@ -87,9 +87,9 @@
       "service": "web",
       "topic": "El mono que entra por la ventana: visitas que no se quedan",
       "video": "video/g014/reel.mp4",
-      "estado": "pendiente",
-      "fecha": null,
-      "buffer_id": null
+      "estado": "programado",
+      "fecha": "2027-01-01",
+      "buffer_id": "6b3777441ce30ac4b7f24be8"
     },
     {
       "id": "011",
