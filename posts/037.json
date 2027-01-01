@@ -1,0 +1,175 @@
+{
+ "service": "web",
+ "caption": "La web de Pilar, fisioterapeuta, cumple ocho años. Las tarifas son de 2017 y en la foto del equipo salen dos personas que ya no trabajan con ella. 🩺\n\nMucha gente cree que arreglar una web vieja es tirarla y empezar de cero. No hace falta. Tu dominio se queda, y también lo que ya te funciona: las fotos buenas y los textos que te han traído clientes.\n\nLo que se cambia es lo que espanta: precios viejos, letra diminuta en el móvil y un teléfono fijo que nadie coge. Y después, que alguien la mantenga al día para que no vuelva a envejecer.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil y te digo qué conservaría yo de tu web.\n\n#Tenerife #DiseñoWeb #RediseñoWeb #PaginasWeb #NegociosLocales #ReseñaloAgency",
+ "format": "notas",
+ "slides": [
+  {
+   "title": "Tu web cumple ocho años. ¿Se nota?",
+   "notes": [
+    {
+     "t": "«Tarifas 2017»",
+     "x": 90,
+     "y": 420,
+     "w": 600,
+     "r": -3,
+     "c": "",
+     "h": 260,
+     "fs": 96
+    },
+    {
+     "t": "foto del equipo… con dos que ya no están",
+     "x": 440,
+     "y": 720,
+     "w": 560,
+     "r": 3,
+     "c": "r",
+     "h": 280,
+     "fs": 66
+    },
+    {
+     "t": "en el móvil, letra de hormiga",
+     "x": 110,
+     "y": 1010,
+     "w": 560,
+     "r": -2,
+     "c": "w",
+     "h": 190,
+     "fs": 62
+    }
+   ]
+  },
+  {
+   "title": "No hace falta tirarla entera",
+   "notes": [
+    {
+     "t": "rediseñar\n≠\nempezar de cero",
+     "x": 130,
+     "y": 420,
+     "w": 820,
+     "r": -2,
+     "c": "a",
+     "h": 460,
+     "fs": 104
+    },
+    {
+     "t": "primero se mira qué sirve",
+     "x": 360,
+     "y": 950,
+     "w": 620,
+     "r": 3,
+     "c": "",
+     "h": 200,
+     "fs": 64
+    }
+   ]
+  },
+  {
+   "title": "Tu dirección se queda",
+   "notes": [
+    {
+     "t": "tu dominio,\n<b>el mismo</b>",
+     "x": 100,
+     "y": 430,
+     "w": 620,
+     "r": -3,
+     "c": "",
+     "h": 320,
+     "fs": 96
+    },
+    {
+     "t": "quien te tiene guardado te sigue encontrando",
+     "x": 380,
+     "y": 830,
+     "w": 620,
+     "r": 3,
+     "c": "w",
+     "h": 300,
+     "fs": 66
+    }
+   ]
+  },
+  {
+   "title": "Lo que ya funciona, también",
+   "notes": [
+    {
+     "t": "las fotos buenas",
+     "x": 80,
+     "y": 500,
+     "w": 460,
+     "r": -4,
+     "c": "",
+     "fs": 74
+    },
+    {
+     "t": "los textos que te traen clientes",
+     "x": 570,
+     "y": 480,
+     "w": 440,
+     "r": 3,
+     "c": "a",
+     "fs": 66
+    },
+    {
+     "t": "las dudas que ya respondes",
+     "x": 90,
+     "y": 900,
+     "w": 460,
+     "r": 3,
+     "c": "w",
+     "fs": 70
+    },
+    {
+     "t": "tu logo",
+     "x": 580,
+     "y": 890,
+     "w": 420,
+     "r": -3,
+     "c": "r",
+     "fs": 80
+    }
+   ]
+  },
+  {
+   "title": "Se cambia lo que espanta",
+   "notes": [
+    {
+     "t": "<s>tarifas 2017</s> → precios de hoy",
+     "x": 80,
+     "y": 380,
+     "w": 900,
+     "r": -2,
+     "c": "",
+     "h": 210,
+     "fs": 74
+    },
+    {
+     "t": "<s>letra de hormiga</s> → hecha para el móvil",
+     "x": 110,
+     "y": 650,
+     "w": 880,
+     "r": 2,
+     "c": "a",
+     "h": 210,
+     "fs": 70
+    },
+    {
+     "t": "<s>fijo que nadie coge</s> → WhatsApp a un toque",
+     "x": 80,
+     "y": 920,
+     "w": 900,
+     "r": -2,
+     "c": "w",
+     "h": 210,
+     "fs": 70
+    }
+   ]
+  },
+  {
+   "cta": {
+    "title": "¿Tu web tiene años?",
+    "text": "Presupuesto cerrado y primera propuesta en 48 h. Mantenimiento desde 40 €/mes para que no vuelva a envejecer. Exento de IGIC.",
+    "btn": "Escríbeme por DM"
+   }
+  }
+ ]
+}

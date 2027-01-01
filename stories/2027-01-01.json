@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-01",
+ "format": "chat",
+ "sticker": "Encuesta: «Carga al momento» / «Tarda un poco» / «Se hace eterna» / «Nunca lo he probado»",
+ "slides": [
+  {
+   "name": "Nerea",
+   "status": "en línea",
+   "title": "Con datos, en la guagua y con prisa",
+   "msgs": [
+    {
+     "day": "Hoy 19:30 · Tu web en el móvil"
+    },
+    {
+     "t": "Busco dentista desde la guagua",
+     "h": "8:12"
+    },
+    {
+     "t": "La primera web, en blanco 😩",
+     "h": "8:13"
+    },
+    {
+     "t": "Prueba otra",
+     "h": "8:13",
+     "me": true
+    },
+    {
+     "t": "Esa abrió ya. Cita pedida",
+     "h": "8:16"
+    }
+   ]
+  },
+  {
+   "hueco": {
+    "title": "¿Has abierto tu web sin wifi?",
+    "text": "Vota y, si tarda, te digo qué es lo primero que la frena.",
+    "bg": "#E5402F"
+   }
+  }
+ ]
+}
