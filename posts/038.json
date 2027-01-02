@@ -1,0 +1,99 @@
+{
+ "service": "redes",
+ "caption": "Lucía sale de la peluquería encantada, sube una story con su corte nuevo y os menciona. Si nadie le contesta, mañana esa story ya no existe. 💇‍♀️\n\nCuando un cliente te menciona está haciendo por ti lo que ningún anuncio consigue: contarle a su gente que le gustas. Pero las stories duran 24 horas.\n\nContesta y dale las gracias, compártela en tu historia con un toque, guárdala en un destacado «Clientes» para quien te descubra más tarde y, si quieres subirla al perfil, pide permiso antes y menciona a quien la grabó.\n\nY si prefieres que las redes las lleve yo, tengo planes desde 80 €/mes, sin permanencia.\n\n👉 Escríbeme por DM o por WhatsApp desde el botón «Contactar» del perfil.\n\n#Tenerife #RedesSociales #Instagram #NegociosLocales #ReseñaloAgency",
+ "format": "chat",
+ "slides": [
+  {
+   "name": "Lucía",
+   "title": "Tu clienta te menciona en su story",
+   "msgs": [
+    {
+     "day": "Sábado"
+    },
+    {
+     "t": "📸 Te ha mencionado en su historia",
+     "h": "12:04"
+    },
+    {
+     "t": "¡Me encanta cómo me ha quedado el corte! 💇‍♀️",
+     "h": "12:04"
+    }
+   ]
+  },
+  {
+   "name": "Lucía",
+   "status": "en línea",
+   "title": "En 24 horas, esa story desaparece",
+   "msgs": [
+    {
+     "day": "Siete horas después"
+    },
+    {
+     "t": "¿Lo habéis visto? 🙈",
+     "h": "19:10"
+    }
+   ]
+  },
+  {
+   "name": "Lucía",
+   "title": "Contesta y compártela en tu historia",
+   "msgs": [
+    {
+     "me": 1,
+     "t": "¡Gracias, Lucía! Te ha quedado genial 😍",
+     "h": "19:12"
+    },
+    {
+     "me": 1,
+     "t": "La compartimos en nuestra historia",
+     "h": "19:12"
+    },
+    {
+     "t": "¡Qué ilusión! ❤️",
+     "h": "19:13"
+    }
+   ]
+  },
+  {
+   "name": "Lucía",
+   "title": "Guárdala en un destacado «Clientes»",
+   "msgs": [
+    {
+     "me": 1,
+     "t": "¿Te importa si la dejamos en el destacado «Clientes»?",
+     "h": "19:14"
+    },
+    {
+     "t": "¡Claro que no!",
+     "h": "19:14"
+    },
+    {
+     "day": "Quien te descubra mañana, la verá"
+    }
+   ]
+  },
+  {
+   "name": "Lucía",
+   "tema": "noche",
+   "title": "Para subirla al perfil, pide permiso",
+   "msgs": [
+    {
+     "me": 1,
+     "t": "¿Podemos subir tu vídeo al perfil? Te mencionamos",
+     "h": "19:16"
+    },
+    {
+     "t": "Sí, así me ven mis amigas 😂",
+     "h": "19:17"
+    }
+   ]
+  },
+  {
+   "cta": {
+    "title": "¿Te llevo yo las redes?",
+    "text": "Gestión de redes desde 80 €/mes, exento de IGIC y sin permanencia.",
+    "btn": "Escríbeme por DM"
+   }
+  }
+ ]
+}
