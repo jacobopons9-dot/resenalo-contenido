@@ -1,0 +1,19 @@
+{
+ "date": "2027-01-02",
+ "format": "cartel",
+ "sticker": "Encuesta: «Abro normal» / «Con horario especial» / «Cierro» / «Aún no lo sé»",
+ "slides": [
+  {
+   "sign": {"t": "el día 6\ncerramos", "bg": "#FFC83D", "color": "#0A1230", "size": 88},
+   "title": "Tu puerta lo avisa. ¿Y Google?",
+   "text": "Si cierras en Reyes, márcalo también en tu ficha como horario especial. Si no, Google dirá «abierto».\nHoy 19:30 · Tu ficha al día"
+  },
+  {
+   "hueco": {
+    "title": "¿Abres el día de Reyes?",
+    "text": "Vota y, si cambias el horario, te digo dónde marcarlo en Google en un minuto.",
+    "bg": "#0A1230"
+   }
+  }
+ ]
+}
