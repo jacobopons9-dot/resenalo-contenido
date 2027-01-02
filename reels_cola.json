@@ -96,9 +96,9 @@
       "service": "web",
       "topic": "El animalito que duda si saltar: la confianza del cliente nuevo",
       "video": "video/g011/reel.mp4",
-      "estado": "pendiente",
-      "fecha": null,
-      "buffer_id": null
+      "estado": "programado",
+      "fecha": "2027-01-02",
+      "buffer_id": "6b38c8c25871fb99d5e9a26f"
     },
     {
       "id": "016",
